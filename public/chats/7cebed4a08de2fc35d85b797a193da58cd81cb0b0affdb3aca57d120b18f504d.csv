@@ -1,0 +1,4 @@
+category_id;name;description;price;delivery_days;additional_details;quantity;color1_name;color1_hex;color2_name;color2_hex;color3_name;color3_hex;color4_name;color4_hex;color5_name;color5_hex;attribute1_name;attribute1_value;attribute2_name;attribute2_value;attribute3_name;attribute3_value;attribute4_name;attribute4_value;attribute5_name;attribute5_value
+14;Demo Boots;description of some boots;73;3;Some random text;45;Blue;#0000ff;red;#ff0000;Neon Green;;Coral Tree;;;;Size;SM,lg,xl, xxl ;Material;Leather, material2, whtaever;;;;;;
+15;Whatever;some descriptionsdfjasdklfj dksfjkljsdfkl jdkasfk dsfklj dkasfjklsa f;77;87;some extra details about the profudcmddkljsjsdfsdkljasfjklsdfajklsdja fkjdfkas jkl;13;;;;;;;;;;;Material;Arsenic;;;;;;;;
+14;test product 3;test description 3;34;2;sdkjdskafjklj k;;Coral Tree;;;;;;;;;;;;;;;;;;;

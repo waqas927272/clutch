@@ -1,0 +1,12 @@
+/public/.htaccess
+vendor
+node_modules
+.env
+.htaccess
+/public/.htaccess
+/public/user
+.history
+.vscode
+Archive.zip
+.DS_Store
+.DS_Store

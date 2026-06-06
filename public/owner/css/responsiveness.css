@@ -1,0 +1,6915 @@
+/* RESPONSIVE FROM 1201 TO 1500PX */
+@media(max-width:2560px) {
+    .accordion {
+        display: none;
+    }
+}
+
+@media(max-width:2488px) {
+    .accordion {
+        display: none;
+    }
+}
+
+@media(max-width:2288px) {
+    .accordion {
+        display: none;
+    }
+}
+
+@media(max-width:2000px) {
+    .accordion {
+        display: none;
+    }
+}
+
+@media (max-width:1920px) {
+    .listing-container .tm_table tbody td:nth-child(1) {
+        width: 10%;
+        text-align: left;
+        padding-left: 47px;
+    }
+
+    .listing-container .tm_table tbody td:nth-child(2) {
+        text-align: left;
+    }
+
+    .listing-container .tm_table th:nth-child(1) {
+        padding-left: 47px !important;
+        text-align: left !important;
+    }
+
+    .listing-container .tm_table th:nth-child(2) {
+        text-align: left !important;
+        width: 30%;
+    }
+
+    .listing-container .dashboard-left-full {
+        width: 100% !important;
+        margin: 1rem;
+        padding-left: 0 !important;
+        box-sizing: border-box;
+    }
+
+    .listing-container {
+        padding-right: 0px;
+    }
+
+    .accordion {
+        display: none;
+    }
+
+    #listing_creation_progress {
+        width: 21%;
+        margin-top: 1rem !important;
+    }
+
+    #listing_getting_started,
+    #listing_address,
+    #listing_documents,
+    #listing_tracker,
+    #listing_car_info,
+    #listing_plans,
+    #listing_pricing {
+        width: 37%;
+        margin-top: 1rem !important;
+    }
+
+    #listing_helpful {
+        width: 39%;
+        margin-top: 1rem !important;
+    }
+
+    #listing_images {
+        width: 77% !important;
+        margin-top: 1rem !important;
+    }
+
+    #listing_payment {
+        width: 77% !important;
+        margin-left: 1rem;
+    }
+
+    #listing_payment .fee-box:first-child {
+        margin-top: 1rem !important;
+    }
+
+    #listing_payment .card-field,
+    #listing_payment input {
+        max-width: 100% !important;
+    }
+}
+
+@media (max-width:1800px) {
+
+    .rentals-main-listing2 .box-content .description-box,
+    .rentals-main-listing2 .box-content .car-info-box {
+        padding: 20px 0px 20px 0px !important;
+    }
+
+    .inner-box-footer h1 {
+        font-size: 18px;
+    }
+
+}
+
+@media (max-width : 1800px) and (min-width : 992px) {
+    .calendar {
+        width: 48%
+    }
+
+    .calendar input {
+        width: 100%
+    }
+}
+
+@media screen and (max-width: 1685px) {
+
+    /* .rentals-main table.tm_table {
+        width: 900px !important;
+    } */
+    .fee-box-1 {
+        width: 48%;
+    }
+
+    .fee-box-content .fee-box-1 {
+        width: 100%;
+    }
+
+    .fee-box-content .fee-box-1 .account-text {
+        margin-left: 0 !important;
+    }
+
+    div.listing-txt {
+        padding-right: 100px;
+    }
+}
+
+@media (max-width:1600px) {
+    table.tm_table th {
+        font-size: 14px !important;
+        line-height: auto !important;
+    }
+
+    table.tm_table tbody td {
+        font-size: 14px !important;
+        line-height: auto !important;
+    }
+
+    .offcanvas-end {
+        width: 550px !important;
+    }
+
+    .listing-canvas {
+        height: 250px !important;
+    }
+
+    .page.referrals {
+        flex-direction: column;
+    }
+
+    .page.referrals>.left {
+        display: flex;
+    }
+
+    .page.referrals>.left,
+    .page.referrals>.right {
+        width: calc(100% - 1rem) !important;
+        padding: 0 !important;
+        margin-right: 1rem !important;
+        box-sizing: border-box;
+        margin-top: 0rem !important;
+    }
+
+    .bank-info {
+        margin-left: 10px;
+    }
+
+    .bank-info>.row {
+        padding-right: 10px;
+    }
+
+    .page.referrals>.left .card.referrals_card .card_body input {
+        width: 100%;
+    }
+
+    .page.referrals>.right>.orders {
+        margin: 0 1rem 1rem;
+        overflow: hidden;
+    }
+
+    .listing-canvas-detail {
+        padding-left: 15px;
+        gap: 5px;
+    }
+
+    .detail-listing {
+        height: 60px;
+    }
+
+    .details {
+        padding: 10px 0px 16px 15px !important;
+        height: 55px;
+    }
+
+    .listing-values {
+        padding: 20px 6px 10px 9px;
+    }
+
+    .values {
+        padding-left: 20px;
+    }
+
+    .daily-details {
+        margin-bottom: 18px;
+    }
+
+    .listing-values h5 {
+        padding-left: 8px;
+    }
+
+    .canvas-content.canvas-footer {
+        width: 100%;
+        margin: 0 auto;
+        padding: 15px 0px 12px 15px;
+    }
+
+    .radio-btn-parent .radio-btn-box:nth-last-child(1) {
+        margin-bottom: 30px;
+    }
+
+    .page.chats>.left {
+        margin-top: 0rem !important;
+        margin-left: 1rem !important;
+    }
+
+    .page.chats>.right {
+        margin-top: 0rem !important;
+    }
+
+    .wallet.dashboard .dashboard-left-full {
+        margin-right: 0 !important;
+    }
+
+    .request-box {
+        margin-top: 0px !important;
+    }
+
+    .listing-container {
+        margin-left: 1rem;
+    }
+
+    section#notifications .wrapper {
+        width: 560px;
+    }
+
+    section#notifications .wrapper .main_area .not_list {
+        padding: 25px 25px;
+    }
+
+    .search {
+        width: 100%;
+        height: 100%;
+        padding-bottom: 10px;
+    }
+
+    .hamburger-menu {
+        width: 140px;
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+    }
+
+    .menu__btn {
+        left: -20px;
+        padding: 0;
+        width: 100%;
+        display: flex;
+        /* justify-content: center; */
+        padding-left: 60px;
+        height: 60px;
+        margin: 0;
+        position: relative !important;
+        top: 0px;
+        z-index: 3;
+        background: #fff;
+    }
+
+    .menu__box {
+        margin-top: -30px !important;
+        padding-top: 50px;
+        z-index: -100;
+    }
+
+    button.add-btn {
+        width: calc(100% - 40px) !important;
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+
+    button.add-btn {
+        margin: 0px 20px;
+        margin-top: 32px;
+        width: auto;
+        padding: 0px 20px;
+        box-sizing: border-box;
+    }
+
+    button.add-btn {
+        margin: 0px 20px;
+        margin-top: 32px;
+        width: auto;
+        padding: 0px 20px;
+        box-sizing: border-box;
+    }
+
+    nav.navbar {
+        height: 80px;
+    }
+
+    #aside {
+        height: calc(100% - 80px);
+        top: 80px;
+        max-width: 320px;
+    }
+
+
+    .rentals-main-listing3.responsive-screen {
+        width: 97%;
+    }
+
+    article.listing-article .rental-items ul li {
+        gap: 20px;
+        margin-bottom: 40px;
+    }
+
+    .box-content ol {
+        margin-bottom: 25px;
+    }
+
+    .rentals-main-listing3 .helpful-box {
+        margin-bottom: 25px;
+    }
+
+    .rentals-main-listing3 .helpful-content {
+        padding: 24px 32px 10px 18px;
+    }
+
+    #listing_creation_progress {
+        width: 21%;
+        margin-top: 1rem !important;
+    }
+
+    #listing_getting_started,
+    #listing_address,
+    #listing_documents,
+    #listing_tracker,
+    #listing_car_info,
+    #listing_plans,
+    #listing_pricing {
+        width: 42%;
+        margin-top: 1rem !important;
+    }
+
+    #listing_helpful {
+        width: 34%;
+        margin-top: 1rem !important;
+    }
+
+    #listing_address,
+    #listing_documents,
+    #listing_tracker,
+    #listing_car_info,
+    #listing_plans,
+    #listing_pricing {
+        padding-bottom: auto !important;
+    }
+
+    .rentals-main-listing2 {
+        padding-bottom: 2rem !important;
+    }
+
+    .page.profile {
+        padding-right: 1rem;
+    }
+
+    .page.profile .account_verification,
+    .page.profile .edit_profile {
+        width: 100%;
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    .page.profile .account_verification .card,
+    .page.profile .edit_profile .card {
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    .upload_box .before_upload .button {
+        margin-top: 1rem;
+    }
+
+    article {
+        padding-left: 300px;
+        padding-top: 100px;
+        padding-bottom: 30px;
+    }
+
+    @media screen and (min-height : 850px) {
+        article.listing-article {
+            padding-left: 315px;
+            padding-right: 0;
+        }
+    }
+}
+
+@media (max-width:1515px) {
+    .page.profile {
+        flex-direction: column-reverse !important;
+    }
+
+    body .page.profile .account_verification {
+        margin-left: 1rem !important;
+        margin-right: 1rem !important;
+        padding-right: 1rem !important;
+        padding-left: 0rem !important;
+    }
+
+    body .page.profile .edit_profile {
+        width: -webkit-fill-available !important;
+        margin-left: 1rem !important;
+    }
+
+    body .page.profile .account_verification {
+        width: 100% !important;
+        margin-left: 1rem !important;
+    }
+
+    body .edit_profile .card_body {
+        padding: 0 !important;
+    }
+
+    body .edit_profile,
+    body .account_status {
+        padding: 0 10px;
+    }
+
+    .page.profile .payment_information hr.section_separator {
+        width: calc(100%) !important;
+        margin-left: 0 !important;
+    }
+}
+
+@media (max-width:1500px) {
+    #topbar .wrapper .left {
+        width: 180px;
+    }
+
+    #topbar .wrapper .left a {
+        width: 100%;
+    }
+
+    #topbar .wrapper .left a img {
+        width: 100%;
+    }
+
+    .rentals-main-listing2.responsive-screen.pricing-responsive {
+        width: 67%;
+    }
+
+    .rental-box-title ul {
+        flex-wrap: wrap;
+    }
+
+    .text {
+        display: block;
+    }
+
+    /* #header {
+        display: none;
+    } */
+
+    #topbar {
+        width: 100%;
+    }
+
+    .rentals-main-listing2.responsive-screen.car-image-box {
+        width: 55% !important;
+        margin: 0 auto;
+        margin-top: 33px;
+    }
+
+    .car-img-box p {
+        font-size: 14px;
+    }
+
+    .insert-img {
+        /* display: block !important; */
+        margin-left: 10px;
+    }
+
+    output.image_display {
+        margin-bottom: 20px;
+    }
+
+    .progress-box {
+        padding: 0px;
+        border: none;
+    }
+
+    /* .rentals-main-listing2.responsive-screen{
+        padding-bottom: 19% !important;
+    } */
+    output.image_display {
+        width: 100%;
+    }
+
+    .calendar {
+        margin-top: -8%;
+        margin-left: 12px;
+    }
+
+    .rentals-main-listing2.responsive-screen.doc-img {
+        width: 60%;
+    }
+
+    /* .rentals-main-listing.doc-top {
+        height: 82vh;
+    } */
+
+    .none-element {
+        width: auto !important;
+    }
+
+    .card-tick {
+        /* right: 10.8%; */
+    }
+
+    .card {
+        /* left: 43.2%; */
+    }
+
+    div.listing-txt {
+        padding: 0px;
+    }
+
+    /* .card-field {
+        width: 700px;
+    } */
+
+    /* input#card {
+        width: 700px;
+    } */
+
+    .card-tick {
+        /* right: 13.8%; */
+    }
+
+    .card {
+        /* left: 29.4%; */
+    }
+
+    .right-box {
+        margin-left: 30px;
+    }
+
+    .card-tick {
+        /* right: 25.8%; */
+    }
+
+    .rentals-main-listing.top-screen-response.screen-responsive {
+        width: 97.6%;
+    }
+
+    #listing_creation_progress {
+        width: 34%;
+    }
+
+    #listing_getting_started,
+    #listing_address,
+    #listing_documents,
+    #listing_tracker,
+    #listing_car_info,
+    #listing_plans,
+    #listing_pricing {
+        width: 64%;
+    }
+
+    #listing_helpful {
+        width: auto;
+        margin-left: 1rem;
+        box-sizing: border-box;
+        margin-right: 1rem;
+    }
+
+    #listing_images {
+        width: 62% !important;
+    }
+
+    #listing_payment {
+        width: 61% !important;
+    }
+
+    #listing_payment .fee-box-content>div {
+        flex-wrap: wrap;
+    }
+
+    #listing_payment .fee-box-content .fee-box-1 {
+        justify-content: space-between !important;
+        padding: 10px 16px;
+    }
+
+    #listing_payment .fee-box-content .total-fee-box {
+        padding: 0 1rem;
+        flex-wrap: nowrap;
+        gap: 0 !important;
+        text-align: center;
+        justify-content: space-between;
+        /* width: 210px; */
+    }
+
+    #listing_payment .fee-box-content .total-fee-box .total-amount {
+        width: 210px;
+    }
+
+    #listing_payment .fee-box-content .total-fee-box h3 {
+        width: 18rem;
+    }
+
+    #listing_payment .fee-box-content .total-fee-box .total-amount {
+        width: 100%;
+    }
+
+    #listing_payment .fee-box .bank-info .row>div {
+        width: 100% !important;
+    }
+}
+
+@media (max-width:1500px) {
+    .page.settings .tabs .tab.active {
+        flex-direction: column;
+    }
+
+    .page.settings .tab.account .add_account {
+        width: auto;
+        box-sizing: border-box;
+    }
+
+    .driver-card {
+        width: auto !important;
+    }
+
+    .bank-info {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    #listing_helpful {
+        margin-left: auto !important;
+        margin-right: 6px;
+        width: 64%;
+    }
+
+    .page.chats>.right .card_head {
+        padding: 16px 10px !important;
+    }
+
+    #listing_payment .fee-box-content .total-fee-box h3 {
+        text-align: left;
+    }
+
+    #listing_payment .fee-box-content .total-amount h3 {
+        text-align: center !important;
+    }
+
+    #listing_payment .fee-box-content .total-fee-box .total-amount {
+        width: 210px;
+    }
+
+    #listing_pricing~#listing_helpful,
+    #listing_getting_started~#listing_helpful {
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+        width: 100%;
+    }
+
+    .card-field {
+        width: 100%;
+    }
+
+    #listing_address .box-content #map {
+        height: 425px !important
+    }
+
+    .container-fluid {
+        margin: 0 auto;
+    }
+
+    .asignees-status {
+        margin: 0 auto;
+    }
+
+
+
+    .table th {
+        font-size: 12px;
+        font-weight: 400;
+    }
+
+    .accordion {
+        display: none;
+    }
+
+    .table td {
+        font-size: 15px;
+        font-weight: 400;
+    }
+
+    .rental-title {
+        gap: 10px;
+    }
+
+    button.close {
+        display: none;
+    }
+
+    .wallet-title-box h1 {
+        font-size: 24px !important;
+    }
+}
+
+@media(max-width:1440px) {
+    .rental-box-title ul li a {
+        width: 120px;
+    }
+
+    .listing-container .tm_table tbody td:nth-child(1) {
+        width: 10%;
+        text-align: left;
+        padding-left: 15px !important;
+    }
+
+    .listing-container .tm_table th:nth-child(1) {
+        padding-left: 15px !important;
+        text-align: left !important;
+    }
+
+    .page.chats #chat_left,
+    .page.chats #chat_right {}
+
+    table.tm_table th {
+        font-size: 12px !important;
+        line-height: auto !important;
+    }
+
+    table.tm_table tbody td {
+        padding: 12px 0px !important;
+        font-size: 12px !important;
+        line-height: auto !important;
+    }
+
+    .row.rental-container .dataTable thead>tr>th.sorting {
+        white-space: nowrap;
+    }
+
+    /* .row.rental-container .dataTable.no-footer {
+        width: 1100px !important;
+    } */
+    .row.rental-container .tm_table tbody td {
+        white-space: nowrap;
+    }
+
+    .row.rental-container .dataTables_wrapper {
+        overflow-x: auto;
+    }
+
+    .row.rental-container .dataTables_wrapper .dataTables_paginate {
+        position: sticky;
+        left: 0;
+        width: 100%;
+        padding: 26px 31px;
+        margin: 0;
+    }
+
+    .row.rental-container .dataTables_wrapper tbody span.review {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .page.chats>.right .card_head {
+        flex-direction: row !important;
+        align-items: center !important;
+    }
+
+    .page.chats>.right .card_head .chat_close {
+        display: flex !important;
+        width: 30px;
+        height: 30px;
+        cursor: pointer;
+    }
+
+    .rentals-main-listing2.responsive-screen {
+        width: 65.6%;
+        padding-bottom: 37.6%;
+    }
+
+    .page.chats #chat_left,
+    .page.chats #chat_right {
+        width: 100%;
+        /* margin: 3rem 1rem !important; */
+    }
+
+    .page.chats>.right .card_head .chat_close {
+        display: flex;
+        width: 30px;
+        height: 30px;
+        cursor: pointer;
+    }
+}
+
+@media (max-width:1366px) {
+    .rentals-main-listing2.responsive-screen {
+        width: 63.4%;
+        padding-bottom: 40.6%;
+    }
+
+    .rentals-main-listing2.responsive-screen.pricing-responsive {
+        width: 63%;
+    }
+}
+
+@media (max-width:1330px) {
+
+    .header-search-box {
+        width: 300px;
+    }
+
+    .listing-search {
+        width: 213px;
+    }
+}
+
+@media (max-width:1280px) {
+    .rental-box-title ul li a {
+        width: 100px;
+    }
+
+    span.status-pending,
+    span.status {
+        margin: 0 auto;
+    }
+
+    .request-box .table-div table.tm_table {
+        border-collapse: collapse;
+        width: 1100px !important;
+    }
+
+    .request-box .table-div {
+        overflow-x: auto;
+    }
+
+    .rental-container {
+        padding: 1rem 0 0 1rem;
+    }
+
+    .page.referrals>.left .card .card_body a.copy {
+        width: 25%;
+        min-width: 100px
+    }
+
+    .page.referrals>.left {
+        display: flex;
+        width: 100%;
+    }
+
+    .page.referrals>.left .card .card_body a.copy {
+        min-width: 100px !important;
+    }
+
+    .page.referrals>.left .card .card_body {
+        padding: 43px 27px !important;
+    }
+
+    .page.referrals>.right {
+        width: 100%;
+        padding-top: 0;
+    }
+
+    .page.referrals>.dataTables_wrapper {
+        overflow: scroll;
+        width: max-content;
+        max-width: 100%;
+    }
+
+    .bottom-rental-view {
+        width: 100%;
+        box-sizing: border-box;
+        flex-direction: row !important;
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .bottom-rental-view .rental-view {
+        width: 48% !important;
+    }
+
+    button.add-btn {
+        width: 258px !important;
+        margin: 0px 20px;
+        margin-top: 32px;
+        width: auto;
+        padding: 0px 20px;
+        box-sizing: border-box;
+    }
+
+    .item {
+        padding: 27px 43px 32px 45px;
+    }
+
+    .items {
+        padding: 27px 43px 32px 45px;
+    }
+
+    article {
+        /* padding-left: 320px;
+        padding-top: 106px;
+        padding-bottom: 30px; */
+        padding-left: 300px;
+        padding-top: 80px;
+        padding-bottom: 30px;
+    }
+
+    .retal-responsive {
+        flex: none;
+        width: 100%;
+        text-align: center;
+    }
+
+    .wallet-title h1 {
+        font-size: 38px;
+    }
+
+    button.wallet-btn {
+        margin-top: 10px;
+    }
+
+    .wallet-box-1 span.text {
+        font-size: 38px;
+        padding-bottom: 0px;
+    }
+
+    .driver-view-main {
+        width: 1374px;
+    }
+
+    .driver-cards-row {
+        justify-content: space-between;
+    }
+
+
+
+    .driver-card {
+        width: 45%;
+    }
+
+    .profiler-comment p {
+        /* width: 1206px; */
+    }
+
+    .calendar {
+        margin-top: -8%;
+        margin-left: 12px;
+    }
+
+    .rentals-main-listing2.responsive-screen.doc-img {
+        width: 60%;
+    }
+
+    /* .rentals-main-listing.doc-top {
+        height: 82vh;
+    } */
+
+    .rental-title h1 {
+        font-size: 16px;
+    }
+
+    .rental-view {
+        flex: none;
+        width: 100%;
+    }
+
+    /* div.text {
+        display: none;
+    } */
+
+    .rentals-main-listing2.responsive-screen.pricing-responsive {
+        width: 96%;
+        max-width: none;
+    }
+
+    #topbar .wrapper .right .profile_section .main .img {
+        margin-right: 10px;
+    }
+
+    .table th {
+        font-size: 12px;
+        font-weight: 400;
+    }
+
+
+    .table td {
+        font-size: 15px;
+        font-weight: 400;
+    }
+
+    .boxes img {
+        width: 250px;
+    }
+
+    .asignees-status {
+        margin: auto;
+        margin-left: 16.7%;
+        align-items: center;
+        margin-right: 16%;
+    }
+
+    .rentals-main-listing2.responsive-screen {
+        max-width: 592px;
+        padding-bottom: 42.6%;
+    }
+
+    .protection-plan {
+        width: 100% !important;
+    }
+
+    .premium-text {
+        width: 100%;
+        padding: 0px 0px 0px 20px;
+    }
+
+    .earn-text {
+        margin-right: 20px;
+    }
+
+    .wallet-title-box h1 {
+        font-size: 17px !important;
+        margin: 0 !important;
+    }
+
+    /* #header {
+        display: none;
+    } */
+
+
+
+    #topbar {
+        width: 100%;
+    }
+
+    .rentals-main-listing2.responsive-screen.car-image-box {
+        width: 55% !important;
+        margin: 0 auto;
+        margin-top: 33px;
+    }
+
+    .car-img-box p {
+        font-size: 14px;
+    }
+
+
+
+    .insert-img {
+        /* display: block !important; */
+        margin-left: 10px;
+    }
+
+    output.image_display {
+        margin-bottom: 20px;
+    }
+
+    .progress-box {
+        padding: 0px;
+        border: none;
+    }
+
+    /* .rentals-main-listing2.responsive-screen{
+        padding-bottom: 19% !important;
+    } */
+    output.image_display {
+        width: 100%;
+    }
+
+    .none-element {
+        width: auto !important;
+    }
+
+    .card-tick {
+        /* right: 10.8%; */
+    }
+
+    .card {
+        /* left: 43.2%; */
+    }
+
+    div.listing-txt {
+        padding: 0px;
+    }
+
+    .card-field {
+        width: 100%;
+    }
+
+    input#card {
+        width: 100%;
+    }
+
+    input#card-holder {
+        width: 100%;
+    }
+
+    .listing-payment-digits {
+        justify-content: space-between;
+    }
+
+    .listing-none-element {
+        width: 100% !important;
+    }
+
+    .card-holder-container {
+        width: 100%;
+    }
+
+    .card-tick {
+        /* right: 13.8%; */
+    }
+
+    .card {
+        /* left: 34.8%; */
+    }
+
+    .listing-payment-digits .right-box {
+        margin-left: 30px;
+    }
+
+}
+
+@media (max-width:1205px) {
+
+    #listing_getting_started,
+    #listing_address,
+    #listing_documents,
+    #listing_tracker,
+    #listing_car_info,
+    #listing_plans,
+    #listing_pricing {
+        width: 63%;
+    }
+
+    .container-fluid {
+        margin: 0 auto;
+    }
+
+    .asignees-status {
+        /* margin: 0 auto; */
+    }
+
+    .rental-title h1 {
+        font-size: 14px;
+    }
+
+    .table th {
+        font-size: 12px;
+        font-weight: 400;
+    }
+
+    .table td {
+        font-size: 15px;
+        font-weight: 400;
+    }
+
+    .accordion {
+        display: none;
+    }
+
+    .rental-title {
+        gap: 10px;
+    }
+
+    button.close {
+        display: none;
+    }
+
+    row {
+        flex-direction: column;
+    }
+}
+
+@media (max-width:1200px) {
+    .rentals-main-listing {
+        margin: 32px auto 0px;
+    }
+
+    .car-img-box p {
+        /* display: none; */
+        width: auto !important;
+    }
+
+    .rightButtons {
+        display: flex
+    }
+
+    #topbar .wrapper .left {
+        width: 180px;
+    }
+
+    #topbar .wrapper .left a {
+        width: 100%;
+    }
+
+    #topbar .wrapper .left a img {
+        width: 100%;
+    }
+}
+
+@media (max-width:1169px) {
+    .items {
+        padding-top: 0px !important;
+        padding-bottom: 0px !important;
+    }
+
+    .mobile-search.search {
+        display: flex !important;
+    }
+
+    .rentals-main table.tm_table tbody td {
+        white-space: nowrap;
+    }
+
+    .rentals-main table.tm_table {
+        width: 100% !important;
+    }
+
+    .owner-profile .container-fluid {
+        width: -webkit-fill-available;
+        margin: 0 1rem !important;
+    }
+
+    .wallet.dashboard .dashboard-left-full {
+        margin-right: 1rem !important;
+        padding-top: 0;
+        margin-top: 0;
+    }
+
+    .page.chats.dashboard {
+        padding-top: 90px !important;
+    }
+
+    .page.settings .card.settings_profile {
+        margin-right: 0 !important;
+    }
+
+    .page.referrals {
+        padding-left: 0 !important;
+    }
+
+    body .page.profile .edit_profile {
+        width: 100% !important;
+        margin-left: 0rem !important;
+    }
+
+    #listing_pricing~#listing_helpful,
+    #listing_getting_started~#listing_helpful {
+        margin-left: 1rem !important;
+    }
+
+    .page.referrals>.left,
+    .page.referrals>.right {
+        justify-content: center;
+        width: calc(100% - 2rem) !important;
+        margin-right: 1rem !important;
+        margin-left: 1rem !important;
+    }
+
+    body .page.profile .account_verification {
+        width: 100% !important;
+        margin-left: 0rem !important;
+        padding-right: 0px !important;
+    }
+
+    .listing-container {
+        padding: 0rem 1rem;
+        margin-left: 0rem;
+    }
+
+    .bottom-rental-view .rental-view {
+        width: 49.5% !important;
+    }
+
+    #header {
+
+        height: 70px !important;
+    }
+
+    .menu__box {
+        margin-top: -30px !important;
+        padding-top: 50px !important;
+        z-index: -100;
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+    }
+
+    button.add-btn {
+        width: calc(100% - 40px) !important;
+    }
+
+    .mobile-search {
+        position: relative;
+        left: -30px;
+        top: 0;
+        width: 100%;
+        background: #FFF;
+        z-index: 10;
+    }
+
+    nav.navbar {
+        height: 70px !important;
+        padding-bottom: 1rem !important;
+        padding-top: 1rem !important;
+    }
+
+    .navbar-brand {
+        margin-left: 50px;
+    }
+
+
+    .listing-article .container-fluid form {
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+    }
+
+    .listing-article .container-fluid {
+        padding: 0px 1rem;
+    }
+
+    #aside {
+        display: none !important;
+    }
+
+    .listing-article {
+        padding-top: 156px;
+    }
+
+    .header-search-box {
+        width: 300px;
+    }
+
+    .big-width-aside {
+        display: none;
+    }
+
+    .mobile-aside-menu {
+        display: flex;
+        height: 60px;
+        align-items: flex-start;
+    }
+
+    .web-search-box {
+        display: none;
+    }
+
+    .menu__btn {
+        padding-bottom: 10px;
+    }
+
+    .web-search-box {
+        display: none;
+    }
+
+    nav.navbar {
+        height: 106px;
+    }
+
+    .navbar-brand {
+        margin-right: 0;
+    }
+
+    nav.navbar .navbar-brand img {
+        height: 50px;
+    }
+
+    article {
+
+        padding-right: 0;
+        padding-left: 0;
+        padding-top: calc(146px + 1rem);
+    }
+
+    article.listing-article {
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+
+    .listing-search {
+        width: 324px;
+    }
+
+    .rentals-main {
+        margin-top: 0;
+        margin-bottom: 1rem;
+    }
+
+    .mobile-item {
+        margin-top: 18px;
+        padding-bottom: 45px;
+    }
+
+    .mobile-item ul li a img {
+        margin-right: 12px;
+    }
+
+    .page.profile {
+        padding-left: 1rem;
+    }
+
+    #listing_creation_progress {
+        width: 35%;
+        margin-left: 1rem;
+        margin-right: 0;
+        max-width: unset;
+    }
+
+    #listing_getting_started,
+    #listing_address,
+    #listing_documents,
+    #listing_tracker,
+    #listing_car_info,
+    #listing_plans,
+    #listing_pricing {
+        width: 61%;
+        margin-right: 0rem;
+        max-width: unset;
+    }
+
+    #listing_helpful {
+        margin-left: auto !important;
+        margin-right: 6px !important;
+        width: 61%;
+
+    }
+
+    .page.settings .tab.account .add_account {
+        margin-right: 0rem;
+    }
+
+    #listing_images {
+        width: 61% !important;
+    }
+}
+
+@media (max-width:1024px) {
+    .rental-box-title ul li a {
+        width: 100px;
+    }
+
+    .driver-view-main {
+        width: 1374px;
+    }
+
+    .profiler-comment p {
+        /* width: 1206px; */
+    }
+
+    button.wallet-btn {
+        margin-top: 10px;
+    }
+
+    .wallet-counter {
+        display: block !important;
+    }
+
+    .wallet-box-1 {
+        margin-bottom: 15px;
+    }
+
+    .col-md-3 {
+        width: 100%;
+    }
+
+    .wallet-title h1 {
+        font-size: 35px;
+    }
+
+    .accordion {
+        display: block;
+    }
+
+    .asignees-status {
+        margin: auto;
+        margin-left: 12.7%;
+        align-items: center;
+        margin-right: 16%;
+    }
+
+    #topbar .wrapper .left {
+        width: auto;
+    }
+
+    .calendar {
+        margin-top: -8%;
+        margin-left: 12px;
+    }
+
+    #topbar .wrapper .right .button {
+        display: none;
+    }
+
+    .rentals-main-listing2.responsive-screen {
+        width: 88%;
+        padding-bottom: 9%;
+    }
+
+    .rentals-main-listing3.responsive-screen {
+        width: 88%;
+    }
+
+    .listing-tracker-text {
+        padding: 32px 0px 0 29px;
+    }
+
+    /* #header {
+        display: none;
+    } */
+
+    #topbar {
+        width: 100%;
+    }
+
+    .rentals-main-listing2.responsive-screen.car-image-box {
+        width: 100% !important;
+        margin: 0 auto;
+    }
+
+    .insert-img {
+        /* display: block !important; */
+        margin-left: 10px;
+    }
+
+    output.image_display {
+        margin-bottom: 20px;
+    }
+
+    .progress-box {
+        padding: 0px;
+        border: none;
+    }
+
+    /* .rentals-main-listing2.responsive-screen{
+        padding-bottom: 19% !important;
+    } */
+    output.image_display {
+        width: 100%;
+    }
+
+    .rentals-main-listing {
+        width: 96%;
+        margin: 0px;
+    }
+
+    .listing-96-width {
+        width: 96%;
+    }
+
+    .none-element {
+        /* width: auto !important; */
+    }
+
+    .card-tick {
+        /* right: 10.8%; */
+    }
+
+    .card {
+        /* left: 43.2%; */
+    }
+
+    div.listing-txt {
+        padding: 0px;
+    }
+
+    #listing_car_info .car-info-box>div,
+    #listing_pricing .car-info-box>div {
+        flex-wrap: wrap;
+    }
+
+    #listing_car_info .car-info-box .select-box,
+    #listing_pricing .car-info-box .select-box {
+        width: 100%;
+    }
+
+    #listing_car_info .car-info-box .select-box input,
+    #listing_pricing .car-info-box .select-box input {
+        margin-bottom: 0;
+    }
+
+}
+
+@media (max-width:991px) {
+
+    .rentals-main table.tm_table {
+        width: 900px !important;
+    }
+
+    .page.wallet>.left>.main_title_row,
+    .page.wallet>.left>.balance_row,
+    .page.wallet>.left>.orders {
+        margin-right: 1rem;
+    }
+
+    .tm_listing_car_images .insert-img #gallery {
+        justify-content: center;
+    }
+
+    .wallet.dashboard .dataTables_wrapper {
+        overflow-x: auto;
+    }
+
+    #listing_documents {
+        width: 60% !important
+    }
+
+    .wallet.dashboard .dataTable.no-footer {
+        width: 1000px !important;
+    }
+
+    .wallet.dashboard .dataTables_paginate {
+        padding: 26px 31px;
+        margin: 0;
+        position: sticky;
+        left: 0;
+        width: 100%;
+    }
+
+    .page.wallet>.left>.balance_row {
+        flex-wrap: wrap;
+        margin-bottom: 1rem;
+    }
+
+    .page.wallet>.left>.balance_row .card {
+        width: 48% !important;
+        margin-bottom: 1rem !important;
+    }
+
+    .page.wallet>.left>.orders {
+        overflow-x: auto;
+    }
+
+    .page.profile .payment_information .payment_option .option .block {
+        width: 100% !important;
+    }
+
+    section#notifications .wrapper {
+        width: 450px;
+    }
+
+    .menu__btn {
+        padding-left: 40px !important;
+    }
+
+    .navbar-brand {
+        margin-left: 30px !important;
+    }
+
+    nav.navbar {
+        padding: 0 !important;
+        z-index: 10;
+        background: #fff;
+    }
+
+    .responsive-screen {
+        width: 85%;
+        margin: 20px auto 0 !important;
+    }
+
+    .premium-text.doc-content {
+        display: block;
+        padding-bottom: 10px !important;
+        text-align: center;
+    }
+
+    .calendar {
+        margin-top: 1% !important;
+        margin-left: 12px;
+    }
+
+    .protection-plan {
+        width: 100% !important;
+    }
+
+    .premium-text {
+        width: 100%;
+    }
+
+    input#card {
+        width: 100%;
+    }
+
+    input#card-holder {
+        width: 100%;
+    }
+
+    .responsive-plans-screen {
+        margin-left: 0 !important;
+        margin: 20px auto 0 !important;
+    }
+
+    .inner-box-footer {
+        justify-content: center !important;
+    }
+
+    .box-1 {
+        width: 95%;
+    }
+
+    .box-1:first-child {
+        margin-top: 30px;
+    }
+
+    .table-responsive {
+        display: block;
+    }
+
+    .accordion {
+        display: none;
+    }
+
+
+    .profile {
+        gap: 12px;
+        justify-content: center;
+        margin-left: 0;
+    }
+
+    .search {
+        width: 100%;
+    }
+
+    .boxes img {
+        width: 70%;
+        margin: 0 auto;
+    }
+
+    #aside button.close {
+        display: block;
+    }
+
+    button.menu-icon {
+        width: 40px;
+        height: 35px;
+        border: none;
+        background: blue;
+        border-radius: 8px;
+        position: absolute;
+        top: 115px;
+        left: 0;
+        right: 0;
+        margin: 0 auto;
+        display: block;
+    }
+
+    svg.bi.bi-list {
+        width: 100%;
+        height: 100%;
+        color: white;
+    }
+
+    .rentals-main {
+        text-align: center;
+    }
+
+    #topbar .wrapper .left {
+        width: 140px !important;
+    }
+
+    #topbar .wrapper .left a img {
+        width: 100% !important;
+    }
+
+    div.text {
+        display: block !important;
+    }
+
+    #topbar .wrapper .right .profile_section .main .img {
+        margin-right: -5px !important;
+    }
+
+    .accordion-button::after {
+        display: none;
+    }
+
+    button.accordion-button img.arrow-right {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%) rotate(0deg);
+        right: 20px;
+        transition: 0.4s;
+    }
+
+    .accordion-button:not(.collapsed) img.arrow-right {
+        transform: translateY(-50%) rotate(90deg);
+        transition: 0.4s;
+    }
+
+    .accordion-body {
+        text-align: left;
+    }
+
+    .accordion-link-btn a {
+        color: #336AEA;
+        font-family: Rubik;
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+        text-decoration-line: underline;
+    }
+
+    .responsive-screen {
+        /* width: 500px !important;*/
+        margin: 0 auto;
+    }
+
+    #listing_creation_progress {
+        width: 35%;
+        margin-left: 1rem;
+        margin-right: 0;
+        max-width: unset;
+    }
+
+    #listing_getting_started,
+    #listing_address,
+    #listing_documents,
+    #listing_tracker,
+    #listing_car_info,
+    #listing_plans,
+    #listing_pricing {
+        width: 61%;
+        margin-right: 0rem;
+        max-width: unset;
+    }
+
+    /* #listing_helpful {
+        width: 100%;
+        margin-left: 1rem;
+        margin-right: 1rem;
+    } */
+
+    .listing-fee-box {
+        width: 100% !important;
+    }
+
+    .protection-plan {
+        width: 100% !important;
+    }
+
+    .premium-text {
+        width: 100%;
+    }
+
+    .responsive-plans-screen {
+        margin-left: 0 !important;
+        margin: 0 auto !important;
+    }
+
+    .accordion-button {
+        margin-top: 0;
+    }
+
+    .rental-container {
+        width: 100% !important;
+        margin: 0 !important;
+    }
+
+    .rental-container {
+        width: 100% !important;
+        margin: 0 !important;
+    }
+
+    .rental-title-listing h1 {
+        margin: 0 !important;
+    }
+
+    .main-box-content {
+        /* padding-block: 200px !important; */
+        text-align: center;
+    }
+
+    .listing-heading-filter {
+        gap: 18px;
+    }
+
+    .main-box-content h1 {
+        font-size: 25px !important;
+    }
+
+    .main-box-content h3 {
+        font-size: 14px !important;
+        line-height: 19px;
+    }
+
+    .title-box {
+        border: none;
+        margin: 0;
+    }
+
+    .main-box-content button {
+        margin-block: 14px !important;
+        width: 122px !important;
+        height: 34px !important;
+    }
+
+    .main-box-content button a {
+        font-size: 15px !important;
+    }
+
+    .main-box-content a {
+        font-size: 13px;
+    }
+
+    .title-box h3 {
+        font-size: 11px;
+    }
+
+    div.controls {
+        padding-inline: 15px !important;
+    }
+
+    div.pagination ul li {
+        width: 20px !important;
+        height: 20px !important;
+    }
+
+    div.controls button {
+        width: 65px !important;
+        height: 26px !important;
+        font-size: 11px !important;
+    }
+
+    div.controls button svg {
+        display: none !important;
+    }
+
+    .fisrt-profile img {
+        width: 60px !important;
+        height: 60px !important;
+    }
+
+    .keyless-img img {
+        width: 25px !important;
+        height: 25px !important;
+    }
+
+    .keyless-img img {
+        width: 75px !important;
+        height: 12px !important;
+    }
+
+    .profiler-comment p {
+        width: auto !important;
+        font-size: 8px !important;
+    }
+
+}
+
+@media screen and (max-width: 900px) {
+    .rental-container table.tm_table {
+        width: 850px !important;
+    }
+
+    .rental-container .request-box {
+        overflow-x: scroll;
+    }
+
+    .rental-box-content,
+    .rental-title-listing {
+        position: sticky;
+        left: 0;
+    }
+}
+
+
+@media (max-width:850px) {}
+
+@media (max-width:810px) {
+    .offcanvas-end {
+        width: 510px !important;
+    }
+
+    .page.settings .settings_profile .card_body form .form-group {
+        width: 48%;
+    }
+
+    #topbar {
+        flex-direction: column;
+        width: 100%;
+        height: auto;
+        padding: 0px 18px;
+        height: 122px;
+    }
+
+    .driver-info {
+        padding-left: 0px;
+    }
+
+    .fee-box-1 {
+        width: 100%;
+    }
+
+    .account-text {
+        margin-left: 0 !important;
+    }
+
+    .rating-comments {
+        margin-bottom: 48px;
+    }
+
+    .hidden-item {
+        width: 333%;
+    }
+
+    .fee-box.responsive-screen.screen-responsive {
+        width: 100% !important;
+    }
+
+    .wallet-box-1 span.text {
+        font-size: 22px;
+    }
+
+    .wallet-title h1 {
+        font-size: 33px;
+    }
+
+    button.wallet-btn {
+        margin-top: 10px;
+    }
+
+    .title-box h1 {
+        font-size: 11px;
+    }
+
+    .wallet-box-1 {
+        padding: 32px 18px 0px 18px;
+    }
+
+    .wallet-box-1 strong {
+        font-size: 22px;
+    }
+
+    .wallet-box-1 span.text-gray {
+        font-size: 22px;
+    }
+
+    .table td {
+        padding-inline: 29.7px !important;
+    }
+
+    .card-field {
+        width: 100% !important;
+    }
+
+    .card-field .input-card-field {
+        width: 100% !important;
+    }
+
+    .card {
+        /* left: 2.7% !important; */
+    }
+
+    .card-tick {
+        /* right: 53.8% !important; */
+    }
+
+    #topbar .wrapper {
+        flex-direction: column;
+    }
+
+    #topbar .wrapper .left {
+        width: 35%;
+    }
+
+    #topbar .wrapper .left a {
+        width: 100%;
+    }
+
+    #topbar .wrapper .left a img {
+        width: auto;
+    }
+
+    /* .left {
+        margin: 0;
+        position: absolute;
+        left: 20px;
+        top: 15px;
+    }
+
+    .right {
+        margin: 0;
+        position: absolute;
+        right: -20px;
+        top: 10px;
+    } */
+
+    #topbar .wrapper .right .button {
+        display: none;
+    }
+
+    .middle {
+        position: absolute;
+        right: -6px;
+        bottom: 10px;
+    }
+
+    #topbar .wrapper .middle {
+        width: 75%;
+    }
+
+    .menu-icon {
+        left: 20px;
+        bottom: 26px;
+        display: block;
+        cursor: pointer;
+    }
+
+    #aside {
+        left: -200%;
+        transition: 0.3s;
+    }
+
+    article {
+        padding-left: 0;
+        padding-bottom: 100px;
+    }
+
+    .card_head {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .card_head>.right {
+        width: 100%;
+        position: static;
+        margin-top: 1rem;
+    }
+
+    .boxes {
+        flex-direction: column;
+    }
+
+    .box-1 {
+        width: 95%;
+    }
+
+    .box-1:first-child {
+        margin-top: 30px;
+    }
+
+    .table-responsive {
+        display: block;
+    }
+
+    .row.rental-container .table-responsive {
+        display: table !important;
+    }
+
+    .accordion {
+        display: none;
+    }
+
+    .navbar-brand {
+        margin: 0 !important;
+    }
+
+
+    .profile {
+        /* margin-top: 15px; */
+        gap: 12px;
+        justify-content: center;
+        margin-left: 0;
+    }
+
+    .search {
+        width: 100%;
+        /* margin-top: 15px; */
+    }
+
+    .boxes img {
+        width: 70%;
+        margin: 0 auto;
+    }
+
+    #aside button.close {
+        display: block;
+    }
+
+    button.menu-icon {
+        width: 40px;
+        height: 35px;
+        border: none;
+        background: blue;
+        border-radius: 8px;
+        position: absolute;
+        top: 115px;
+        left: 0;
+        right: 0;
+        margin: 0 auto;
+        display: block;
+    }
+
+    svg.bi.bi-list {
+        width: 100%;
+        height: 100%;
+        color: white;
+    }
+
+    .rentals-main {
+        text-align: center;
+    }
+
+    #topbar .wrapper .left {
+        width: 140px !important;
+    }
+
+    #topbar .wrapper .left a img {
+        width: 100% !important;
+    }
+
+    /* .footer {
+        display: flex;
+        justify-content: center;
+    } */
+
+    .footer::before {
+        display: none !important;
+        content: "";
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 6px;
+        width: 134px;
+        height: 3px;
+        border-radius: 12px;
+        background-color: #141F2B;
+        margin: 0 auto;
+    }
+
+    .footer .icons {
+        padding-inline: 35px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+    }
+
+    .footer .icons a {
+        width: 26px;
+        height: 26px;
+        position: relative;
+    }
+
+    .footer .icons a::before {
+        content: "";
+        position: absolute;
+        top: -56%;
+        width: 82px;
+        height: 2px;
+        background: #336AEA;
+        left: -30px;
+        display: none;
+    }
+
+    .footer .icons a:first-child:before {
+        left: -35px;
+        width: 95px;
+    }
+
+    .footer .icons a:last-child:before {
+        left: -33px;
+        width: 95px;
+    }
+
+    .footer .icons a:hover img.static-img {
+        display: none;
+    }
+
+    .footer .icons a:hover img.img-hvr {
+        display: block;
+    }
+
+    .footer .icons a.current img.static-img {
+        display: none;
+    }
+
+    .footer .icons a.current img.img-hvr {
+        display: block;
+    }
+
+    .footer .icons a img.static-img {
+        display: block;
+    }
+
+    .footer .icons a img.img-hvr {
+        display: none;
+    }
+
+    .footer .icons a:hover::before {
+        display: block;
+    }
+
+    .footer .icons a.current::before {
+        display: block;
+    }
+
+    .footer .icons a img {
+        width: 100%;
+    }
+
+    div.text {
+        display: block !important;
+    }
+
+    #topbar .wrapper .right .profile_section .main .img {
+        margin-right: -5px !important;
+    }
+
+    .accordion-button::after {
+        display: none;
+    }
+
+    button.accordion-button img.arrow-right {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%) rotate(0deg);
+        right: 20px;
+        transition: 0.4s;
+    }
+
+    .accordion-button:not(.collapsed) img.arrow-right {
+        transform: translateY(-50%) rotate(90deg);
+        transition: 0.4s;
+    }
+
+    .accordion-body {
+        text-align: left;
+    }
+
+    .accordion-link-btn a {
+        color: #336AEA;
+        font-family: Rubik;
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+        text-decoration-line: underline;
+    }
+
+    .responsive-screen {
+        width: 500px !important;
+        margin: 0 auto;
+    }
+
+    #listing_creation_progress {
+        width: calc(100% - 1rem) !important;
+        margin-left: 1rem !important;
+    }
+
+    #listing_getting_started,
+    #listing_address,
+    #listing_documents,
+    #listing_tracker,
+    #listing_car_info,
+    #listing_plans,
+    #listing_pricing {
+        width: calc(100% - 1rem) !important;
+        margin-left: 1rem !important;
+    }
+
+    #listing_helpful {
+        width: calc(100% - 1rem) !important;
+        margin-left: 1rem !important;
+    }
+
+    #listing_images {
+        width: calc(100% - 1rem) !important;
+        margin-left: 1rem !important;
+    }
+
+    #listing_payment {
+        width: 100% !important;
+    }
+
+    .protection-plan {
+        width: 100% !important;
+    }
+
+    .premium-text {
+        width: 100%;
+    }
+
+    .responsive-plans-screen {
+        margin-left: 0 !important;
+        margin: 0 auto !important;
+    }
+
+    .boxes {
+        display: flex;
+        flex-direction: row !important;
+    }
+
+    .box-1 {
+        margin: 0 auto;
+        margin-top: 20px;
+    }
+
+    .accordion-button::after {
+        display: none;
+    }
+
+    button.accordion-button img.arrow-right {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%) rotate(0deg);
+        right: 20px;
+        transition: 0.4s;
+    }
+
+    .accordion-button:not(.collapsed) img.arrow-right {
+        transform: translateY(-50%) rotate(90deg);
+        transition: 0.4s;
+    }
+
+    .accordion-body {
+        text-align: left;
+    }
+
+    .accordion-link-btn a {
+        color: #336AEA;
+        font-family: Rubik;
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+        text-decoration-line: underline;
+    }
+
+    button.accordion-button {
+        margin-top: 0px;
+    }
+
+    .boxes img {
+        width: 172px !important;
+        margin: 0 auto;
+    }
+
+    .asignees-status {
+        display: flex;
+    }
+
+    .asignees-status {
+        margin-top: 20px !important;
+    }
+
+    .menu-icon svg {
+        display: block;
+    }
+
+    aside.active {
+        left: 0 !important;
+        background: rgb(234 240 253) !important;
+        max-width: 320px !important;
+        top: 122px !important;
+        z-index: 3 !important;
+    }
+
+    button.add-btn {
+        width: 232px;
+    }
+
+    .terms a {
+        font-size: 13px;
+    }
+
+    .box-text {
+        align-items: center;
+    }
+
+    .box-text h1 {
+        font-size: 14px;
+    }
+
+    .boxes {
+        align-items: center;
+    }
+
+    .box-text h2 {
+        font-size: 14px;
+    }
+
+    .box-1:first-child {
+        margin-top: 20px !important;
+    }
+
+    .rental-container {
+        width: 100% !important;
+        margin: 0 !important;
+    }
+
+    .rental-title-listing h1 {
+        margin: 0 !important;
+    }
+
+    .main-box-content {
+        /* padding-block: 200px !important; */
+        text-align: center;
+    }
+
+    .main-box-content h1 {
+        font-size: 25px !important;
+    }
+
+    .main-box-content h3 {
+        font-size: 14px !important;
+        line-height: 19px;
+    }
+
+    .title-box {
+        border: none;
+        margin: 0;
+    }
+
+    .main-box-content button {
+        margin-block: 14px !important;
+        width: 122px !important;
+        height: 34px !important;
+    }
+
+    .main-box-content button a {
+        font-size: 15px !important;
+    }
+
+    .main-box-content a {
+        font-size: 13px;
+    }
+
+    .title-box h3 {
+        font-size: 11px;
+    }
+
+    div.controls {
+        padding-inline: 15px !important;
+    }
+
+    div.pagination ul li {
+        width: 20px !important;
+        height: 20px !important;
+    }
+
+    div.controls button {
+        width: 65px !important;
+        height: 26px !important;
+        font-size: 11px !important;
+    }
+
+    div.controls button svg {
+        display: none !important;
+    }
+
+    .table-responsive {
+        display: block !important;
+    }
+
+    .filter span {}
+
+    .filter-list {
+        display: none !important;
+    }
+
+    .fisrt-profile img {
+        width: 60px !important;
+        height: 60px !important;
+    }
+
+    .keyless-img img {
+        width: 75px !important;
+        height: 12px !important;
+    }
+
+    .profiler-comment p {
+        width: auto !important;
+        font-size: 8px !important;
+    }
+
+
+}
+
+@media screen and (min-width: 769px) {
+    .rental-container .heading {
+        display: none;
+    }
+}
+
+@media (max-width:768px) {
+
+    body .mobileBottomNav .menu__box {
+        height: auto !important;
+    }
+
+    .bell-icon-notication:nth-child(2) {
+        display: none;
+    }
+
+    .rental-container .heading {
+        position: sticky;
+        left: 0px;
+        width: 100%;
+        color: white;
+        font-style: normal;
+        font-weight: 600;
+        line-height: normal;
+        font-size: 18px;
+        padding: 14px 0;
+        justify-content: center;
+        align-items: center;
+        background: #336AEA;
+        font-family: 'Rubik', sans-serif;
+        margin-bottom: 10px;
+        text-align: center;
+    }
+
+    .rental-box-content {
+        display: none;
+    }
+
+    .rental-container {
+        padding: 0px !important;
+    }
+
+    .rental-box-title ul li h1 {
+        display: none;
+    }
+
+    .rental-container .request-box {
+        padding: 0px !important;
+        border: 1px solid #336AEA;
+    }
+
+    .rental-container .rental-box-title ul li:nth-child(1) {
+        display: none;
+    }
+
+    .rental-container .rental-box-title ul li {
+        width: 20%;
+    }
+
+    .rental-box-title ul li a {
+        width: 100% !important;
+        border-radius: 0px;
+        border: 1px solid #E4E4E7;
+    }
+
+    .rental-box-title ul li a.active {
+        border: none;
+    }
+
+    .request-box {
+        border-radius: 0px !important;
+    }
+
+    header nav .profile {
+        margin-right: 0px !important;
+    }
+
+    header nav .profile .name,
+    header nav .profile .caret {
+        display: none !important;
+
+    }
+
+    .row.rental-container .dataTable thead>tr>th.sorting {
+        min-width: auto !important;
+        width: auto !important;
+    }
+
+    .offcanvas-end {
+        width: 100% !important;
+    }
+
+    .page.settings .card.settings_profile .card_body {
+        padding: 24px 20px;
+    }
+
+    .page.settings .settings_profile .card_body form .form-group {
+        width: 100%;
+    }
+
+    .browse-box .text-center {
+        padding: 0 20px
+    }
+
+    .browse-box div.justify-content-between {
+        margin-top: 20px
+    }
+
+    .browse-box div.justify-content-between button {
+        padding: 10px 19px !important;
+    }
+
+    .page.referrals>.left {
+        justify-content: center;
+        flex-direction: column;
+    }
+
+    .card.fat .card_body {
+        padding: 24px 30px;
+    }
+
+    section#notifications .wrapper .mobile-close {
+        opacity: 1;
+    }
+
+    section#notifications .wrapper .desktop-close {
+        opacity: 0;
+    }
+
+    .request-box .table-div table.tm_table {
+        border-collapse: collapse;
+        width: 1050px !important;
+    }
+
+    .box-text h1 {
+        font-size: 16px;
+    }
+
+    .box-text h2 {
+        font-size: 20px;
+    }
+
+    .accordion-button::after {
+        display: none;
+    }
+
+    .driver-view-main {
+        width: auto;
+    }
+
+    .driver-cards-row {
+        flex-direction: column !important;
+        align-items: flex-start;
+        gap: 18px;
+    }
+
+    .owner-profile .container-fluid .rating-comments .row .col-md-12 .fisrt-profile .profiler-comment p {
+        font-size: 16px !important;
+    }
+
+    .driver-card.driver-card-profile {
+        order: -1;
+    }
+
+    .owner-profile .container-fluid,
+    .owner-profile .container-fluid .rating-comments {
+        border-radius: 0 !important;
+    }
+
+    .driver-id h1 {
+        font-size: 30px;
+    }
+
+    .driver-card {
+        width: 100%;
+    }
+
+    .rating-comments {
+        padding: 24px 0px 24px 0px;
+        ;
+    }
+
+    /* .tracker-price span {
+        width: 276px;
+    } */
+
+    .wallet-box-1 span.text {
+        font-size: 22px;
+    }
+
+    .title-box h1 {
+        font-size: 11px;
+    }
+
+    .wallet-box-1 {
+        padding: 32px 18px 0px 18px;
+    }
+
+    .wallet-box-1 strong {
+        font-size: 22px;
+    }
+
+    .wallet-box-1 span.text-gray {
+        font-size: 22px;
+    }
+
+    .table td {
+        padding-inline: 26px !important;
+    }
+
+    button.accordion-button img.arrow-right {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%) rotate(0deg);
+        right: 20px;
+        transition: 0.4s;
+    }
+
+    .accordion-button:not(.collapsed) img.arrow-right {
+        transform: translateY(-50%) rotate(90deg);
+        transition: 0.4s;
+    }
+
+    .accordion-body {
+        text-align: left;
+    }
+
+    .accordion-link-btn a {
+        color: #336AEA;
+        font-family: Rubik;
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+        text-decoration-line: underline;
+    }
+
+    .insert-img {
+        /* display: block !important; */
+        margin-left: 10px;
+    }
+
+    .premium-text.doc-content {
+        display: flex;
+        flex-direction: column;
+        padding-bottom: 10px !important;
+        justify-content: center;
+
+        text-align: center;
+    }
+
+    .calendar {
+        margin-top: 0px;
+    }
+
+    .responsive-screen {
+        width: 352px;
+        margin: 0 auto;
+    }
+
+    .responsive-space {
+        padding-top: 148px;
+    }
+
+    .protection-plan {
+        width: 100% !important;
+    }
+
+    .rentals-main-listing2.responsive-screen.responsive-plans-screen {
+        width: 100%;
+    }
+
+    .responsive-plans-screen {
+        margin-left: 43px;
+        width: 100%;
+    }
+
+    .inner-box-footer {
+        justify-content: start;
+        gap: 20px;
+    }
+
+    .earn-text {
+        text-align: center;
+        margin: 0 auto;
+    }
+
+    /* div.pricing::after {
+        bottom: 65px;
+    } */
+
+    #topbar {
+        width: 100%;
+    }
+
+    .car-img-box p {
+        /* display: none; */
+    }
+
+    .rentals-main-listing2.responsive-screen.car-image-box {
+        width: 100% !important;
+    }
+
+    .insert-img {
+        /* display: block !important; */
+        margin-left: 10px;
+    }
+
+    output.image_display {
+        margin-bottom: 20px;
+    }
+
+    .progress-box {
+        padding: 0px;
+        border: none;
+    }
+
+    /* .rentals-main-listing2.responsive-screen{
+        padding-bottom: 19% !important;
+    } */
+    output.image_display {
+        width: 100%;
+    }
+
+    .screen-none {
+        display: none;
+    }
+
+    .fee-title {
+        display: none;
+    }
+
+    .screen-responsive {
+        width: 100%;
+    }
+
+    .true-block {
+        display: block;
+    }
+
+    .none-element {
+        /* width: auto !important; */
+    }
+
+    .bank-info {
+        margin-left: 12px;
+    }
+
+    .card-field {
+        width: 333px;
+    }
+
+    input#card {
+        width: 360px;
+    }
+
+    .card {
+        /* left: 49.5%; */
+    }
+
+    .card-tick {
+        /* right: 7.8%; */
+    }
+
+    input#card-holder {
+        /* width: 360px; */
+    }
+
+    .digits {
+        display: block;
+    }
+
+    div.listing-txt {
+        padding-right: 0px;
+    }
+
+    .rentals-main {
+        padding: 0;
+        border-radius: 0;
+    }
+
+    .rental-title {
+        padding: 14px 0;
+        justify-content: center;
+        align-items: center;
+        background: #336AEA;
+    }
+
+    .rental-title h1 {
+        color: white;
+        font-size: 18px;
+        padding: 0;
+    }
+
+    .rental-title a {
+        display: none;
+    }
+
+    .asignees-status {
+        gap: 18px;
+    }
+
+    .asignees-status h1 {
+        width: 310px;
+        justify-content: space-between;
+        padding: 18px 28px;
+        background: #336AEA1A;
+    }
+
+    .asignees-status h1 strong {
+        font-size: 25px;
+        line-height: 29px;
+        color: #141F2B;
+    }
+
+    .asignees-status h1:last-child {
+        padding-bottom: 18px !important;
+    }
+
+    .asignees-status {
+        margin-bottom: 20px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+
+    .page.settings .card.settings_profile {
+        border-radius: 0px !important;
+        border: 1px solid #336AEA !important;
+    }
+
+
+    table.dataTable.no-footer {
+        width: 900px !important;
+    }
+
+    .dataTables_wrapper {
+        overflow-x: scroll;
+    }
+
+    .dashboard table.dataTable thead>tr>th.sorting {
+        min-width: 200px !important;
+        width: 200px !important;
+    }
+
+    table.dataTable thead>tr>th.sorting {
+        min-width: 275px !important;
+        width: 275px !important;
+    }
+
+    table.tm_table tbody td {
+        font-size: 16px;
+    }
+
+    .box-1 {
+        border-radius: 0;
+    }
+
+    .rentals-main {
+        height: auto !important;
+        padding-bottom: 20px;
+    }
+
+    .rental-box-title ul {
+        flex-wrap: wrap;
+    }
+
+    .row.rental-container.listing-container .tm_table tbody td:nth-last-child(1) {
+        padding: 0 10px !important;
+    }
+
+    .page.chats.dashboard>.left {
+        padding: 0 !important;
+        width: 100% !important;
+        margin: 0 !important;
+    }
+
+    .page.dashboard.chats.chat-article-container {
+        position: relative;
+        top: 0;
+        left: 0;
+        width: 100%;
+        border: 0px !important;
+        padding: 0px !important;
+        z-index: 10000;
+        border: none !important;
+        height: calc(100vh - 54px) !important;
+        top: 0 !important;
+    }
+
+    .page.chats>.left .card_head {
+        height: 63px;
+        background: #336AEA;
+        color: white !important;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 !important;
+        font-size: 18px !important;
+        font-weight: 700 !important;
+    }
+
+    .page.chats>.left .searchBar {
+        width: calc(100% - 40px);
+        height: 48px;
+        border: 1px solid #D9D9D9;
+        padding-left: 11px;
+        padding-right: 11px;
+        position: relative;
+        display: flex;
+        margin: 0 20px;
+        margin-top: 20px;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .page.chats>.left .searchBar .searchResults {
+        position: absolute;
+        display: flex;
+        background: white;
+        width: 100%;
+        left: 0;
+        top: 100%;
+        box-shadow: 5px 5px 10px #c0c0c052;
+        border-radius: 0 0 16px 16px;
+    }
+
+    .page.chats>.left .searchBar .searchResults .user {
+        padding: 10px;
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        justify-content: flex-start;
+    }
+
+    .page.chats>.left .searchBar .searchResults .user img {
+        width: 45px;
+        height: 45px;
+        border-radius: 100%;
+    }
+
+    .page.chats>.left .searchBar .searchResults .user h2 {
+        font-size: 16px;
+        line-height: 18px;
+        color: #383838;
+    }
+
+    .page.chats>.left .searchBar input {
+        width: -webkit-fill-available;
+        height: 100%;
+        font-size: 16px;
+        border: 0;
+        background: transparent;
+        outline: none;
+    }
+
+    .page.chats>.left .card_body .contact {
+        padding-left: 20px !important;
+        padding-right: 20px !important;
+    }
+
+    .page.chats>.right {
+        padding: 0 !important;
+        margin-top: 0;
+        margin: 0 !important;
+        height: 100%;
+    }
+
+    .page.chats>.right .card_head {
+        background: #336AEA;
+        height: 63px !important;
+        padding: 16px 10px !important;
+    }
+
+    .page.chats>.right .card_head .head_main .title {
+        color: white !important;
+    }
+
+    .page.chats>.right .card_head .img {
+        width: 40px !important;
+        height: 40px !important;
+
+    }
+
+    .page.chats>.right .card_head .chat_head {
+        margin-left: 40px !important;
+    }
+
+    .page.chats>.right .card_head .chat_close {
+        height: 25px;
+    }
+
+    .page.chats>.right .card_head .head_main {
+        display: flex;
+        align-items: center;
+    }
+
+    .page.chats>.right .card_head .head_main .time {
+        display: none;
+    }
+
+    .page.chats>.right .card_body {
+        padding: 24px 20px 16px !important;
+        padding-top: 0px !important;
+    }
+
+    .page.chats>.right .card_body .texts_area .text {
+        margin-bottom: 15px !important;
+        display: flex !important;
+    }
+
+    .page.chats>.right .card_body .texts_area .text .img {
+        display: flex !important;
+    }
+
+    .page.chats>.right .card_body .texts_area {
+        height: calc(100vh - 110px) !important;
+        margin-top: 5px !important;
+        max-height: 100% !important;
+        padding-bottom: 35px !important;
+    }
+
+    .page.chats>.right .card_body .texts_area .text .text_area {
+        background: #346BEA !important;
+        border-top-right-radius: 0 !important;
+        font-size: 16px !important;
+        padding: 10px 30px 12px 13px !important;
+
+    }
+
+    .page.chats>.right .card_body .texts_area .text.receive .text_area {
+        background: #EBF1FD !important;
+        color: #383838 !important;
+    }
+
+    .page.chats>.right .card_head .chat_close::after,
+    .page.chats>.right .card_head .chat_close::before {
+        display: none;
+    }
+
+    .page.chats>.right .card_head .chat_close {
+        height: 25px;
+        position: absolute !important;
+        background: url('data:image/svg+xml,<svg width="11" height="20" viewBox="0 0 11 20" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M8.96867 18.7373L1.27637 10.4614L8.96867 2.18555" fill="%23336AEA"/><path d="M8.96867 18.7373L1.27637 10.4614L8.96867 2.18555" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>');
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: contain;
+    }
+
+    .page.chats>.right .card_body .input_area .input-group textarea {
+        border-radius: 0px !important;
+        min-height: 36px;
+    }
+
+    .page.chats>.right .card_body .texts_area .text .text_area svg path {
+        fill: #336AEA
+    }
+
+    .page.chats>.right .card_body .texts_area .text.receive .text_area svg path {
+        fill: #EBF1FD !important;
+    }
+
+    .page.chats>.right .card_body .texts_area .text .text_area .time {
+        font-size: 13px;
+    }
+
+    .wallet-box-1 strong {
+        font-size: 22px;
+    }
+
+    .page.chats>.right .card_body .texts_area .text .text_area .triangle_icon {
+        top: 0;
+    }
+
+    .page.chats>.right .card_body .texts_area .text.receive .text_area,
+    .page.chats>.right .card_body .texts_area .text.send .text_area {
+        border-radius: 10px !important;
+    }
+
+    .page.chats>.right .card_body .texts_area .text.receive .text_area {
+        border-top-left-radius: 0 !important;
+        border-top-right-radius: 10px !important;
+    }
+
+    .page.chats>.right .card_body .texts_area .text.send .text_area .triangle_icon {
+        top: 0 !important;
+    }
+
+    .page.chats>.right .card_body .texts_area .text .img {
+        margin-right: 0 !important;
+    }
+
+    .page.chats>.right .card_body .texts_area .text.receive .text_area .triangle_icon {
+        transform: rotate(107deg) !important;
+        top: 0 !important;
+        left: -9px !important;
+    }
+
+    .page.wallet>.left>.balance_row .card {
+        height: 174px;
+        min-height: 174px !important;
+        padding: 0 !important;
+        border-radius: 0 !important;
+    }
+
+    .page.wallet>.left>.balance_row .card .card_title {
+        background: #336AEA;
+        color: white !important;
+        text-align: center;
+        padding-bottom: 0;
+        height: 40px;
+    }
+
+    .page.wallet>.left>.balance_row .card .value {
+        font-size: 59px !important;
+        text-align: center;
+        font-weight: 500;
+
+    }
+
+    .page.wallet>.left>.balance_row .card.total_trans .value {
+        font-size: 50px;
+    }
+
+    .page.wallet>.left>.main_title_row .buttons_right .button.blue {
+        border-radius: 0 !important;
+    }
+
+    #listing_helpful,
+    #listing_getting_started,
+    #listing_address,
+    #listing_documents,
+    #listing_tracker,
+    #listing_car_info,
+    #listing_plans,
+    #listing_pricing {
+        padding: 0 !important;
+        margin: auto !important;
+        width: 100% !important;
+        border-radius: 0;
+    }
+
+    html .select-box select,
+    .box-content input:not(.form-check-input),
+    .box-content textarea {
+        border-radius: 0 !important;
+    }
+
+    button.exit {
+        border: 1px solid #336aea;
+    }
+
+    .rental-box-content {
+        color: white !important;
+        padding: 0;
+        height: 40px;
+        display: flex;
+        align-items: center;
+        object-fit: contain;
+        padding-left: 18px;
+    }
+
+    .rental-title-listing {
+        width: 100%;
+        border-bottom: 1px solid #e0e0e0;
+        padding: 14px 14px 12px 14px;
+    }
+
+    article {
+        padding-bottom: 60px !important;
+    }
+
+    .rental-title-listing h1 {
+        color: white;
+    }
+
+    .box-content .form-check h1 {
+        margin-bottom: 0 !important;
+    }
+
+    #listing_creation_progress,
+    #listing_getting_started,
+    #listing_pricing~#listing_helpful,
+    #listing_getting_started~#listing_helpful {
+        margin: 0 !important;
+        width: 100% !important;
+        padding: 0;
+        border-radius: 0;
+    }
+
+    .listing-article .container-fluid form .row {
+        flex-direction: column;
+        padding: 0;
+        margin: auto;
+    }
+
+    .box-content ol li {
+        line-height: 17px;
+        color: #141F2B;
+        margin-bottom: 7px;
+    }
+
+    .box-content ol {
+        margin-bottom: 30px;
+    }
+
+    .box-content button.start {
+        border-radius: 0;
+    }
+
+    .box-content h1 {
+        line-height: 20px;
+        color: #141F2B;
+        font-weight: 600;
+        margin-bottom: 20px;
+    }
+
+    #listing_helpful .rental-title-listing {
+        background: #336AEA40;
+    }
+
+    #listing_helpful .rental-title-listing h1 {
+
+        color: #336AEA;
+    }
+
+    .helpful-box h1 {}
+
+    #listing_creation_progress {
+        padding-bottom: 30px;
+        order: 3;
+    }
+
+    .rentals-main-listing2 .box-content .description-box,
+    .rentals-main-listing2 .box-content .car-info-box,
+    .rentals-main-listing2.listing_car_info .box-content>.d-flex {
+        padding: 20px 18px 20px 18px !important;
+    }
+
+    .rentals-main-listing2:not(#listing_getting_started) .box-content>.d-flex {
+        padding: 0 18px 18px;
+    }
+
+    .rentals-main-listing2#listing_pricing .box-content .car-info-box {
+        padding-bottom: 30px !important;
+        margin-bottom: 0px !important;
+    }
+
+    .rentals-main-listing2#listing_pricing .box-content .car-info-box p {
+        margin-bottom: 10px !important;
+        letter-spacing: 0 !important;
+        line-height: 18px !important;
+    }
+
+    .rentals-main-listing2#listing_pricing .box-content .car-info-box label {
+        margin-bottom: -5px;
+    }
+
+    .rentals-main-listing2#listing_pricing .box-content>.d-flex {
+        margin-top: 0 !important;
+    }
+
+    #listing_images {
+        padding: 0 !important;
+    }
+
+    .tm_listing_car_images .car-img-box {
+        padding: 24px 18px !important;
+    }
+
+    .tm_listing_car_images .progress-box,
+    .tm_listing_car_images .browse-box,
+    .tm_listing_car_images .browse-box label,
+    #listing_images,
+    .tm_listing_car_images output.image_display {
+        border-radius: 0 !important;
+    }
+
+    .owner-profile .container-fluid {
+        padding: 0 !important;
+    }
+
+    .owner-profile .container-fluid .rental-title-listing {
+        padding-bottom: 0;
+    }
+
+    .owner-profile .container-fluid .verify-message-row {
+        padding: 0 1rem !important;
+    }
+
+    .owner-profile .container-fluid,
+    .owner-profile .container-fluid .rating-comments {
+        margin: 48px 20px;
+        padding-top: 0 !important;
+        border-radius: 0;
+    }
+
+    .owner-profile .container-fluid .rating-comments .row .col-md-12 {
+        padding: 0 20px;
+    }
+
+    .owner-profile .container-fluid .btn-primary {
+        border-radius: 0;
+    }
+
+    .owner-profile .container-fluid .review-title h1 {
+        background: #336AEA;
+        color: white !important;
+        padding: 0;
+        height: 40px;
+        display: flex;
+        align-items: center;
+        object-fit: contain;
+        padding-left: 18px;
+    }
+
+    .protection-plan-title {
+        background: white;
+        font-weight: 400;
+        font-size: 16px;
+        height: max-content !important;
+        margin-bottom: 12px;
+    }
+
+    .protection-plan-title h1 {
+        color: #141F2B !important;
+
+    }
+
+    output.image_display,
+    button.start {
+        border-radius: 0;
+    }
+
+    output.image_display {
+        width: 307px;
+        height: 156px;
+    }
+
+    .doc-content {
+        padding: 0 15px !important;
+    }
+
+    .premium-text.doc-content div div {
+        margin-top: 0 !important;
+    }
+
+    #listing_documents div.d-flex:nth-last-child(1) {
+        padding: 0 20px 20px;
+    }
+
+    #listing_payment {
+        margin: 0 !important;
+    }
+
+    #listing_payment .fee-box {
+        padding: 0;
+        border-radius: 0;
+    }
+
+    #listing_payment .fee-box button,
+    select.banking-field,
+    a.payment_button,
+    #listing_payment .fee-box .right-box {
+        border-radius: 0 !important;
+    }
+
+    .bank-info {
+        margin-left: 0 !important;
+    }
+
+    #listing_payment .fee-box .bank-info .row>div,
+    #listing_payment .fee-box .col-md-12 {
+        padding: 0;
+    }
+
+    #listing_payment .card-field,
+    #listing_payment input {
+        border-radius: 0;
+    }
+
+    .listing-article .container-fluid form:has(#listing_payment) .row {
+        display: flex;
+        flex-direction: column-reverse;
+    }
+
+    .listing-article .container-fluid form:has(#listing_payment) #listing_creation_progress {
+        padding: 0 !important;
+        padding-bottom: 32px !important;
+        order: 0 !important;
+    }
+
+    #listing_payment .fee-box:nth-last-child(1) .account-text {
+        width: 100%;
+    }
+
+    #listing_payment .fee-box:nth-last-child(1) .account-text h3 {
+        font-weight: 400;
+        line-height: 18px;
+    }
+
+}
+
+@media (max-width:767px) {
+
+    #topbar {
+        flex-direction: column;
+        width: 100%;
+        height: auto;
+        padding: 0px 18px;
+        height: 122px;
+    }
+
+    .fee-box.responsive-screen.screen-responsive {
+        width: 100% !important;
+    }
+
+    .card {
+        /* left: 2.7% !important; */
+    }
+
+    .card-tick {
+        /* right: 53.8% !important; */
+    }
+
+    #topbar .wrapper {
+        flex-direction: column;
+    }
+
+    #topbar .wrapper .left {
+        width: 35%;
+    }
+
+    .page.profile.dashboard.article-container {
+        padding-top: 90px !important;
+    }
+
+    #topbar .wrapper .left a {
+        width: 100%;
+    }
+
+    #topbar .wrapper .left a img {
+        width: auto;
+    }
+
+    /* .left {
+        margin: 0;
+        position: absolute;
+        left: 20px;
+        top: 15px;
+    } */
+
+    /* .right {
+        margin: 0;
+        position: absolute;
+        right: -20px;
+        top: 10px;
+    } */
+
+    #topbar .wrapper .right .button {
+        display: none;
+    }
+
+    .middle {
+        position: absolute;
+        right: -6px;
+        bottom: 10px;
+    }
+
+    #topbar .wrapper .middle {
+        width: 75%;
+    }
+
+    .menu-icon {
+        left: 20px;
+        bottom: 26px;
+        display: block;
+        cursor: pointer;
+    }
+
+    #aside {
+        left: -200%;
+        transition: 0.3s;
+    }
+
+    article {
+        padding-left: 0;
+    }
+
+    .boxes {
+        flex-direction: column !important;
+    }
+
+    .box-1 {
+        width: 95%;
+    }
+
+    .box-1:first-child {
+        margin-top: 30px;
+    }
+
+    .table-responsive {
+        display: block;
+    }
+
+    .accordion {
+        display: none;
+    }
+
+    .navbar-brand {
+        margin: 0;
+    }
+
+    .profile {
+        /* margin-top: 15px; */
+        gap: 12px;
+        justify-content: center;
+        margin-left: 0;
+    }
+
+    .search {
+        width: 90%;
+        /* margin-top: 15px; */
+    }
+
+    .boxes img {
+        width: 70%;
+        margin: 0 auto;
+    }
+
+    #aside button.close {
+        display: block;
+    }
+
+    button.menu-icon {
+        width: 40px;
+        height: 35px;
+        border: none;
+        background: blue;
+        border-radius: 8px;
+        position: absolute;
+        top: 115px;
+        left: 0;
+        right: 0;
+        margin: 0 auto;
+        display: block;
+    }
+
+    svg.bi.bi-list {
+        width: 100%;
+        height: 100%;
+        color: white;
+    }
+
+    .rentals-main {
+        text-align: center;
+    }
+
+    #topbar .wrapper .left {
+        width: 140px !important;
+    }
+
+    #topbar .wrapper .left a img {
+        width: 100% !important;
+    }
+
+    /* .footer {
+        display: flex;
+        justify-content: center;
+    } */
+
+    .footer::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 6px;
+        width: 134px;
+        height: 3px;
+        border-radius: 12px;
+        background-color: #141F2B;
+        margin: 0 auto;
+    }
+
+    .footer .icons {
+        padding-inline: 35px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+    }
+
+    .footer .icons a {
+        width: 26px;
+        height: 26px;
+        position: relative;
+    }
+
+    .footer .icons a::before {
+        content: "";
+        position: absolute;
+        top: -56%;
+        width: 82px;
+        height: 2px;
+        background: #336AEA;
+        left: -30px;
+        display: none;
+    }
+
+    .footer .icons a:first-child:before {
+        left: -35px;
+        width: 95px;
+    }
+
+    .footer .icons a:last-child:before {
+        left: -33px;
+        width: 95px;
+    }
+
+    .footer .icons a:hover img.static-img {
+        display: none;
+    }
+
+    .footer .icons a:hover img.img-hvr {
+        display: block;
+    }
+
+    .footer .icons a.current img.static-img {
+        display: none;
+    }
+
+    .footer .icons a.current img.img-hvr {
+        display: block;
+    }
+
+    .footer .icons a img.static-img {
+        display: block;
+    }
+
+    .footer .icons a img.img-hvr {
+        display: none;
+    }
+
+    .footer .icons a:hover::before {
+        display: block;
+    }
+
+    .footer .icons a.current::before {
+        display: block;
+    }
+
+    .footer .icons a img {
+        width: 100%;
+    }
+
+    div.text {
+        display: block !important;
+    }
+
+    #topbar .wrapper .right .profile_section .main .img {
+        margin-right: -5px !important;
+    }
+
+    .accordion-button::after {
+        display: none;
+    }
+
+    button.accordion-button img.arrow-right {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%) rotate(0deg);
+        right: 20px;
+        transition: 0.4s;
+    }
+
+    .accordion-button:not(.collapsed) img.arrow-right {
+        transform: translateY(-50%) rotate(90deg);
+        transition: 0.4s;
+    }
+
+    .accordion-body {
+        text-align: left;
+    }
+
+    .accordion-link-btn a {
+        color: #336AEA;
+        font-family: Rubik;
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+        text-decoration-line: underline;
+    }
+
+    .responsive-screen {
+        /* width: 500px !important; */
+        margin: 0 auto;
+    }
+
+    .protection-plan {
+        width: 100% !important;
+    }
+
+    .premium-text {
+        width: 100%;
+    }
+
+    .responsive-plans-screen {
+        margin-left: 0 !important;
+        margin: 0 auto !important;
+    }
+
+
+    .accordion-button {
+        margin-top: 0 !important;
+    }
+
+    .rental-container {
+        width: 100% !important;
+        margin: 0 !important;
+    }
+
+}
+
+@media (max-width:701px) {
+
+
+    .rental-container .rental-box-title ul li:nth-child(1) {
+        width: 100% !important;
+    }
+
+    .profile {
+        gap: 6px;
+        margin-right: 6px;
+    }
+
+    .profile a {
+        color: #141F2B;
+        font-family: Rubik;
+        font-size: 14px;
+        font-style: normal;
+        font-weight: 600;
+        line-height: normal;
+        margin: 0px;
+        text-decoration: none;
+    }
+
+    header nav .profile .name {
+        display: none;
+    }
+
+    header nav .profile .dropdown_trigger img:nth-child(3) {
+        display: none;
+    }
+
+
+
+
+
+    /* .mobile-text-box {
+        width: 100% !important;
+    } */
+    /* Rental Request Page Media Query  */
+
+    .request-page-title-listing,
+    .request-page-box-title {
+        padding: 0;
+    }
+
+    .request-page-title-listing ul {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+
+    .request-page-title-listing ul .order-div {
+        display: flex;
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .request-page-box-title {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        align-items: flex-start !important;
+    }
+
+    .request-box-search {
+        width: 100%
+    }
+
+    .request-order-first {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .rental-main-box-content,
+    .past-main-box-content,
+    .current-main-box-content {
+        padding-top: 104px;
+        padding-bottom: 43px;
+    }
+}
+
+@media (max-width:684px) {
+
+    .page.profile .account_verification .driver_nin input,
+    .page.profile .account_verification .driver_bvn input {
+        width: auto !important;
+    }
+
+    .upload_box .upload_progress .top_row .title {
+        font-size: 16px;
+    }
+
+    section#notifications .wrapper .close_button {
+        height: 60px;
+    }
+
+    section#notifications .wrapper {
+        width: 100%;
+    }
+
+    section#notifications .wrapper .main_area .not_list {
+        padding: 25px 19px 25px 21px;
+    }
+
+    .protection-plan {
+        width: 100% !important;
+    }
+
+    .calendar {
+        margin-top: -8%;
+        margin-left: 12px;
+    }
+
+    .inner-box-footer {
+        justify-content: start;
+        gap: 20px;
+    }
+
+    .earn-text {
+        text-align: center;
+        margin: 0 auto;
+    }
+
+    /* #header {
+        display: none;
+    } */
+
+    .rentals-main-listing2.responsive-screen.car-image-box {
+        width: 100% !important;
+    }
+
+    .insert-img {
+        /* display: block !important; */
+        margin-left: 10px;
+    }
+
+    output.image_display {
+        margin-bottom: 20px;
+    }
+
+    .progress-box {
+        padding: 0px;
+        border: none;
+    }
+
+    .rentals-main-listing2.responsive-screen {
+        padding-bottom: 19% !important;
+    }
+
+    output.image_display {
+        width: 100%;
+    }
+
+
+    .bank-info span {
+        display: none;
+    }
+
+    .card_payment_redirect span {
+        display: block !important
+    }
+
+    .number-pagination {
+        display: none !important;
+    }
+
+    .number-pagination-mobile {
+        display: flex;
+        gap: 16px;
+        justify-content: center;
+        margin-top: 16px;
+    }
+
+    .number-pagination-mobile button {
+        padding: 8px 14px;
+        /* display: flex; */
+        width: 48px;
+        height: 36px;
+        gap: 8px;
+        border-radius: 8px;
+        border: 1px solid #D0D5DD;
+        background: white;
+        box-shadow: 0px 1px 2px 0px rgba(16, 24, 40, 0.05);
+        color: #141F2B;
+        font-family: Rubik;
+        font-size: 14px;
+        font-style: normal;
+        font-weight: 500;
+    }
+
+}
+
+.page.dashboard>.right.map {
+    width: 26%;
+    height: calc(100vh - 90px);
+    position: fixed;
+    right: 0;
+    margin-top: 5px;
+}
+
+.page.dashboard>.right #map {
+    width: 100%;
+    height: 100%;
+}
+
+@media (max-width:675px) {
+    .table-responsive {
+        display: none;
+    }
+
+    .card {
+        /* left: 7.2% !important; */
+    }
+
+    .card-tick {
+        /* right: 42.8% !important; */
+    }
+
+    .title-box {
+        width: 100%;
+    }
+
+    .listing-filter-title-box {
+        flex-direction: column;
+        align-items: flex-start !important;
+        gap: 8px;
+    }
+
+    .listing-heading-filter {
+        width: 100%;
+        display: flex;
+        justify-content: space-between !important;
+    }
+
+    .listing-search {
+        width: 100%;
+    }
+
+    .accordion {
+        display: block;
+    }
+
+    .accordion-button::after {
+        display: none;
+    }
+
+    button.accordion-button img.arrow-right {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%) rotate(0deg);
+        right: 20px;
+        transition: 0.4s;
+    }
+
+    .accordion-button:not(.collapsed) img.arrow-right {
+        transform: translateY(-50%) rotate(90deg);
+        transition: 0.4s;
+    }
+
+    .accordion-body {
+        text-align: left;
+    }
+
+    .accordion-link-btn a {
+        color: #336AEA;
+        font-family: Rubik;
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+        text-decoration-line: underline;
+    }
+
+
+    .responsive-screen {
+        width: 96% !important;
+        margin: 0 auto;
+    }
+
+    /* #header {
+        display: none;
+    } */
+
+    #topbar {
+        width: 100%;
+    }
+
+    .car-img-box p {
+        /* display: none; */
+    }
+
+    .rentals-main-listing2.responsive-screen.car-image-box {
+        width: 100% !important;
+    }
+
+    .insert-img {
+        /* display: block !important; */
+        margin-left: 10px;
+    }
+
+    output.image_display {
+        margin-bottom: 20px;
+    }
+
+    .progress-box {
+        padding: 0px;
+        border: none;
+    }
+
+    /* .rentals-main-listing2.responsive-screen{
+        padding-bottom: 19% !important;
+    } */
+    output.image_display {
+        width: 100%;
+    }
+}
+
+@media (max-width:667px) {
+    .protection-plan {
+        width: 100% !important;
+    }
+
+    button.wallet-btn {
+        padding: 10px;
+        margin-top: -8px;
+    }
+
+    .wallet-title h1 {
+        font-size: 22px;
+    }
+
+    .wallet-counter {
+        display: block !important;
+        margin-right: 0;
+
+    }
+
+    .wallet-box-1 {
+        margin-bottom: 15px;
+        padding: 32px 18px 13px 18px;
+    }
+
+    .wallet-box-1 span.text {
+        padding-bottom: 13px;
+    }
+
+
+    .inner-box-footer {
+        justify-content: start;
+        gap: 20px;
+    }
+
+    .calendar {
+        margin-top: -8%;
+        margin-left: 12px;
+    }
+
+    .earn-text {
+        text-align: center;
+        margin: 0 auto;
+    }
+
+    /* #header {
+        display: none;
+    } */
+
+    .rentals-main-listing2.responsive-screen.car-image-box {
+        width: 100% !important;
+    }
+
+    .insert-img {
+        /* display: block !important; */
+        margin-left: 10px;
+    }
+
+    .driver-view-main {
+        width: auto;
+    }
+
+    output.image_display {
+        margin-bottom: 20px;
+    }
+
+    .progress-box {
+        padding: 0px;
+        border: none;
+    }
+
+    .rentals-main-listing2.responsive-screen {
+        padding-bottom: 19% !important;
+    }
+
+    output.image_display {
+        width: 100%;
+    }
+
+    .bank-info span {
+        display: block !important;
+    }
+
+    #card_payment_redirect .bank-info span {
+        display: block !important
+    }
+
+    .screen-none {
+        display: none;
+    }
+
+    .bank-info {
+        margin-left: 10px;
+    }
+
+    .fee-box-content.fee-title {
+        display: none;
+    }
+
+    .card {
+        /* left: 8.5%; */
+    }
+
+    .card-tick {
+        /* right: 20.8%; */
+    }
+}
+
+@media (max-width:625px) {
+    .listing-canvas-detail {
+        width: 80%;
+    }
+
+    .canvas-icon {
+        flex-direction: column;
+        padding-top: 0;
+        gap: 12px;
+    }
+
+    .detail-listing {
+        height: 100px;
+        padding-bottom: 11px !important;
+        box-sizing: content-box;
+    }
+
+    .canvas-icon span {
+        display: none;
+    }
+
+    .canvas-icon a {
+        margin-right: 0 !important;
+    }
+
+    .page.profile .account_verification .driver_photos .front_photo,
+    .page.profile .account_verification .driver_photos .side_photo {
+        width: 50%;
+    }
+
+    .upload_photo {
+        width: 100%;
+    }
+
+    .table-responsive {
+        display: none;
+    }
+
+    .accordion {
+        display: block;
+    }
+
+    .accordion-button::after {
+        display: none;
+    }
+
+    button.accordion-button img.arrow-right {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%) rotate(0deg);
+        right: 20px;
+        transition: 0.4s;
+    }
+
+    .accordion-button:not(.collapsed) img.arrow-right {
+        transform: translateY(-50%) rotate(90deg);
+        transition: 0.4s;
+    }
+
+    .accordion-body {
+        text-align: left;
+    }
+
+    .accordion-link-btn a {
+        color: #336AEA;
+        font-family: Rubik;
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+        text-decoration-line: underline;
+    }
+
+    .responsive-screen {
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    .accordion-button {
+        margin-top: 20px !important;
+    }
+
+    .car-info-box {
+        padding: 24px 4px 24px 16px;
+    }
+
+    .listing-select-box-container {
+        flex-direction: column;
+    }
+
+    .listing-select-box {
+        width: 100%;
+    }
+
+    .tracker-price span {
+        width: 100%;
+    }
+}
+
+@media (max-width:500px) {
+    .mobiletable {
+        position: relative;
+        display: block !important;
+        height: calc(100% - 180px);
+        overflow: scroll;
+    }
+
+    #header {
+        z-index: 11;
+    }
+
+    table.dataTable.no-footer {
+        padding: 0px !important;
+    }
+
+    #svgContainer {
+        left: 11px !important;
+        top: 10px !important;
+    }
+
+    .mobiletable .tableHead {
+        display: flex;
+        padding: 0px;
+        margin-top: 0px;
+        border-bottom: 1px solid #336AEA;
+    }
+
+    .box-content,
+    .rentals-main-listing3 .helpful-content {
+        padding: 18px 20px 30px 18px !important;
+    }
+
+    .rental-box-content,
+    .rental-title-listing {
+        padding-left: 18px !important;
+    }
+
+    .mobiletable .tableHead tr {
+        width: 100%;
+        display: flex;
+    }
+
+    .mobiletable .tableHead th {
+        text-transform: uppercase;
+        font-size: 16px;
+        border: 0;
+        color: #336AEA;
+        font-weight: 600;
+        width: 50% !important;
+        min-width: 50% !important;
+    }
+
+
+    .mobiletable .tableHead th:nth-child(1) {
+        width: 50% !important;
+        padding-left: 30px;
+        min-width: 45% !important;
+    }
+
+    .mobiletable .tableBody {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .mobiletable .tableBody .row {
+        display: flex;
+        margin: 0;
+        padding: 15px 0;
+        border-bottom: 1px solid #E0E0E0;
+    }
+
+    .mobiletable .tableBody td {
+        font-size: 16px;
+        width: 50%;
+        box-sizing: border-box;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding-right: 30px;
+        color: #727272;
+        padding: 0;
+        padding-right: 30px;
+    }
+
+    .mobiletable .tableBody .row td .pills {
+        display: flex;
+        max-width: 119px;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        row-gap: 7px;
+    }
+
+    .mobiletable .tableBody .row td .pills .pill svg {
+        width: 5px;
+        height: 5px;
+    }
+
+    .mobiletable .tableBody .row td .pills>.pill {
+        width: 118px;
+        height: 19px;
+        border-radius: 50px;
+        padding-left: 8px;
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        font-size: 10px;
+    }
+
+    .mobiletable .tableBody .row td .pills>a .pill {
+        margin: auto;
+        display: flex;
+        justify-content: center;
+    }
+
+    .mobiletable .tableBody .row td .pills>a .pill svg {
+        display: none;
+    }
+
+    .mobiletable .tableBody .row td .pills>a {
+        width: 57px;
+        height: 22px;
+    }
+
+    .mobiletable .tableBody .row td .pills>a .pill {
+        font-size: 14px;
+        color: #336AEA;
+    }
+
+    .mobiletable .tableBody .row td .pills .pill.yellow_pill {
+        background: #FEF9C3;
+    }
+
+    .mobiletable .tableBody .row td .pills .pill.yellow_pill {
+        color: #383838;
+    }
+
+    .mobiletable .tableBody .row td .pills .pill.yellow_pill svg circle {
+        fill: #FFD748;
+    }
+
+    .mobiletable .tableBody .row td .pills .pill.blue_pill {
+        background: rgb(51 106 234 / 20%);
+    }
+
+    .mobiletable .tableBody .row td .pills .pill.blue_pill svg circle {
+        fill: #33A8EA;
+    }
+
+    .mobiletable .tableBody .row td .pills .pill.green_pill {
+        background: #DCFCE7;
+    }
+
+    .mobiletable .tableBody .row td .pills .pill.green_pill svg circle {
+        fill: #22C55E;
+    }
+
+    .mobiletable .tableBody .tdRightArrowMb {
+        height: 16px;
+    }
+
+    .mobiletable .tableBody td:nth-child(1) {
+        width: 50%;
+        padding-left: 30px;
+        padding-right: 0;
+        box-sizing: border-box;
+    }
+
+    .DetailsMb {
+        flex-direction: column;
+    }
+
+    .DetailsMb .InnerRow {
+        display: flex;
+        padding: 15px 0;
+        align-items: center;
+        border-bottom: 1px solid #E4E4E7;
+    }
+
+    .page.transactions>.left>.orders .top_row {
+        padding: 12px 31px;
+        display: flex;
+        align-items: center;
+        border-bottom: 1px solid #E0E0E0;
+        justify-content: center;
+    }
+
+    .orders_table {
+        padding: 0 10px;
+    }
+
+    .DetailsMb {
+        display: none;
+        position: fixed;
+        padding-top: 50px;
+        background: white;
+        padding-bottom: 80px;
+        width: 100%;
+        z-index: 10;
+        height: max-content;
+        padding-top: 0;
+        width: calc(100% - 20px);
+        left: 50%;
+        transform: translateX(-50%);
+        top: 90px;
+        border: 1px solid #336AEA;
+        padding: 0;
+    }
+
+    .chats.dashboard {
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+    }
+
+    .rental-title-listing.rental-box-title ul {
+        padding: 0 10px 10px 10px;
+    }
+
+    .rental-container .mobiletable .tableHead {
+        background: #336AEA1A;
+        height: 49px;
+    }
+
+    .chats.dashboard>.left {
+        width: 100% !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        border-radius: 0 !important;
+        border: none !important;
+    }
+
+    #chat_text {
+        padding: 7px 65px 6px 15px !important;
+        padding: 7px 65px 6px 15px !important;
+        min-height: 36px !important;
+        height: 36px;
+    }
+
+    .chats.dashboard>.right {
+
+        margin: 0 !important;
+        padding: 0 !important;
+        border-radius: 0 !important;
+        border: none !important;
+    }
+
+    .page.chats>.right .card_body .texts_area .text.send .text_area,
+    .page.chats>.right .card_body .texts_area .text.receive .text_area {
+        width: 74% !important;
+    }
+
+    .mobiletable {
+        position: relative;
+        display: block !important;
+    }
+
+    .mobiletable .tableHead {
+        display: flex;
+        padding: 15px 0;
+        border-bottom: 1px solid #E0E0E0;
+    }
+
+    .mobiletable .tableHead th {
+        font-size: 16px;
+        color: #336AEA;
+        font-weight: 600;
+        width: 55%;
+    }
+
+    .rental-title h1 {
+        font-size: 20px;
+        font-weight: 600;
+        line-height: 23px;
+    }
+
+    span.status-pending,
+    span.status {
+        margin-left: 0;
+    }
+
+    .DetailsMb {
+        flex-direction: column;
+    }
+
+    .DetailsMb .InnerRow {
+        display: flex;
+        padding: 15px 0;
+        text-align: left;
+        align-items: center;
+        border-bottom: 1px solid #E4E4E7;
+    }
+
+    .mobiletable {
+        position: relative;
+        display: block !important;
+        font-family: Rubik, sans-serif;
+        height: calc(100% - 180px);
+        overflow: scroll;
+    }
+
+    .mobiletable .tableHead {
+        height: 40px;
+        border-bottom: 1px solid #336AEA;
+        margin: 0 10px;
+        display: flex;
+        padding: 0px;
+        margin-top: 0px;
+    }
+
+    .mobiletable .tableHead th:nth-child(1) {
+        width: 60%;
+        padding-left: 15px;
+    }
+
+    .mobiletable .tableHead th:nth-child(2) {
+        width: 20%;
+    }
+
+    .mobiletable .tableHead th {
+        display: flex;
+        align-items: center;
+        font-size: 16px;
+        align-items: center;
+        display: flex;
+        color: #336AEA;
+        font-weight: 600;
+        text-transform: uppercase;
+        font-family: Rubik, sans-serif;
+    }
+
+    .mobiletable .tableHead tr {
+        width: 100%;
+        display: flex;
+    }
+
+
+    .mobiletable .tableBody {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .mobiletable .tableBody .row {
+        display: flex;
+        margin: 0;
+        padding: 15px 0;
+        border-bottom: 1px solid #E0E0E0;
+    }
+
+    .mobiletable .tableBody td:nth-child(2) {
+        justify-content: flex-end;
+        gap: 20px;
+    }
+
+    .mobiletable .tableBody td .pill {
+        width: 92px;
+        height: 19px;
+        border-radius: 50px;
+        font-size: 10px;
+        line-height: 11px;
+        color: #383838;
+        display: flex;
+        gap: 6px;
+        padding-left: 8px;
+    }
+
+    .mobiletable .tableBody td .pill.green_pill {
+        background: #DCFCE7;
+
+    }
+
+    .mobiletable .tableBody td .pill.green_pill svg path {
+        fill: #22C55E;
+    }
+
+    .retal-responsive .mobiletable .tableBody td {
+        width: 40%;
+    }
+
+    .retal-responsive .mobiletable .tableBody td:nth-child(1) {
+        width: 59%;
+    }
+
+    .retal-responsive .mobiletable th {
+        text-align: left;
+        width: 40%;
+        display: flex;
+        align-items: center;
+    }
+
+    .retal-responsive .mobiletable th:nth-child(1) {
+        width: 59%;
+    }
+
+    .mobiletable .tableBody td {
+        font-size: 16px;
+        width: 55%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding-right: 30px;
+        color: #727272;
+        padding: 0;
+        padding-left: 15px;
+        padding-right: 30px;
+    }
+
+    .mobiletable .tableBody td:nth-child(1) {
+        width: 45%;
+        padding-left: 25px;
+        padding-right: 0;
+    }
+
+    .DetailsMb {
+        display: none;
+        position: fixed;
+        padding-top: 50px;
+        background: white;
+        padding-bottom: 80px;
+        width: 100%;
+        z-index: 10;
+        height: max-content;
+        padding-top: 0;
+        width: calc(100% - 20px);
+        left: 50%;
+        transform: translateX(-50%);
+        top: 90px;
+        border: 1px solid #336AEA;
+        padding: 0;
+        height: max-content;
+    }
+
+    @media screen and (max-height : 768px) {
+        .DetailsMb {
+            overflow: scroll;
+            max-height: 600px;
+        }
+
+    }
+
+    .DetailsMb img.table-img {
+        width: -webkit-fill-available;
+        height: 248px;
+        max-height: max-content;
+        margin: 0 10px;
+
+    }
+
+
+    .mobileMap {
+        display: block !important
+    }
+
+    .DetailsMb .left {
+        padding-left: 40px;
+        padding-right: 15px;
+    }
+
+    .DetailsMb .right {
+        padding-left: 30px;
+    }
+
+    .DetailsMb .right,
+    .DetailsMb .left {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+        justify-content: center;
+        height: 100%;
+        width: 50%;
+    }
+
+    .DetailsMb .right .pill {
+        margin-left: 0;
+    }
+
+    .DetailsMb .top {
+        min-height: 36px;
+        width: 100%;
+        background: #336AEA;
+        color: white;
+        font-weight: 600;
+        position: relative;
+        margin-bottom: 52px;
+
+        font-size: 18px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .DetailsMb .left h2 {
+        font-size: 16px;
+        line-height: 27px;
+        font-weight: 400;
+        color: #336AEA;
+        text-transform: uppercase;
+    }
+
+
+    .DetailsMb .right p {
+        font-size: 16px;
+        width: 100%;
+        line-height: 27px;
+        padding-left: 0 !important;
+        color: #727272;
+        text-transform: capitalize;
+        word-wrap: break-word;
+        padding-right: 10px;
+    }
+
+    .DetailsMb .right a {
+        /* background: #336AEA33; */
+        width: 57px;
+        height: 22px;
+    }
+
+    .DetailsMb .right a:has(.yellow_pill),
+    .DetailsMb .right a:has(.green_pill),
+    .DetailsMb .right a:has(.blue_pill) {
+        background: transparent;
+    }
+
+    .DetailsMb .right>.pill {
+        width: 118px !important;
+    }
+
+    .DetailsMb .right a .pill {
+        font-size: 14px;
+        width: 100%;
+        padding: 0;
+        background-color: none !important;
+        height: 100%;
+        color: #336AEA !important;
+        margin: auto;
+        display: flex;
+        justify-content: center;
+        border-radius: 0 !important;
+    }
+
+    .DetailsMb .right a .yellow_pill {
+        color: #383838 !important;
+    }
+
+    .DetailsMb .right a .pill svg {
+        display: none;
+    }
+
+    .DetailsMb .right:has(a) {
+        width: max-content;
+        max-width: 152px;
+        gap: 0 !important;
+        row-gap: 7px !important;
+        flex-direction: row;
+    }
+
+    .DetailsMb .right {
+        display: flex;
+        max-width: 119px;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        row-gap: 7px;
+    }
+
+    .DetailsMb .right img {
+        min-width: 163px;
+    }
+
+    .DetailsMb .right .pill {
+        display: flex;
+        gap: 8px;
+        width: 100px !important;
+        height: 26px;
+        border-radius: 50px;
+        font-size: 12px;
+        align-items: center;
+        padding-left: 8px;
+    }
+
+    .DetailsMb .InnerRow .review {
+        width: 100px !important;
+    }
+
+    .DetailsMb .right .pill.blue_pill {
+        background: #DCFCE7;
+        color: #14532D;
+    }
+
+    .DetailsMb .right .pill.blue_pill svg path {
+        fill: #22C55E;
+    }
+
+    .DetailsMb .right .pill.yellow_pill {
+        color: #383838;
+        background: #FEF9C3;
+    }
+
+    .DetailsMb .right .pill.yellow_pill svg circle {
+        fill: #FACC15;
+    }
+
+    .DetailsMb .right .pill.green_pill {
+        background: #DCFCE7;
+    }
+
+    .DetailsMb .right .pill.green_pill svg circle {
+        fill: #33A8EA;
+    }
+
+    .DetailsMb .closeDetailsMb {
+        position: absolute;
+        left: 8px;
+    }
+
+    .fee-box-content .fee-box-1 {
+        width: 100%;
+        padding-left: 7px !important;
+    }
+
+    .account-footer ul {
+        margin-left: 10px;
+    }
+
+    .tm_listing_car_images .insert-img {
+        margin-left: 0 !important;
+    }
+
+    .premium-text.doc-content {
+        width: 100% !important
+    }
+
+    .listing-article {
+        padding-top: 100px;
+    }
+
+    #listing_address .box-content #map {
+        height: 268px !important;
+        margin-bottom: 30px !important;
+    }
+
+    .car-image-box {
+        padding: 20px 16px 49px 16px;
+    }
+
+    .rentals-main-listing2,
+    .rentals-main-listing3 {
+        padding: 32px 16px
+    }
+
+    .box-content,
+    .rental-title-listing,
+    .rentals-main-listing3 .helpful-content {
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    .bank-info {
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+    }
+
+    .fee-box .rental-title-listing {
+        padding-left: 10px !important;
+    }
+
+    .mobiletable .tableHead h2:nth-child(1) {
+        width: 45%;
+        padding-left: 30px;
+    }
+
+    .mobiletable .tableBody .row {
+        display: flex;
+        margin: 0;
+        padding: 15px 0;
+        border-bottom: 1px solid #E0E0E0;
+    }
+
+    .mobiletable .tableBody p {
+        font-size: 16px;
+        width: 55%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding-right: 30px;
+        color: #727272;
+        padding: 0;
+        padding-left: 15px;
+        padding-right: 30px;
+    }
+
+    .mobiletable .tableBody p:nth-child(1) {
+        width: 45%;
+        padding-left: 30px;
+        padding-right: 0;
+    }
+
+    table.tm_table {
+        display: none
+    }
+
+    .mobiletable .tableBody .row .DetailsMb {
+        display: none;
+        position: absolute;
+        padding-top: 50px;
+        background: white;
+        padding-bottom: 80px;
+        top: 0;
+        height: 100%;
+        overflow: scroll;
+        width: 100%;
+    }
+
+    .mobileMap {
+        display: block !important
+    }
+
+    .mobiletable .tableBody .row .DetailsMb .left {
+        padding-left: 40px;
+        padding-right: 15px;
+        /* border-right: 1px solid #E0E0E0; */
+    }
+
+    .mobiletable .tableBody .row .DetailsMb .right {
+        padding-left: 30px;
+    }
+
+    .mobiletable .tableBody .row .DetailsMb .right,
+    .mobiletable .tableBody .row .DetailsMb .left {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+        width: 50%;
+    }
+
+    .mobiletable .tableBody .row .DetailsMb .left h2 {
+        font-size: 16px;
+        line-height: 27px;
+        font-weight: 600;
+        color: #336AEA;
+        text-transform: uppercase;
+    }
+
+    .mobiletable .tableBody .row .DetailsMb .right p {
+        font-size: 16px;
+        width: 100%;
+        line-height: 27px;
+        padding-left: 0 !important;
+        color: #727272;
+        text-transform: capitalize;
+    }
+
+    .mobiletable .tableBody .row .DetailsMb .right .pills {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .mobiletable .tableBody .row .DetailsMb .right .pill {
+        display: flex;
+        gap: 8px;
+        width: 100px;
+        height: 26px;
+        border-radius: 50px;
+        font-size: 12px;
+        align-items: center;
+        padding-left: 8px;
+    }
+
+    .mobiletable .tableBody .row .DetailsMb .right .pill.blue_pill {
+        background: #DCFCE7;
+        color: #14532D;
+    }
+
+    .rental-container .rental-box-title ul li {
+        width: max-content;
+        padding: 0;
+    }
+
+    .rental-container .rental-box-title ul li a {
+        padding: 0 5px;
+    }
+
+    #DataTables_Table_1_wrapper>table.dataTable.no-footer {
+        display: none !important;
+    }
+
+    .mobiletable .tableBody .row .DetailsMb .right .pill.blue_pill svg path {
+        fill: #22C55E;
+    }
+
+    .mobiletable .tableBody .row .DetailsMb .right .pill.yellow_pill {
+        color: #14532D;
+        background: #FEF9C3;
+    }
+
+    .mobiletable .tableBody .row .DetailsMb .right .pill.yellow_pill svg path {
+        fill: #FACC15;
+    }
+
+    .mobiletable .tableBody .row .DetailsMb .closeDetailsMb {
+        position: absolute;
+        top: 20px;
+        transform: rotate(180deg);
+        left: 5%;
+    }
+
+    .chats.dashboard {
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+    }
+
+    .chats.dashboard>.left {
+        width: 100% !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        border-radius: 0 !important;
+        border: none !important;
+    }
+
+    .page.referrals>.left .card .card_body {
+        padding: 43px 7px !important;
+    }
+
+    .chats.dashboard>.right {
+
+        margin: 0 !important;
+        padding: 0 !important;
+        border-radius: 0 !important;
+        border: none !important;
+    }
+
+    .page.chats>.right .card_body {
+        padding: 24px 10px 16px !important;
+        display: flex !important;
+        flex-direction: column !important;
+        min-height: calc(100% - 70px) !important;
+    }
+
+    .page.chats>.right .card_body .input_area .input-group input {
+        padding: 15px !important;
+        height: 56px;
+    }
+
+    .page.chats>.right .card_body .texts_area .text.send .text_area {
+        padding: 25px 20px 13px 12px !important;
+    }
+
+    .page.chats>.right .card_head {
+        padding: 15px 15px !important;
+    }
+
+    .page.chats>.right .card_head {
+        padding: 0px 10px !important;
+        padding-bottom: 10px !important;
+    }
+
+    .page.chats>.right .card_body {
+        padding: 0 10px !important;
+    }
+
+    .dataTables_wrapper .dataTables_paginate {
+        display: flex;
+        justify-content: center;
+        gap: 16px;
+    }
+
+    .dataTables_paginate .paginate_button.previous,
+    .dataTables_paginate .paginate_button.next {
+        font-size: 0;
+        padding: 12px 18px;
+    }
+
+    .page.wallet>.left>.balance_row .card {
+        width: 100% !important;
+    }
+
+    .wallet.dashboard .dashboard-left-full {
+        padding-left: 1rem !important;
+    }
+
+    .page.settings .settings_profile .card_body .top_section {
+        margin-top: 50px;
+        justify-content: flex-start !important;
+    }
+
+    .page.settings .settings_profile .card_body .top_section .edit_button {
+        margin-top: -150px;
+        position: absolute;
+        right: 20px;
+    }
+
+    .page.settings .tab.account .add_account .form-group:has(#no_business) {
+        white-space: inherit;
+    }
+
+    .page.settings .tab.account .add_account .form-group:has(#no_business) label {
+        line-height: 24px !important;
+
+    }
+
+    .payment_section {
+        padding: 0 !important;
+    }
+
+    .page.settings .tab.account .add_account .form-group {
+        width: 100%;
+    }
+
+    .page.profile .account_verification .driver_photos .front_photo,
+    .page.profile .account_verification .driver_photos .side_photo {
+        width: 100% !important;
+        display: flex !important;
+        justify-content: center;
+    }
+
+    .page.profile .account_verification .driver_photos .card_body {
+        flex-direction: column;
+    }
+
+    .upload_photo {
+        width: 255px !important;
+        height: 255px !important;
+    }
+
+    .page.profile .account_verification .driver_photos .front_photo,
+    .page.profile .account_verification .driver_photos .side_photo {
+        padding: 24px 12px !important;
+        margin: 0 !important;
+    }
+
+    .bottom-rental-view {
+        flex-direction: column !important;
+    }
+
+    .bottom-rental-view .rental-view {
+        width: 100% !important;
+    }
+
+    .page.profile .payment_information .payment_option .option .block.cvv,
+    .page.profile .payment_information .payment_option .option .block.expiry,
+    .page.profile .payment_information .payment_option .option .block.receipt {
+        flex-direction: column;
+    }
+
+    .page.profile .payment_information .payment_option .option .block.cvv .right,
+    .page.profile .payment_information .payment_option .option .block.expiry .right,
+    .page.profile .payment_information .payment_option .option .block.receipt .right {
+        max-width: 100%;
+    }
+}
+
+@media (max-width:450px) {
+    header nav .profile .dropdown_trigger img {
+        height: 30px !important;
+        width: 30px !important;
+    }
+
+    nav.navbar .navbar-brand img {
+        height: 24px !important;
+    }
+
+    .detail-listing {
+        height: 72px;
+    }
+
+    .page.dashboard.chats.chat-article-container {
+        height: 100vh;
+    }
+
+    .box-content ol li {
+        font-size: 15px;
+        letter-spacing: normal;
+        margin-bottom: 0;
+    }
+
+    .premium-text.doc-content div h1,
+    .calendar h1 {
+        font-family: 'Rubik', sans-serif;
+        text-align: left;
+    }
+
+    .calendar input,
+    .premium-text.doc-content div input {
+        width: 100%;
+        border-radius: 0;
+    }
+
+    #listing_creation_progress {
+        order: 0;
+    }
+
+    #listing_payment .fee-box-content {
+        padding: 12.5px 0px 36px 2px;
+    }
+
+    #listing_payment .bank-info {
+        margin-top: 30px !important;
+    }
+
+    #listing_payment .bank-info .digits,
+    #listing_payment .bank-info .account-info,
+    #listing_payment .bank-info .bank-submited-info {
+        padding: 0 18px;
+    }
+
+    #listing_payment .bank-info .account-info h4,
+    #listing_payment .bank-info .bank-submited-info h4 {
+        line-height: 10px;
+        font-weight: 400;
+    }
+
+    #listing_payment .fee-box .cvv-number button {
+        width: 133px;
+        height: 45px;
+        padding: 0;
+    }
+
+    #listing_payment .fee-box .cvv-number {
+        margin-bottom: 0;
+        width: max-content;
+    }
+
+    #listing_payment .bank-info .digits .digits-text {
+        width: max-content;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 4px;
+    }
+
+    #listing_payment .fee-box .bank-info>.row {
+        flex-direction: column !important;
+    }
+
+    #listing_payment .fee-box .bank-info .row>.d-flex:nth-last-child(1) {
+        padding: 0 18px;
+        margin-top: 31px !important;
+    }
+
+    .or_line {
+        font-size: 18px !important;
+        line-height: 12px !important;
+        margin-top: 30px;
+    }
+
+    .or_line::before {
+        left: -6rem;
+        height: 1px;
+    }
+
+    .or_line::after {
+        right: -6rem;
+        height: 1px;
+    }
+
+    #listing_payment a.payment_button {
+        margin-top: 30px;
+        margin-bottom: 32px;
+    }
+
+    #listing_payment .bank-info .digits {
+        display: flex;
+    }
+
+    #listing_payment .bank-info .digits h5 {
+        font-weight: 400;
+        line-height: 1;
+    }
+
+    #listing_payment .bank-info .digits span {
+        line-height: 1;
+
+    }
+
+    #listing_payment .fee-box:nth-last-child(1) .rental-title-listing {
+        background: #336AEA40;
+        margin-bottom: 5px;
+
+    }
+
+    #listing_payment .fee-box:nth-last-child(1) .account-footer ul {
+        margin: 0;
+        padding: 0 18px;
+    }
+
+    #listing_payment .fee-box:nth-last-child(1) .account-footer ul li {
+        font-size: 14px;
+        line-height: 16px;
+        color: #8F92A1;
+        list-style: disc;
+        margin-left: 20px;
+    }
+
+    #listing_payment .fee-box:nth-last-child(1) .fee-box-content {
+        padding-bottom: 17.5px !important;
+    }
+
+    #listing_payment .fee-box:nth-last-child(1) .rental-title-listing h1 {
+        color: #336AEA;
+    }
+
+    #listing_payment .bank-info .card-field {
+        margin-bottom: 15px;
+        height: 40px;
+    }
+
+    #listing_payment .bank-info .card-field input,
+    #listing_payment .bank-info .card-field select.banking-field {
+        height: 100%;
+        padding: 0 10px;
+    }
+
+    #listing_payment .fee-box-content .fee-box-1 {
+        padding: 7.5px 18px !important;
+    }
+
+    #listing_payment .fee-box-content .total-fee-box h3 {
+        width: max-content;
+        font-weight: 500;
+    }
+
+    #listing_payment .fee-box-content>div {
+        margin-bottom: 7.5px !important;
+    }
+
+    #listing_payment .fee-box-content .total-amount {
+        width: 129px;
+        height: 40px;
+    }
+
+    #listing_payment .fee-box-content .total-amount h3 {
+        font-weight: 500;
+    }
+
+    #listing_payment .fee-box-content .fee-box-1 .listing-txt h3 {
+        font-weight: 400;
+    }
+
+    #listing_payment .fee-box-content .fee-box-1 .right-box {
+        height: 40px;
+        width: 129px;
+    }
+
+    .premium-text.doc-content div input {
+        margin-bottom: 20px;
+    }
+
+    .protection-plan-title h1 {
+        font-weight: 400;
+    }
+
+    .driver-cards-row .driver-id .driver_dp {
+        width: 100px;
+        height: 100px;
+
+    }
+
+    output.image_display label {
+        font-weight: 400;
+        color: #8F92A1;
+    }
+
+    .verified img {
+        width: 20px;
+    }
+
+    .driver-id h1 {
+        font-size: 24px;
+    }
+
+    .fisrt-profile img {
+        width: 45px !important;
+        height: 45px !important;
+    }
+
+    .owner-profile .container-fluid .rating-comments .row .col-md-12 .fisrt-profile .profiler-comment p {
+        font-size: 14px !important;
+    }
+
+    .owner-profile .container-fluid .rating-comments .row.pb-4 {
+        width: max-content;
+        margin: 0 10px !important;
+    }
+
+    .owner-profile .container-fluid,
+    .owner-profile .container-fluid .rating-comments {
+        margin: 48px 10px;
+    }
+
+    .owner-profile .container-fluid .rating-comments .row .col-md-12 {
+        padding: 0;
+    }
+
+    .owner-profile .container-fluid .review-title {
+        height: 36px;
+    }
+
+    .owner-profile .container-fluid .review-title h1 {
+        font-size: 17px;
+        line-height: 21px;
+        height: 36px;
+    }
+
+    .rentals-main-listing2#listing_pricing .box-content .car-info-box span.earn-txt {
+        margin-top: -5px !important;
+    }
+
+    .rentals-main-listing2 .box-content .description-box,
+    .rentals-main-listing2 .box-content .car-info-box,
+    .rentals-main-listing2 .box-content>.d-flex {
+        padding: 0 !important;
+    }
+
+    .rentals-main-listing2 .box-content .car-info-box {
+        padding-bottom: 30px !important;
+        margin-bottom: 20px !important;
+        gap: 15px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    select#monthly-discount,
+    select#weekly-discount,
+    input#daily-price {
+        margin: 10px 0 !important;
+        margin-bottom: 10px !important;
+    }
+
+    .rentals-main-listing2#listing_pricing .box-content .car-info-box {
+        gap: 0;
+    }
+
+    .rentals-main-listing2#listing_pricing .box-content .car-info-box label {
+        margin-top: 10px;
+    }
+
+
+    #listing_car_info .car-info-box .select-box select {
+        height: 35px;
+    }
+
+    #listing_car_info .description-box h3 {
+        font-weight: 400;
+    }
+
+    #listing_car_info .description-box p {
+        font-size: 14px;
+        letter-spacing: 0;
+        line-height: 16px;
+    }
+
+    #listing_car_info .car-info-box .d-flex:has(.select-box:nth-child(2)) .select-box {
+        width: 48% !important;
+    }
+
+    .car-info-box span.earn-txt {
+        margin: 0 !important;
+    }
+
+    .rental-title-listing h1 {
+        font-size: 17px;
+    }
+
+    .box-content label {
+        font-weight: 400;
+        line-height: 15px !important;
+        height: max-content !important;
+        margin-bottom: 10px;
+    }
+
+    #listing_car_info .car-info-box>div {
+        margin-bottom: 0 !important;
+    }
+
+    #listing_images {
+        margin: 0 !important;
+        width: 100% !important;
+    }
+
+    #listing_images .tm_listing_car_images .car-img-box {
+        padding: 0 !important;
+    }
+
+    .tm_listing_car_images .car-img-box p {
+        letter-spacing: 0 !important;
+        margin-bottom: 35px !important;
+    }
+
+    .tm_listing_car_images .insert-img #gallery {
+        width: 100%;
+        justify-content: flex-start;
+    }
+
+    .tm_listing_car_images output.image_display label {
+        height: 100% !important;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding-top: 23px !important;
+        ;
+    }
+
+    .tm_listing_car_images output.image_display svg {
+        width: 24px;
+        height: 29px;
+    }
+
+    .tm_listing_car_images .browse-box label {
+        height: 35px !important;
+    }
+
+    .tm_listing_car_images .progress-box {
+        padding: 10px 10px 15px 10px;
+    }
+
+    .tm_listing_car_images #file_progress {
+        height: 11px !important;
+    }
+
+    .tm_listing_car_images .progress-txt-dummy h1 {
+        font-size: 9.5px;
+    }
+
+    .tm_listing_car_images output.image_display {
+        margin-bottom: 0 !important;
+    }
+
+    .tm_listing_car_images .browse-box {
+        margin-bottom: 0 !important;
+        position: relative;
+        margin-top: 50px;
+    }
+
+    .tm_listing_car_images .browse-box::before {
+        top: -29px;
+        content: "Upload Files";
+        position: absolute;
+        font-size: 16px;
+        color: #141F2B;
+    }
+
+    .tm_listing_car_images #cancelButton svg {
+        width: 9px;
+    }
+
+    .tm_listing_car_images img.image_display,
+    .tm_listing_car_images output.image_display {
+        width: 125px;
+        border-radius: 0;
+        height: 156px;
+    }
+
+    .box-content label span {
+        line-height: 10px;
+    }
+
+    #listing_car_info .car-info-box .select-box input.form-check-input {
+        width: 12px;
+        height: 12px;
+    }
+
+    .box-content textarea {
+        margin-top: 0 !important;
+    }
+
+    .rental-container .rental-box-content {
+        height: 0px;
+    }
+
+    .box-content h1 {
+        font-size: 17px;
+        line-height: 20px;
+    }
+
+    .rentals-main-listing2 .box-content>.d-flex {
+        margin-top: 30px;
+    }
+
+    .box-content .form-check h1 {
+        font-weight: 400;
+    }
+
+    .box-content .form-check:nth-child(2) {
+        margin-left: 81px;
+    }
+
+    button.start,
+    button.exit {
+        height: 35px;
+        border: 1px solid #336aea;
+    }
+
+    .helpful-box h1 {
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 10px;
+        margin-bottom: 15px;
+    }
+
+    .helpful-box p {
+        letter-spacing: normal !important;
+        font-size: 14px;
+        line-height: 16px;
+    }
+
+    .rentals-main-listing3 .helpful-content {
+        padding: 18px 20px 5px 18px !important;
+    }
+
+    .box-content ol~.d-flex {
+        margin-top: 5px;
+    }
+
+    .rentals-main-listing2.responsive-screen {
+        padding-bottom: 0 !important;
+    }
+
+    #listing_creation_progress {
+        order: 3;
+    }
+
+    .daily-details h1 {
+        font-size: 16px;
+        min-width: 150px;
+        margin-right: 25px;
+    }
+
+    .page.wallet>.left>.balance_row .card {
+        margin-bottom: 20px !important;
+    }
+
+    .page.wallet>.left>.main_title_row {
+        align-items: center;
+    }
+
+    .page.wallet>.left>.main_title_row .title_left {
+        font-size: 24px !important;
+        line-height: 28px !important;
+    }
+
+    .page.wallet>.left>.orders .top_row.card_top_row,
+    .page.wallet>.left>.balance_row .card .card_title {
+        font-size: 18px !important;
+        height: 36px;
+        align-items: center;
+        display: flex;
+        padding-top: 0 !important;
+        justify-content: center;
+        padding-bottom: 0 !important;
+    }
+
+    .canvas-content.canvas-footer .listing-status img {
+        height: 24px;
+        width: 12px;
+    }
+
+    .page.wallet>.left>.main_title_row .buttons_right .button.blue {
+        font-size: 14px !important;
+        padding: 13px 25px !important;
+    }
+
+    .page.dashboard {
+        flex-direction: column !important;
+    }
+
+    .mobiletable .tableBody td {
+        padding-right: 0 !important;
+    }
+
+    div#chat_right {
+        padding: 0 !important;
+    }
+
+    .right-box {
+        width: 132px;
+    }
+
+    #listing_payment .fee-box-content .total-fee-box .total-amount {
+        width: 132px;
+    }
+
+    .values {
+        padding-left: 0;
+    }
+
+    .box-1:first-child,
+    .box-1 {
+        margin-top: 0 !important;
+    }
+
+    .box-text {
+        align-items: center;
+        flex-direction: column;
+        gap: 23px;
+    }
+
+    .box-text h1 {
+        font-size: 22px;
+        font-weight: 500;
+        color: #8F92A1;
+    }
+
+    .box-text h2 {
+        font-size: 60px;
+        font-weight: 500;
+        color: #383838;
+        line-height: 41px;
+    }
+
+    .rental-title h1,
+    .mobiletable .tableHead h2:nth-child(1),
+    .mobiletable .tableBody p:nth-child(1) {
+        padding-left: 0 !important;
+    }
+
+    .listing-canvas-detail {
+        padding-left: 0;
+        gap: 5px;
+    }
+
+    .calendar {
+        margin-left: 0;
+        margin-bottom: 15px;
+    }
+
+    .calendar h1 {
+
+        text-align: left;
+    }
+
+    .calendar input {
+        margin-left: 0;
+        display: block;
+    }
+
+    .details {
+        padding: 35px 0px 10px 0px !important;
+        height: auto !important;
+    }
+
+    .listing-values h5 {
+        padding-left: 0;
+    }
+
+    .canvas-icon img {
+        width: 16px !important;
+    }
+
+    .page.chats {
+        padding-bottom: 2rem !important;
+        height: 100vh !important;
+        padding-top: calc(135px + 1rem) !important;
+    }
+
+    .chats.dashboard>.right {
+        height: 100% !important;
+        position: absolute;
+        top: 0 !important;
+        padding: 1rem !important;
+        left: 0;
+        z-index: 10 !important;
+    }
+
+    .page.chats>.right .card_body .texts_area {
+        min-height: 90% !important;
+        max-height: 90% !important;
+    }
+
+    .page.chats>.right .card_body .texts_area .text.receive .text_area {
+        margin-left: 8px !important;
+        /* width: 85% !important; */
+    }
+
+    .page.chats>.right .card_body .texts_area .text.send .text_area {
+        margin-right: 8px !important;
+        /* width: 85% !important; */
+        margin-left: auto;
+    }
+
+    .page.chats>.right .card_body .texts_area .text.send .img {
+        margin-right: 0px !important;
+        margin-left: 9px !important;
+    }
+
+    .page.chats>.right .card_body .texts_area {
+        padding: 0px 10px;
+    }
+
+    .page.chats>.left .card_body .contact .right_main .title_row .time {
+        font-size: 13px !important;
+        line-height: 100% !important;
+    }
+
+    .page.chats>.left .card_body .contact .right_main .title_row .title {
+        font-weight: 500;
+    }
+
+    .page.chats>.left .card_body .contact .image_left .img {
+        width: 45px;
+        height: 45px;
+    }
+
+    .page.chats>.left .card_body .contact .right_main .summ_row {
+        font-size: 13px !important;
+        line-height: 100% !important;
+    }
+
+    .page.chats>.right .card_head .chat_head {
+        margin-left: 30px;
+    }
+
+    .page.chats>.right .card_head .chat_close {
+        height: 18px !important;
+    }
+
+    .page.chats>.left .searchBar {
+        height: 36px !important
+    }
+
+    .page.chats>.left .searchBar input {
+        font-size: 13px !important;
+    }
+
+    .page.wallet>.left>.main_title_row .title_left {
+        /* font-size: 34px !important; */
+    }
+
+    .wallet.dashboard .dashboard-left-full {
+        padding-top: 0 !important;
+    }
+
+    .page.chats {
+        padding-bottom: 2rem !important;
+        /* padding-top: calc(135px + 1rem) !important; */
+    }
+
+    .chats.dashboard>.right {
+        height: 100% !important;
+        position: absolute;
+        top: 0 !important;
+        left: 0;
+        z-index: 10 !important;
+    }
+
+    .page.chats>.right .card_body .texts_area {
+        min-height: 90% !important;
+        max-height: 100% !important;
+    }
+
+    .page.chats>.right .card_body .texts_area .text.receive .text_area {
+        margin-left: 8px !important;
+        /* width: 85% !important; */
+    }
+
+    .page.chats>.right .card_body .texts_area .text.send .text_area {
+        margin-right: 8px !important;
+        /* width: 85% !important; */
+        margin-left: auto;
+    }
+
+    .page.chats>.right .card_body .texts_area .text.send .img {
+        margin-right: 0px !important;
+        margin-left: 9px !important;
+    }
+
+    .page.chats>.right .card_body .texts_area {
+        padding: 0px 10px;
+    }
+
+    .boxes {
+        gap: 20px !important;
+
+        padding-top: 12px !important;
+        padding-bottom: 21px !important;
+    }
+
+    .box-1 {
+        margin-top: 0 !important;
+        width: 265px !important;
+
+    }
+
+    .rental-title h1 {
+        font-size: 18px;
+        line-height: 21px;
+    }
+
+
+    .asignees-status {
+        margin: 12px 23px;
+    }
+
+    .asignees-status h1 {
+        width: 100%;
+        color: #6A6A6C;
+        padding-bottom: 18px;
+        justify-content: space-between;
+
+    }
+
+    .asignees-status h1 strong {
+        font-weight: 400;
+        padding-left: 0;
+    }
+
+    .asignees-status {
+        gap: 12px;
+        margin-top: 12px !important;
+    }
+
+    .rental-box-title ul li a {
+        width: 138px;
+        height: 31px;
+    }
+
+    .rental-title {
+        margin-bottom: 18px;
+        padding: 12px 0 !important;
+        height: 36px;
+    }
+
+    .retal-responsive:nth-child(1) .rental-title {
+        padding: 18px 0 !important;
+    }
+
+    .rentals-main:has(.table-responsive) .rental-title {
+        padding: 12px 0 !important;
+        height: 36px;
+        margin-bottom: 0;
+    }
+
+    .rentals-main {
+        padding-bottom: 20px;
+        margin-bottom: 30px;
+    }
+
+    .page.chats>.left .card_body .contact {
+        height: auto !important;
+        padding: 12px !important;
+    }
+
+    .page.chats>.right .card_body .texts_area .text {
+        margin-bottom: 10px !important;
+    }
+
+    .page.chats>.right .card_body .texts_area {
+        padding: 0px !important;
+    }
+
+    .page.chats>.left .card_body .contact {
+        height: auto !important;
+    }
+
+    .page.chats>.left .card_body .contact .image_left .img {
+        width: 45px !important;
+        height: 45px !important;
+    }
+
+    article.listing-article .rental-items ul li svg path:nth-child(2) {
+        fill: #D9D9D9;
+    }
+
+    .rental-items {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: auto;
+        margin-top: 25px !important;
+    }
+
+    .rental-items ul {
+        width: max-content;
+    }
+
+    article.listing-article .rental-items ul li {
+        gap: 43px;
+        font-weight: 400;
+    }
+
+    .listing-article .container-fluid form .row {
+        display: grid;
+    }
+}
+
+@media (max-width:414px) {
+    .mobiletable .tableBody td:nth-child(1) {
+        padding-left: 20px;
+        font-size: 15px;
+
+    }
+
+    .mobiletable .tableHead th:nth-child(1) {
+        width: 60%;
+        padding-left: 10px;
+        margin-right: 10px;
+
+    }
+
+    .boxes {
+        align-items: flex-start !important;
+    }
+
+    .box-1 {
+        width: 222px;
+        /* margin-left: 0px; */
+    }
+
+    .menu__box {
+        width: 260px;
+    }
+
+    .item ul li::before {
+        left: -25px;
+    }
+
+    .page.referrals>.left .card.referrals_card .card_body input {
+        min-width: 160px;
+    }
+
+    button.add-btn {
+        padding: 0px 10px;
+        height: 45px;
+        font-size: 14px;
+    }
+
+    .mobiletable .tableBody .row .DetailsMb .right,
+    .mobiletable .tableBody .row .DetailsMb .left {
+        padding-left: 15px !important;
+    }
+
+    .mobile-item {
+        padding: 18px 25px 40px;
+    }
+
+    .responsive-screen {
+        width: 321px !important;
+        margin: 0 auto !important;
+    }
+
+    button.wallet-btn {
+        padding: 10px;
+        margin-top: -8px;
+    }
+
+    .wallet-title h1 {
+        font-size: 22px;
+    }
+
+    .wallet-counter {
+        display: block !important;
+        margin-right: 0;
+
+    }
+
+    .wallet-box-1 {
+        margin-bottom: 15px;
+        padding: 32px 18px 13px 18px;
+    }
+
+    .wallet-box-1 span.text {
+        padding-bottom: 13px;
+    }
+
+    .protection-plan {
+        width: 100% !important;
+    }
+
+    .driver-info {
+        padding-left: 0px;
+    }
+
+    .driver-view-main {
+        width: 390px;
+    }
+
+    .rental-title-listing h1 {
+        font-size: 17px;
+    }
+
+    .premium-text {
+        width: 292px;
+        padding: 8px 0px 0px 30px;
+    }
+
+    .inner-box-footer h1 {
+        font-size: 18px;
+    }
+
+    .star-img span {
+        font-size: 15px;
+    }
+
+    .inner-box-footer {
+        justify-content: start;
+        gap: 26px;
+    }
+
+    .earn-text {
+        text-align: center;
+        margin: 0 auto;
+    }
+
+    .star-img {
+        margin-left: -17px;
+    }
+
+    .box-content label span {
+        font-size: 13px;
+    }
+
+
+    .rentals-main-listing2.responsive-screen.car-image-box {
+        width: 100% !important;
+    }
+
+    .car-img-box p {
+        /* display: none; */
+    }
+
+    .insert-img {
+        /* display: block !important; */
+        justify-content: center !important;
+        margin-left: 10px;
+    }
+
+    output.image_display {
+        margin-bottom: 20px;
+    }
+
+    .progress-box {
+        padding: 0px;
+        border: none;
+    }
+
+    .rentals-main-listing2.responsive-screen {
+        padding-bottom: 19% !important;
+    }
+
+    output.image_display {
+        width: 100%;
+    }
+
+    .premium-text.doc-content {
+        display: block;
+        padding-bottom: 10px !important;
+        text-align: center;
+    }
+
+    .calendar {
+        margin-top: 0px;
+    }
+
+    .tracker-price span {
+        margin-top: 18px;
+    }
+
+    .bank-info span {
+        display: none;
+    }
+
+    #card_payment_redirect span {
+        display: block !important
+    }
+
+    .fee-box.screen-none {
+        display: none;
+    }
+
+    .fee-box-screen {
+        width: 347px !important;
+        margin: 0 auto !important;
+    }
+
+    .bank-info {
+        margin-left: 3px;
+    }
+
+    .card {
+        /* left: 17.5%; */
+    }
+
+    input#card {
+        width: 287px
+    }
+
+    .card-field {
+        width: 297px;
+    }
+
+    .card-tick {
+        /* right: 18.8%; */
+    }
+
+    input#card-holder {
+        width: 290px;
+    }
+
+    .fee-title-screen {
+        border: none;
+    }
+
+    .fee-title {
+        display: none;
+    }
+
+}
+
+@media (max-width:375px) {
+    .accordion-button::after {
+        display: none;
+    }
+
+    button.accordion-button img.arrow-right {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%) rotate(0deg);
+        right: 20px;
+        transition: 0.4s;
+    }
+
+    .driver-view-main {
+        width: 351px;
+    }
+
+    .page.chats {
+        padding-bottom: 2rem !important;
+        height: 100vh !important;
+        padding-top: calc(110px + 1rem) !important;
+    }
+
+    .payment-container {
+        padding-right: 16px !important;
+    }
+
+    button.wallet-btn {
+        padding: 10px;
+        margin-top: -8px;
+    }
+
+    .premium-text .calendar {
+        margin-left: 0 !important;
+    }
+
+    /* .listing-article .container-fluid {
+        padding: 0 !important
+    } */
+
+    .listing-article .container-fluid form div.row.align-items-start {
+        padding-right: 4px;
+    }
+
+    .wallet-title h1 {
+        font-size: 22px;
+    }
+
+    .wallet-counter {
+        display: block !important;
+        margin-right: 0;
+
+    }
+
+    .wallet-box-1 {
+        margin-bottom: 15px;
+        padding: 32px 18px 13px 18px;
+    }
+
+    .wallet-box-1 span.text {
+        padding-bottom: 13px;
+    }
+
+    .accordion-button:not(.collapsed) img.arrow-right {
+        transform: translateY(-50%) rotate(90deg);
+        transition: 0.4s;
+    }
+
+    .accordion-body {
+        text-align: left;
+    }
+
+    .accordion-link-btn a {
+        color: #336AEA;
+        font-family: Rubik;
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+        text-decoration-line: underline;
+    }
+
+    .responsive-screen {
+        width: 321px;
+        margin: 0 auto;
+    }
+
+    .box-content label {
+        font-size: 15px;
+    }
+
+    .responsive-plans {
+        width: 286px !important;
+    }
+
+    .responsive-txt {
+        width: 288px;
+        padding-left: 15px;
+    }
+
+    .inner-box-footer h1 {
+        font-size: 13px;
+    }
+
+    .inner-box-footer {
+        justify-content: start;
+        gap: 20px;
+    }
+
+    .star-img span {
+        font-size: 13px;
+    }
+
+    .rental-title-listing h1 {
+        font-size: 18px;
+    }
+
+    h1.premium-text-title {
+        font-size: 15px;
+    }
+
+    .premium-text ul li {
+        font-size: 12px;
+    }
+
+    button.navbar-toggler {
+        display: none;
+    }
+
+    .car-img-box p {
+        /* display: none; */
+    }
+
+    .insert-img {
+        /* display: block !important; */
+        margin-left: 20px;
+    }
+
+    output.image_display {
+        margin-bottom: 20px;
+    }
+
+    .progress-box {
+        padding: 0px;
+        border: none;
+    }
+
+    .rentals-main-listing2.responsive-screen {
+        padding-bottom: 19% !important;
+    }
+
+    /* #header {
+        display: none;
+    } */
+
+    .tracker-price span {
+        margin-top: 18px;
+        width: 77%;
+    }
+
+    .listing-txt {
+        display: none;
+    }
+
+    .fee-box-1 .listing-txt {
+        display: block !important;
+    }
+
+    .bank-info span {
+        display: none;
+    }
+
+    .card_payment_redirect span {
+        display: block !important
+    }
+
+    .driver-info {
+        padding-left: 0px;
+    }
+
+    .fee-box.screen-none {
+        display: none;
+    }
+
+    .fee-box-screen {
+        width: 347px !important;
+        margin: 0 auto !important;
+    }
+
+    .bank-info {
+        margin-left: 3px;
+    }
+
+    .card {
+        /* left: 12.5%; */
+    }
+
+    input#card {
+        width: 287px
+    }
+
+    .card-field {
+        width: 297px;
+    }
+
+    .card-tick {
+        /* right: 14.8%; */
+    }
+
+    input#card-holder {
+        width: 290px;
+    }
+
+    .fee-title-screen {
+        border: none;
+    }
+
+    .fee-title {
+        display: none;
+    }
+}
+
+
+@media screen and (max-width: 768px) {
+    .rental-title-listing form input {
+        height: 35px;
+    }
+
+    nav.navbar {
+        padding: 0 20px !important;
+    }
+
+    .dashboard.book-car-article-container {
+        padding-top: 130px !important;
+    }
+
+    .article-container {
+        padding-top: 90px !important;
+        padding-bottom: 60px !important;
+
+    }
+
+    .menu__box button::before {
+        content: "";
+        width: calc(100% - 40px);
+        top: 70px;
+        left: 50%;
+        padding: 0px 20px;
+        transform: translateX(-50%);
+        border-bottom: 1px solid #E0E0E0;
+        position: absolute;
+    }
+
+    .page.chats.dashboard>.left {
+        padding: 0 !important;
+        width: 100% !important;
+    }
+
+    .page.chats>.left .card_head {
+        height: 63px;
+        background: #336AEA;
+        color: white;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0;
+        font-size: 18px;
+        font-weight: 700;
+    }
+
+    .page.chats>.left .searchBar {
+        width: calc(100% - 40px);
+        height: 48px;
+        border: 1px solid #D9D9D9;
+        padding-left: 11px;
+        padding-right: 11px;
+        position: relative;
+        display: flex;
+        margin: 0 20px;
+        margin-top: 20px;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .page.chats>.left .searchBar .searchResults {
+        position: absolute;
+        display: flex;
+        background: white;
+        width: 100%;
+        left: 0;
+        top: 100%;
+        box-shadow: 5px 5px 10px #c0c0c052;
+        border-radius: 0 0 16px 16px;
+    }
+
+    .page.chats>.left .searchBar .searchResults .user {
+        padding: 10px;
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        justify-content: flex-start;
+    }
+
+    .page.chats>.left .searchBar .searchResults .user img {
+        width: 45px;
+        height: 45px;
+        border-radius: 100%;
+    }
+
+    .page.chats>.left .searchBar .searchResults .user h2 {
+        font-size: 16px;
+        line-height: 18px;
+        color: #383838;
+    }
+
+    .page.chats>.left .searchBar input {
+        width: -webkit-fill-available;
+        height: 100%;
+        font-size: 16px;
+        border: 0;
+        background: transparent;
+        outline: none;
+    }
+
+    #close-menu_box {
+        display: block !important;
+    }
+
+    #header .hamburger-menu {
+        display: none
+    }
+
+    .mobileBottomNav .menu__box {
+        left: initial !important;
+        right: 0;
+
+    }
+
+    .mobileBottomNav .menu__box .item.mobile-item.new-item.aside-items {
+        display: none;
+    }
+
+    .mobileBottomNav .hamburger-menu {
+        position: relative;
+    }
+
+    .mobileBottomNav #menu__toggle {
+        width: 100%;
+        height: 100%;
+        position: absolute;
+        z-index: 11;
+    }
+
+    .mobileBottomNav #menu__toggle:checked~.menu__box {
+        right: 0
+    }
+
+    .mobileBottomNav {
+        position: fixed;
+        bottom: 0;
+        z-index: 100;
+        align-items: center;
+        background: white;
+        width: 100%;
+        display: flex !important;
+
+    }
+
+    .mobileBottomNav .container {
+        display: flex;
+        width: 100%;
+        padding: 0;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .mobileBottomNav .container .navItem a.navLink,
+    .mobileBottomNav .container .navItem {
+        display: grid !important;
+        justify-content: center !important;
+        align-items: center !important;
+        justify-items: center !important;
+        align-content: end !important;
+    }
+
+    .mobileBottomNav .container .navItem {
+        width: 20%;
+        padding: 20px 0;
+        justify-content: center;
+        display: flex;
+    }
+
+    .mobileBottomNav .container .navItem .menu__btn {
+        padding-left: 0;
+        padding-bottom: 0;
+        position: static !important;
+        display: flex;
+        justify-content: center;
+    }
+
+    #menu__toggle:checked~.menu__box {
+        left: initial;
+        right: 0
+    }
+
+    .mobileBottomNav .container .navItem.active {
+        width: 82px;
+        border-top: 2px solid #336AEA;
+    }
+
+    .mobileBottomNav .container img.hover-img {
+        display: none;
+    }
+
+    .mobile-aside-menu {
+        display: none !important
+    }
+
+    .mobileBottomNav .container .navItem.active img.hover-img {
+        display: flex;
+    }
+
+    body .dataTables_paginate>span {
+        display: none !important;
+    }
+
+    body .wallet.dashboard .dataTable.no-footer tr th:nth-child(1) {
+        min-width: 180px !important;
+    }
+
+    body .wallet.dashboard .dataTable.no-footer tr th:nth-child(2) {
+        min-width: 160px !important;
+    }
+
+    body .wallet.dashboard .dataTable.no-footer tr th:nth-child(3) {
+        min-width: 250px !important;
+    }
+
+    body .wallet.dashboard .dataTable.no-footer tr th:nth-child(6) {
+        min-width: 150px !important;
+    }
+
+}

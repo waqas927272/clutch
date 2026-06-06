@@ -1,0 +1,2937 @@
+/* NAVBAR CSS START */
+#header {
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1;
+    background-color: #fff;
+}
+
+.navbar {
+    padding-block: 28px;
+    box-shadow: 0px 1px 0px 0px rgba(18, 32, 59, 0.09);
+}
+
+.navbar-brand {
+    margin-left: 50px;
+    vertical-align: middle;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-right: 163px;
+}
+
+.navbar-nav {
+    width: 100%;
+}
+
+.navbar-brand span {
+    color: #336AEA;
+    font-family: Rubik;
+    font-size: 28px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+    letter-spacing: 0.56px;
+}
+
+.search {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 79.35%;
+}
+
+.search input {
+    display: flex;
+    width: 100%;
+    height: 46px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 10px;
+    flex-shrink: 0;
+    color: #8F92A1;
+    font-family: Rubik;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 20px;
+    padding-left: 37px;
+}
+
+.search svg {
+    position: absolute;
+    left: 10px;
+    right: 10px;
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+}
+
+/*.profile {
+    margin-left: 385px;
+    gap: 12px;
+}
+
+.profile a {
+    color: #141F2B;
+    font-family: Rubik;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+    margin: 0px;
+    text-decoration: none;
+}
+
+.profile img.bell-icon {
+    margin-right: 11px;
+}*/
+
+.dropdown-menu {
+    right: 0 !important;
+    text-align: right;
+    left: auto !important;
+    top: 160% !important;
+}
+
+.dropdown-item {
+    text-align: left;
+}
+
+div.dropdown {
+    width: 90px;
+}
+
+/* NAVBAR CSS END */
+
+/* ASIDE BAR CSS START */
+#content {
+    height: 100%;
+    max-height: 862px;
+    width: 100%;
+}
+
+#aside {
+    background: rgba(51, 106, 234, 0.10);
+    height: calc(100% - 102px);
+    max-width: 347px;
+    position: fixed;
+    left: 0;
+    top: 102px;
+    bottom: 0;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+button.add-btn {
+    margin-top: 32px;
+    width: 252px;
+    margin-left: 45px;
+    margin-right: 47px;
+    height: 47.57px;
+    flex-shrink: 0;
+    text-align: center;
+    color: #FFF;
+    text-align: center;
+    font-family: Rubik;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+}
+
+button.add-btn span.plus {
+    margin-right: 10px;
+}
+
+.item {
+    padding: 28px 45px 39px;
+    box-shadow: 0px 1px 0px 0px rgba(18, 32, 59, 0.09);
+}
+
+.item h3 {
+    color: #336AEA;
+    font-family: Rubik;
+    font-size: 18px;
+    margin-bottom: 28px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 21px;
+}
+
+.item ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.item ul li a {
+    color: #141F2B;
+    font-family: Rubik;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 21px;
+    text-decoration: none;
+}
+
+.item ul li a img {
+    margin-right: 25px;
+}
+
+.item ul li {
+    margin-bottom: 32px;
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.item ul li::before {
+    content: "";
+    position: absolute;
+    left: -45px;
+    top: -7px;
+    width: 4.006px;
+    height: 42.734px;
+    border-radius: 0px 133.544px 133.544px 0px;
+    background: #336AEA;
+    display: none;
+}
+
+.item ul li:last-child {
+    margin-bottom: 0px;
+}
+
+.item ul li:hover::before {
+    display: block;
+}
+
+.item ul li.active::before {
+    display: block;
+}
+
+.item ul li.active a {
+    color: #336AEA;
+}
+
+.item ul li:hover a {
+    color: #336AEA;
+}
+
+.item ul li a img.hover-img {
+    display: none;
+}
+
+.item ul li:hover a img.hover-img {
+    display: inline-block;
+}
+
+.item ul li:hover a img.img {
+    display: none;
+}
+
+.item ul li.active a img.hover-img {
+    display: inline-block;
+}
+
+.item ul li.active a img.img {
+    display: none;
+}
+
+
+.items {
+    padding: 28px 45px 39px;
+}
+
+.items h3 {
+    color: #336AEA;
+    font-family: Rubik;
+    font-size: 18px;
+    margin-bottom: 28px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 21px;
+}
+
+.items ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.items ul li a {
+    color: #141F2B;
+    font-family: Rubik;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 21px;
+    text-decoration: none;
+}
+
+.items ul li a img {
+    margin-right: 25px;
+}
+
+.items ul li {
+    margin-bottom: 32px;
+    position: relative;
+}
+
+.items ul li::before {
+    content: "";
+    position: absolute;
+    left: -45px;
+    top: -7px;
+    width: 4.006px;
+    height: 42.734px;
+    border-radius: 0px 133.544px 133.544px 0px;
+    background: #336AEA;
+    display: none;
+}
+
+.items ul li:last-child {
+    margin-bottom: 0px;
+}
+
+.items ul li:hover::before {
+    display: block;
+}
+
+.items ul li.active::before {
+    display: block;
+}
+
+.items ul li.active a {
+    color: #336AEA;
+}
+
+.items ul li:hover a {
+    color: #336AEA;
+}
+
+.items ul li a img.hover-img {
+    display: none;
+}
+
+.items ul li:hover a img.hover-img {
+    display: inline-block;
+}
+
+.items ul li:hover a img.img {
+    display: none;
+}
+
+.terms {
+    gap: 18px;
+    margin-top: 72px;
+}
+
+.terms a {
+    justify-content: space-between;
+    color: #141F2B;
+    text-align: center;
+    font-family: Rubik;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 29.38px;
+    text-decoration-line: underline;
+}
+
+/* ASIDE BAR CSS END */
+
+
+
+/* Articale css  */
+
+article {
+    padding-left: 363px;
+    padding-top: 102px;
+    padding-bottom: 30px;
+}
+
+/* Rentals  css  */
+.rentals-main {
+    width: 100%;
+    padding: 32px 18px;
+    flex-shrink: 0;
+    border-radius: 18px;
+    border: 1px solid #B3B6DA;
+    background: #FFF;
+    margin-top: 32px;
+}
+
+.rental-title {
+    border-bottom: 1px solid #E0E0E0;
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 7px 0 7px;
+}
+
+.rental-title h1 {
+    color: #141F2B;
+    font-family: Rubik;
+    font-size: 20px;
+    padding-bottom: 14px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+}
+
+.rental-title a {
+    color: #336AEA;
+    font-family: Rubik;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    text-decoration-line: underline;
+}
+
+.boxes {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+
+.box-1 {
+    border-radius: 18px;
+    border: 1px solid rgba(179, 182, 218, 0.50);
+    background: #FFF;
+    width: 222px;
+    margin-top: 22px;
+    padding: 32px 18px;
+}
+
+.box-text {
+    display: flex;
+    justify-content: space-between;
+}
+
+.box-text h1 {
+    color: #8F92A1;
+    font-family: Rubik;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 1;
+    letter-spacing: 1px;
+    text-transform: capitalize;
+    margin: 0;
+}
+
+.box-text h2 {
+    color: #141F2B;
+    font-family: Rubik;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 1;
+    margin: 0;
+}
+
+.table {
+    margin-bottom: 0px;
+}
+
+.table th {
+    color: #336AEA;
+    font-family: Rubik;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 27.2px;
+    letter-spacing: -0.2px;
+    text-transform: uppercase;
+    text-align: center;
+    padding: 0;
+    padding-block: 15px;
+}
+
+.table td {
+    color: #727272;
+    font-family: Rubik;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 27.2px;
+    letter-spacing: -0.2px;
+    text-transform: uppercase;
+    text-align: center;
+    padding: 0;
+    padding-block: 15px;
+}
+
+.table td.focused {
+    color: #141F2B;
+}
+
+.table td.status {
+    padding: 2px 14px 4px 25px;
+    vertical-align: middle;
+    background: #dcfce7;
+    border-radius: 40px;
+    color: #14532D;
+    font-family: Rubik;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1;
+    padding: 0px;
+}
+
+span.status {
+    padding: 6px 14px 6px 25px;
+    border-radius: 40px;
+    background: #DCFCE7;
+    color: #14532D;
+    font-size: 12px;
+    position: relative;
+}
+
+span.status::before {
+    content: "";
+    position: absolute;
+    left: 10px;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #22C55E;
+    top: 50%;
+    left: 50%;
+    transform: translate(-520%, -50%);
+}
+
+.table td.status-pending {
+    padding: 2px 14px 4px 25px;
+    vertical-align: middle;
+    background: #FEF9C3;
+    border-radius: 40px;
+    color: #14532D;
+    font-family: Rubik;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1;
+    padding: 0px;
+}
+
+span.status-pending {
+    padding: 6px 30PX;
+    border-radius: 40px;
+    background: #FEF9C3;
+    color: #14532D;
+    font-size: 12px;
+    position: relative;
+}
+
+span.status-pending::before {
+    content: "";
+    position: absolute;
+    left: 10px;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #FACC15;
+    top: 50%;
+    left: 50%;
+    transform: translate(-520%, -50%);
+}
+
+/* ACHIVEMENT CSS START */
+.box-text-scheduled {
+    padding-top: 24px;
+}
+
+.box-text-scheduled h1 {
+    color: #8F92A1;
+    font-family: Rubik;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 1;
+    letter-spacing: 1px;
+    text-transform: capitalize;
+    margin: 0;
+
+}
+
+/* ACHIVEMENT CSS END */
+
+/* PIE CHART CSS START */
+.boxes img {
+    padding-top: 32px;
+    padding-bottom: 30px;
+}
+
+.asignees-status {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: flex-start;
+    align-items: center;
+    margin-left: 40px;
+}
+
+.asignees-status h1 {
+    color: #8F92A1;
+    display: flex;
+    font-family: Rubik;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 18px;
+    letter-spacing: 1px;
+    padding-bottom: 32px;
+    text-transform: capitalize;
+    align-items: center;
+    justify-content: center;
+}
+
+.asignees-status h1:last-child {
+    padding-bottom: 0px;
+}
+
+.asignees-status h1 strong {
+    color: #141F2B;
+    font-family: Rubik;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 600;
+    padding-left: 26px;
+    line-height: 32px;
+}
+
+/* PIE CHART CSS END */
+
+
+/* LISTING START PAGE CSS START HERE */
+
+/* RENTALS FIRST BOX CSS START */
+.rentals-main-listing {
+    /*    width: 321px;*/
+    width: 20%;
+    padding: 32px 18px;
+    border-radius: 18px;
+    border: 1px solid #B3B6DA;
+    background: #FFF;
+    /*    margin-top: 32px;*/
+}
+
+.rentals-main-listing2 {
+    /*    width: 557px;*/
+    width: 38%;
+    padding: 32px 18px;
+    border-radius: 18px;
+    border: 1px solid #B3B6DA;
+    background: #FFF;
+    /*    margin-top: 32px;*/
+}
+
+.rentals-main-listing3 {
+    /*    width: 594px;*/
+    width: 40%;
+    padding: 32px 18px;
+    flex-shrink: 0;
+    border-radius: 18px;
+    border: 1px solid #B3B6DA;
+    background: #FFF;
+    /*    margin-top: 32px;*/
+}
+
+.rental-title-listing {
+    width: 100%;
+    border-bottom: 1px solid #E0E0E0;
+    padding: 0px 14px 12px 14px
+}
+
+.rental-title-listing h1 {
+    color: #141F2B;
+    font-family: Rubik;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 600;
+    letter-spacing: -0.2px;
+    margin: 0;
+}
+
+.page.owner.create_listing .rental-items {
+    width: 183px;
+    margin: 40px auto 0px;
+    text-align: center;
+}
+
+.page.owner.create_listing .rental-items ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    width: 100%;
+}
+
+.page.owner.create_listing .rental-items ul li {
+    color: #8F92A1;
+    text-align: center;
+    font-family: Rubik;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    letter-spacing: -0.2px;
+    margin-bottom: 60px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    cursor: normal;
+}
+
+.page.owner.create_listing .rental-items ul li:last-child {
+    margin-bottom: 0px;
+}
+
+.page.owner.create_listing .rental-items ul li.complete::before {
+    background-color: #336AEA !important;
+}
+
+.page.owner.create_listing .rental-items ul li svg {
+    position: relative;
+    z-index: 1;
+}
+
+.page.owner.create_listing .rental-items ul li.complete svg path:last-child {
+    fill: #336AEA;
+}
+
+.page.owner.create_listing .rental-items ul li:not(:first-child)::before {
+    content: "";
+    position: absolute;
+    width: 3px;
+    height: 62px;
+    background: #f0f0f0;
+    left: 15px;
+    top: -60px;
+    z-index: 0;
+
+}
+
+
+
+.box-content {
+    padding: 24px 30px 0 23px;
+}
+
+.box-content ol {
+    margin-bottom: 56px;
+}
+
+.box-content ol li {
+    color: #8F92A1;
+    font-family: Rubik;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 18px;
+    /* 112.5% */
+    letter-spacing: 1px;
+    text-transform: capitalize;
+    margin-bottom: 18px;
+}
+
+.box-content ol li:last-child {
+    margin-bottom: 0px;
+}
+
+.box-content h1 {
+    color: #141F2B;
+    font-family: Rubik;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    margin-bottom: 24px;
+}
+
+.box-content ol:last-child {
+    margin-bottom: 76px;
+}
+
+button.exit {
+    display: flex;
+    height: 48px;
+    padding: 10px 30px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+    color: #336AEA;
+    text-align: center;
+    font-family: Rubik;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    background: none;
+    border: none;
+}
+
+button.start {
+    display: flex;
+    height: 48px;
+    padding: 10px 30px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+    color: #fff;
+    text-align: center;
+    font-family: Rubik;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    background: #336AEA;
+    border: none;
+    border-radius: 10px;
+}
+
+.helpful-content {
+    padding: 24px 32px 80px 18px;
+}
+
+.helpful-box {
+    margin-bottom: 56px;
+}
+
+.helpful-box h1 {
+    color: #141F2B;
+    font-family: Rubik;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    margin-bottom: 16px;
+}
+
+.helpful-box p {
+    color: #8F92A1;
+    font-family: Rubik;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 22px;
+    letter-spacing: 1px;
+    margin: 0;
+}
+
+.helpful-box:last-child {
+    margin-bottom: 0px;
+}
+
+.helpful-box p span a {
+    color: #336AEA;
+    text-decoration: underline;
+}
+
+/* RENTALS FIRST BOX CSS END */
+
+/* listing address css start here */
+
+.box-content label {
+    color: #141F2B;
+    font-family: Rubik;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 32.051px;
+    display: block;
+}
+
+.box-content label span {
+    color: #336AEA;
+    font-family: Rubik;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 32.051px;
+}
+
+.box-content input {
+    width: 100%;
+    height: 46px;
+    display: flex;
+    align-items: center;
+    padding: 0px 18px;
+    border-radius: 10px;
+    border: 1px solid #B3B6DA;
+    background: #FFF;
+    margin: 4px 0px 27px;
+    color: #8F92A1;
+    font-family: Rubik;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.box-content input::placeholder {
+    color: #8F92A1;
+    font-family: Rubik;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+/* listing adress css end here */
+
+/* listing info css start here */
+
+.car-info-box {
+    padding: 24px 29px 48px 28px;
+    border-bottom: 1px solid #E0E0E0;
+}
+
+.select-box {
+    width: 49%;
+    margin-block: 6px;
+    position: relative;
+}
+
+.select-box select {
+    width: 100%;
+    height: 46px;
+    display: flex;
+    align-items: center;
+    border-radius: 10px;
+    border: 1px solid #B3B6DA;
+    color: #8F92A1;
+    font-family: Rubik;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    font-size: 16px;
+    outline: none;
+    padding: 0px 18px;
+    appearance: none;
+}
+
+.select-box::after {
+    content: "";
+    width: 12px;
+    height: 6px;
+    background: url(../images/dropdown-icon.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: absolute;
+    right: 18px;
+    bottom: 20px;
+}
+
+.select-box select option {
+    font-size: 16px;
+}
+
+.description-box {
+    padding: 24px 29px 40px 28px;
+}
+
+.description-box h3 {
+    color: #8F92A1;
+    font-family: Rubik;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    margin-bottom: 14px;
+}
+
+.description-box p {
+    color: #8F92A1;
+    font-family: Rubik;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 22px;
+    letter-spacing: 1px;
+    margin-bottom: 22px;
+}
+
+.description-box textarea {
+    width: 100%;
+    height: 98px;
+    padding: 18px;
+    border-radius: 10px;
+    border: 1px solid #B3B6DA;
+    background: #FFF;
+    margin-top: 6px;
+}
+
+/* listing-info css end here */
+
+/* PROTECTION PLAN CSS START */
+.protection-plan {
+    width: 524px !important;
+    margin: 0 auto;
+    margin-top: 16px;
+    background: rgba(51, 106, 234, 0.10);
+    padding: 20px 0px 14px;
+}
+
+.protection-plan-title {
+    display: flex !important;
+}
+
+.form-check .form-check-input {
+    float: left;
+    margin-left: -1.5em;
+    width: 20px;
+    height: 20px;
+}
+
+.form-check {
+    display: block;
+    min-height: 1.5rem;
+    padding-left: 1.5em;
+    margin-bottom: 0.125rem;
+    margin-right: 12px;
+    margin-top: -2px;
+}
+
+.premium-text {
+    width: 483px;
+    padding: 8px 0px 0px 47px;
+}
+
+h1.premium-text-title {
+    color: #8F92A1;
+    font-family: Rubik;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 22px;
+    letter-spacing: 1px;
+}
+
+h2.premium-text-title {
+    color: #141F2B;
+    font-family: Rubik;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 22px;
+    letter-spacing: 1px;
+}
+
+.premium-text ul li {
+    color: #8F92A1;
+    font-family: Rubik;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 22px;
+    letter-spacing: 1px;
+}
+
+.premium-text ul:last-child {
+    margin-bottom: 26px;
+}
+
+.inner-box-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.inner-box-footer h1 {
+    color: #336AEA;
+    font-family: Rubik;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+    margin: 0;
+}
+
+.star-img span {
+    color: #336AEA;
+    font-family: Rubik;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+}
+
+/* PROTECTION PLAN CSS END */
+
+/* pricing css start here */
+
+.car-info-box p {
+    color: #8F92A1;
+    font-family: Rubik;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 22px;
+    /* 137.5% */
+    letter-spacing: 1px;
+    margin-bottom: 22px;
+}
+
+.car-info-box span.earn-txt {
+    color: #8F92A1;
+    font-family: Rubik;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: 1px;
+    display: block;
+    margin-bottom: 12px;
+    margin-top: 6px;
+    margin-left: 21px;
+}
+
+div.pricing::after {
+    bottom: 51px;
+}
+
+div.pricing-help {
+    margin-bottom: 39px;
+}
+
+div.pricing-help ul li {
+    color: #8F92A1;
+    font-family: Rubik;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 22px;
+    /* 137.5% */
+    letter-spacing: 1px;
+}
+
+/* pricing css end here */
+
+/* CAR IMAGES CSS  */
+.car-image-box {
+    width: 1167px !important;
+}
+
+.car-img-box p {
+    width: 496px;
+    color: #8F92A1;
+    font-family: Rubik;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 22px;
+    padding: 24px 0px 40px 20px;
+    letter-spacing: 1px;
+    margin: 0px;
+}
+
+output.image_display {
+    width: 206px;
+    height: 229px;
+    border-radius: 10px;
+    border: 1px solid #B3B6DA;
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.insert-img {
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+}
+
+input[type="file"] {
+    display: none;
+}
+
+label {
+    cursor: pointer;
+    color: #8F92A1;
+    font-family: Rubik;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.car-img-box p {
+    padding: 0;
+    margin-bottom: 40px;
+}
+
+.car-image-box {
+    padding: 20px 29px 49px 36px;
+}
+
+.car-img-box {
+    padding-top: 24px;
+}
+
+.insert-img {
+    margin-bottom: 20px;
+}
+
+.progress-box {
+    padding: 25px 25px 24px 24px;
+    border-radius: 8px;
+    border: 1px solid var(--gray-200, #D5DAE1);
+    background: var(--white, #FFF);
+    margin-bottom: 24px;
+}
+
+.progress-txt h1 {
+    color: #141F2B;
+    font-family: Rubik;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1;
+    /* 116.667% */
+    margin: 0;
+}
+
+.progress-txt-dummy h1 {
+    color: var(--gray-400, #A1A1AA);
+    font-family: Rubik;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1;
+    margin: 0px;
+}
+
+#file {
+    width: 100%;
+}
+
+.browse-box {
+    padding: 18px 0px 16px;
+    border: 1px solid var(--gray-200, #D5DAE1);
+    background: var(--white, #FFF);
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 6px;
+    border-radius: 8px;
+}
+
+.browse-box svg {
+    margin: 0 auto;
+}
+
+.browse-box p {
+    color: #8F92A1;
+    font-family: Rubik;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1;
+    letter-spacing: -0.2px;
+    margin: 0 auto;
+}
+
+.browse-box #Tag {
+    display: none;
+}
+
+.browse-box label {
+    color: #FFF;
+    text-align: center;
+    font-family: Rubik;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 26.709px;
+    border-radius: 10px;
+    background: #336AEA;
+    width: 192px;
+    height: 48px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 6px auto 0px;
+}
+
+/* CAR IMAGES CSS END  */
+
+/* LISTING DOCUMENTS CSS */
+.listing-doc {
+    background: none !important;
+    border: none !important;
+}
+
+.doc-content {
+    padding: 18px 0px 32px 13px !important;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+input#expiration {
+    border: 1px solid #B3B6DA !important;
+    border-radius: 8px;
+    padding-left: 5px;
+    padding-right: 5px;
+    outline: none;
+}
+
+input {
+    width: 246px;
+    height: 46px;
+    flex-shrink: 0;
+}
+
+.calendar {
+    margin-top: -34%;
+}
+
+.calendar h1 {
+    color: #8F92A1;
+    font-family: Rubik;
+    font-size: 16px;
+    margin: 0px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 32.051px;
+}
+
+.tips {
+    margin-bottom: 27px !important;
+}
+
+.tips:last-child {
+    margin-bottom: 0px;
+}
+
+/* LISTIGN DOCUMENTS CSS END */
+
+/* LISTING ADD TRACKER CSS */
+.tracker-text {
+    padding: 32px 0px 411px 29px;
+}
+
+.tracker-text h1 {
+    color: #141F2B;
+    font-family: Rubik;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    padding-bottom: 21px;
+    line-height: 32.051px;
+    margin: 0px;
+    text-transform: capitalize;
+}
+
+.tracker-price h2 {
+    color: #141F2B;
+    font-family: Rubik;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 21px;
+    /* 131.25% */
+}
+
+.tracker-price {
+    margin-bottom: 33px;
+}
+
+.tracker-price span {
+    width: 489px;
+    flex-shrink: 0;
+    display: flex;
+    padding: 13px 16px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    align-self: stretch;
+    border-radius: 10px;
+    background: rgba(51, 106, 234, 0.08);
+}
+
+.tracker-add {
+    width: 22px;
+    height: 22px;
+    display: flex;
+    justify-content: center;
+    flex-shrink: 0;
+    margin-left: 42px;
+    fill: var(--primary-50, #F9F5FF);
+    stroke-width: 1px;
+    stroke: #336AEA;
+    padding-left: 37px;
+}
+
+.pull-right {
+    margin-right: 46px;
+}
+
+/* LISTING ADD TRACKER CSS END */
+
+/* PAYMENT MATHORD CSS */
+.fee-process {
+    display: flex;
+    padding-top: 32px;
+    align-items: center;
+    margin-left: 44px;
+}
+
+.fee-process h3 {
+    color: #141F2B;
+    font-family: Rubik;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 32.051px;
+    margin: 0px;
+    display: flex;
+    width: 247px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.amount span {
+    flex-shrink: 0;
+    width: 241px;
+    display: flex;
+    padding: 13px 16px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    align-self: stretch;
+    color: #141F2B;
+    font-family: Rubik;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 20px;
+    border-radius: 10px;
+    background: rgba(51, 106, 234, 0.08);
+}
+
+.fee-box {
+    padding: 20px 8px 42px 9px;
+    border-radius: 18px;
+    border: 1px solid rgba(179, 182, 218, 0.50);
+    background: #FFF;
+    width: 100%;
+}
+
+.fee-box:first-child {
+    margin-top: 32px;
+}
+
+.fee-box .rental-title-listing {
+    padding-left: 30px;
+    padding-right: 30px;
+}
+
+.fee-box-content {
+    padding: 32px 0px 13px 2px;
+}
+
+.fee-box-1 {
+    width: 100%;
+}
+
+.fee-box-title h1 {
+    color: #141F2B;
+    font-family: Rubik;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 600;
+    letter-spacing: -0.2px;
+    margin: 0;
+}
+
+div.listing-txt {
+    padding-left: 10px;
+    padding-right: 150px;
+}
+
+.listing-txt h3 {
+    color: #141F2B;
+    font-family: Rubik;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 1;
+    margin: 0px;
+}
+
+.right-box {
+    width: 210px;
+    height: 46px;
+    vertical-align: middle;
+    border-radius: 10px;
+    background: rgba(51, 106, 234, 0.08);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.right-box h3 {
+    color: #141F2B;
+    font-family: Rubik;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1;
+    margin: 0px;
+}
+
+.total-fee-box {
+    gap: 74px;
+}
+
+.total-fee-box h3 {
+    color: #141F2B;
+    font-family: Rubik;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 1;
+    margin: 0;
+}
+
+.total-amount {
+    width: 278px;
+    height: 62px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-bottom: 1px solid #B3B6DA;
+}
+
+.total-amount h3 {
+    color: #336AEA;
+    font-family: Rubik;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 1;
+    margin: 0;
+}
+
+.payment-container {
+    width: 1163px;
+}
+
+label.form-check-label {
+    color: #141F2B;
+    font-family: Rubik;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+    margin-top: 2.9px;
+}
+
+input#inlineRadio1 {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+    fill: var(--primary-50, #F9F5FF);
+    stroke-width: 1px;
+    stroke: #336AEA;
+    margin-right: 10px;
+}
+
+.bank-info {
+    margin-left: 59px;
+}
+
+.bank-info h4 {
+    color: #141F2B;
+    font-family: Rubik;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 32.051px;
+    margin: 0px;
+}
+
+.bank-info span {
+    color: #8F92A1;
+    font-family: Rubik;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 32.051px;
+    /* 228.933% */
+}
+
+.card-field {
+    display: flex;
+    width: 511px;
+    height: 62px;
+    align-items: center;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    gap: 8px;
+    flex-shrink: 0;
+    justify-content: space-around;
+}
+
+input#card {
+    background: rgba(51, 106, 234, 0.10) !important;
+    width: 511px;
+    position: relative;
+    height: 62px;
+    padding-left: 80px;
+    outline: none;
+    color: #8F92A1;
+    font-family: Rubik;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 32.051px;
+    border-radius: 8px;
+    border: 1px solid #B3B6DA !important;
+    box-shadow: 0px 1px 2px 0px rgba(16, 24, 40, 0.05);
+}
+
+.ah_card {
+    position: absolute;
+    left: 40.5%;
+}
+
+.ah_card img {
+    width: 60px;
+    height: 42px;
+}
+
+.card-tick {
+    position: absolute;
+    right: 33.8%;
+}
+
+.card-tick img {
+    width: 26px;
+    height: 26px;
+    flex-shrink: 0;
+}
+
+.digits {
+    display: flex;
+}
+
+.digits-text {
+    width: 304px;
+}
+
+.digits-text h5 {
+    color: #141F2B;
+    font-family: Rubik;
+    font-size: 16px;
+    font-style: normal;
+    padding: 0px;
+    margin: 0px;
+    font-weight: 600;
+    line-height: 32.051px;
+}
+
+.digits-text span {
+    color: #8F92A1;
+    font-family: Rubik;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 32.051px;
+}
+
+.cvv-number {
+    width: 200px;
+    align-items: center;
+    flex-shrink: 0;
+    cursor: pointer;
+    margin-left: 6px;
+    margin-bottom: 50px;
+}
+
+.cvv-number h6 {
+    border-radius: 8px;
+    border: 1px solid #B3B6DA;
+    padding: 20px 14px 20px 14px;
+    text-align: center;
+    background: #FFF;
+    box-shadow: 0px 1px 2px 0px rgba(16, 24, 40, 0.05);
+}
+
+input#card-holder {
+    width: 511px;
+    position: relative;
+    height: 62px;
+    outline: none;
+    color: #101828 !important;
+    font-family: Rubik;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 32.051px;
+    padding-left: 10px;
+    border-radius: 8px;
+    border: 1px solid #B3B6DA !important;
+    box-shadow: 0px 1px 2px 0px rgba(16, 24, 40, 0.05);
+}
+
+.holders-main {
+    display: flex;
+    margin-left: 11px;
+}
+
+.holder-number {
+    width: 80px;
+    align-items: center;
+    flex-shrink: 0;
+    cursor: pointer;
+    margin-left: 6px;
+}
+
+.holder-number:last-child {
+    margin-left: 0px;
+}
+
+.holder-number h6 {
+    border-radius: 8px;
+    border: 1px solid #B3B6DA;
+    padding: 15px 14px 15px 14px;
+    color: #141F2B;
+    font-family: Rubik;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 32.051px;
+    text-align: center;
+    background: #FFF;
+    box-shadow: 0px 1px 2px 0px rgba(16, 24, 40, 0.05);
+}
+
+.holder-number h6:hover {
+    background: rgba(51, 106, 234, 0.10) !important;
+    color: #336AEA;
+    font-family: Rubik;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 32.051px;
+    /* 200.316% */
+}
+
+.slash {
+    padding-top: 20px;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.slash span {
+    color: #141F2B;
+    font-family: Rubik;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 32.051px;
+}
+
+input#banking-field {
+    width: 100%;
+    outline: none;
+    color: #8F92A1;
+    font-family: Rubik;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 32.051px;
+    padding: 30px 0px 30px 10px;
+    border-radius: 8px;
+    border: 1px solid #B3B6DA !important;
+    box-shadow: 0px 1px 2px 0px rgba(16, 24, 40, 0.05);
+}
+
+button.disable-btn {
+    border-radius: 8px;
+    width: 200px;
+    border: 1px solid #B3B6DA;
+    padding: 20px 14px 20px 14px;
+    text-align: center;
+    box-shadow: 0px 1px 2px 0px rgba(16, 24, 40, 0.05);
+}
+
+button.account-btn {
+    width: 100%;
+    outline: none;
+    color: #fff;
+    font-family: Rubik;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 32.051px;
+    padding: 15px 0px 15px 10px;
+    border-radius: 8px;
+    border: 1px solid #B3B6DA !important;
+    box-shadow: 0px 1px 2px 0px rgba(16, 24, 40, 0.05);
+}
+
+.account-text {
+    width: 1095px;
+    margin-left: 32px;
+}
+
+.account-text h3 {
+    color: #141F2B;
+    font-family: Rubik;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 32.051px;
+}
+
+.account-footer ul {
+    margin-left: 21px;
+}
+
+.account-footer ul li {
+    color: #8F92A1;
+    font-family: Rubik;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 25px;
+}
+
+/* PAYMENT MATHORD CSS END */
+
+/* RENTAL CSS START HERE */
+
+.rental-container {
+    /*    width: 1504px;*/
+    width: 100%;
+}
+
+.request-box {
+    padding: 20px 8px 0 9px;
+    border-radius: 18px;
+    border: 1px solid rgba(179, 182, 218, 0.50);
+    background: #FFF;
+    width: 100%;
+    margin-top: 32px;
+}
+
+.rental-box-title ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.rental-box-title h1 {
+    margin-right: 24px;
+}
+
+.rental-box-title ul li a {
+    display: flex;
+    width: 107px;
+    height: 22px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    color: #8F92A1;
+    font-family: Rubik;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    letter-spacing: -0.2px;
+    text-decoration: none;
+}
+
+.rental-box-title ul li a.active {
+    background: #336AEA;
+    color: #FFF;
+}
+
+.rental-box-title ul li a:hover {
+    background: #336AEA;
+    color: #FFF;
+}
+
+.rental-box-content {
+    padding: 32px 0px 12px 2px;
+}
+
+.box-title h1 {
+    font-size: 24px;
+    margin: 0;
+}
+
+.box-search {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 324px;
+}
+
+.box-search input {
+    display: flex;
+    width: 100%;
+    height: 46px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 10px;
+    flex-shrink: 0;
+    color: #8F92A1;
+    font-family: Rubik;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 20px;
+    padding-left: 37px;
+}
+
+.box-search svg {
+    position: absolute;
+    left: 10px;
+    right: 10px;
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+}
+
+.main-request-box {
+    max-height: 650px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.main-box-content {
+    padding-top: 204px;
+    padding-bottom: 364px;
+}
+
+.main-box-content h1 {
+    color: #141F2B;
+    font-family: Rubik;
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    letter-spacing: 0.64px;
+    text-transform: capitalize;
+    margin-bottom: 16px;
+}
+
+.main-box-content h3 {
+    color: #8F92A1;
+    text-align: center;
+    font-family: Rubik;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 28px;
+    /* 155.556% */
+    margin: 0px;
+}
+
+.main-box-content button {
+    display: flex;
+    width: 142px;
+    height: 48px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    background: #336AEA;
+    margin: 24px auto;
+    border: none;
+}
+
+.main-box-content button a {
+    color: #FFF;
+    text-align: center;
+    font-family: Rubik;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    text-decoration: none;
+}
+
+.main-box-content a {
+    color: #336AEA;
+    font-family: Rubik;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 28px;
+    /* 155.556% */
+    text-decoration-line: underline;
+    display: flex;
+    justify-content: center;
+}
+
+.title-box h1 {
+    margin-right: 20px;
+}
+
+.title-box h3 {
+    color: #336AEA;
+    font-family: Rubik;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    margin: 0;
+    margin-left: 4px;
+}
+
+span.review {
+    padding: 6px 14px 6px 25px;
+    border-radius: 40px;
+    background: #DCFCE7;
+    color: #336AEA;
+    font-size: 12px;
+    position: relative;
+}
+
+span.review::before {
+    content: "";
+    position: absolute;
+    left: 10px;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #76BEFE;
+    top: 50%;
+    left: 50%;
+    transform: translate(-370%, -50%);
+}
+
+div.controls {
+    padding: 18px 37px 26px;
+}
+
+div.controls button {
+    display: flex;
+    width: 115px;
+    height: 36px;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    border-radius: 8px;
+    border: 1px solid #D0D5DD;
+    background: white;
+    box-shadow: 0px 1px 2px 0px rgba(16, 24, 40, 0.05);
+    color: #141F2B;
+    font-family: Rubik;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 500;
+}
+
+div.pagination ul {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+div.pagination ul li {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #8F92A1;
+    text-align: center;
+    font-family: Inter;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 500;
+}
+
+div.pagination ul li.active {
+    background: #F9F5FF;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+div.pagination ul li:hover {
+    background: #F9F5FF;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* RENTAL CSS END HERE */
+/* LISTING TEBLE PAGE CSS */
+.filter span {
+    color: #336AEA;
+    font-family: Rubik;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 20px;
+    /* 125% */
+}
+
+.filter-list ul {
+    list-style: none;
+    display: flex;
+    gap: 6px;
+    margin-left: 20px;
+    padding: 0;
+}
+
+.filter-list ul li {
+    margin-top: 14px;
+    margin-right: 6px;
+    display: flex;
+    border-radius: 18px;
+    border: 1px solid #00B74A;
+    width: 93px;
+    height: 26px;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+}
+
+.filter-list ul li a {
+    color: #00B74A;
+    font-family: Rubik;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    text-decoration: none;
+    line-height: normal;
+    letter-spacing: -0.2px;
+}
+
+.filter-list ul li a img.close-icon {
+    margin-left: 5px;
+}
+
+img.table-img {
+    margin-right: 10px;
+}
+
+tr {
+    vertical-align: middle;
+}
+
+/* LISTING TABLE PAGE CSS END */
+
+/* RENTAL CANVAS CSS START HERE */
+
+.offcanvas-backdrop.fade.show {
+    background: rgba(0, 0, 0, 0.25);
+    backdrop-filter: blur(3px);
+}
+
+.btn-close {
+    box-sizing: content-box;
+    width: 2em;
+    height: 2em;
+    padding: 0.25em 0.25em;
+    color: #000;
+    border: 0;
+    border-radius: 3.375rem;
+    opacity: 0.5;
+    margin-right: 20px;
+    margin-top: 20px;
+    border: none !important;
+    filter: drop-shadow(0px 4px 24px rgba(0, 0, 0, 0.14));
+}
+
+.btn-close:hover {
+    border-radius: 3.375rem;
+    width: 2em;
+    height: 2em;
+    border: 1px solid black;
+}
+
+div.offcanvasRight {
+    width: 668px;
+    height: 100%;
+    overflow: scroll;
+    flex-shrink: 0;
+}
+
+.canvas-rental-title {
+    display: flex;
+    justify-content: space-between;
+    padding-inline: 10px;
+    border-bottom: 1px solid rgba(179, 182, 218, 0.50);
+}
+
+h5#offcanvasRightLabel {
+    color: #141F2B;
+    font-family: Rubik;
+    font-size: 22px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+    padding-left: 30px;
+    padding-bottom: 16px;
+    padding-top: 33px;
+}
+
+.canvas-content {
+    padding: 33px 6px 49px 6px;
+    border-bottom: 1px solid rgba(179, 182, 218, 0.50)
+}
+
+.rank-section {
+    margin-bottom: 20px !important;
+}
+
+.expires {
+    display: flex;
+    vertical-align: middle;
+    align-items: center;
+    margin-left: 29px;
+    margin-bottom: 27px;
+    width: 80%;
+}
+
+.expires:last-child {
+    margin-bottom: 0px;
+}
+
+.expires h4 {
+    color: #141F2B;
+    font-family: Rubik;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    margin: 0;
+    width: 50%;
+    padding-left: 8px;
+}
+
+.expires span {
+    color: #8F92A1;
+    font-family: Rubik;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 22px;
+    letter-spacing: 1px;
+}
+
+.expires span strong {
+    color: #336AEA;
+    font-family: Rubik;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 22px;
+    letter-spacing: 1px;
+}
+
+.driver-profile {
+    padding-left: 45px;
+    padding-top: 33px;
+    display: flex;
+}
+
+.driver-profile h4 {
+    color: #141F2B;
+    font-family: Rubik;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 500;
+    margin: 0px;
+    width: 40%;
+    line-height: normal;
+}
+
+.driver-info {
+    padding-left: 62px;
+}
+
+.driver-info img {
+    width: 34px;
+    height: 34px;
+    border-radius: 100%;
+}
+
+.driver-info h3 {
+    margin: 0px;
+    color: #8F92A1;
+    font-family: Rubik;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 22px;
+    letter-spacing: 1px;
+}
+
+.car-info {
+    width: 564px;
+    height: 189px;
+    flex-shrink: 0;
+    border-radius: 18px;
+    border: 1px solid rgba(179, 182, 218, 0.50);
+    margin: 48px 40px 75px 40px;
+}
+
+.car-model {
+    padding: 6px 15px 6px 6px;
+}
+
+.car-model img {
+    border-radius: 12px;
+    max-width: 100%;
+    max-height: 100%;
+}
+
+.car-model-info {
+    padding: 13px 6px 6px 6px;
+
+}
+
+.car-model-info strong {
+    color: #141F2B;
+    font-family: Rubik;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    padding-top: 13px;
+}
+
+.car-heading {
+    width: 290px;
+    border-bottom: 1px solid rgba(179, 182, 218, 0.50);
+}
+
+.car-heading h2 {
+
+    color: #8F92A1;
+    font-family: Rubik;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: -0.2px;
+    padding-bottom: 16px;
+    padding-top: 8px;
+    text-transform: uppercase;
+}
+
+.car-info h1 {
+    color: #141F2B;
+    font-family: Poppins;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    padding-top: 64px;
+}
+
+.car-info h1 span {
+    color: #336AEA;
+    font-family: Poppins;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+button.btn.btn-primary.car-btn {
+    display: flex;
+    width: 564px;
+    height: 48px;
+    padding: 10px 30px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+    background: none;
+    color: #336AEA;
+    text-align: center;
+    font-family: Rubik;
+    font-size: 16px;
+    font-style: normal;
+    margin: 0 auto;
+    font-weight: 500;
+    line-height: 26.709px;
+}
+
+/* RENTAL CANVAS END HERE */
+
+/* LISTING CANVAS CSS*/
+img#offcanvasRightLabel canvas-img {
+    position: relative;
+    z-index: -1;
+    width: 100%;
+}
+
+.close-btn {
+    position: absolute;
+    border: 1px solid #fff;
+    width: 2em;
+    color: #fff;
+    right: 0px;
+    height: 2em;
+    padding: 0.25em 0.25em;
+}
+
+.detail-listing {
+    padding: 0px !important;
+    display: flex;
+}
+
+.listing-canvas {
+    border: none;
+    border-radius: 0px;
+    padding: 0px !important;
+}
+
+.listing-canvas-detail {
+    width: 50%;
+    padding-left: 42px;
+}
+
+.listing-canvas-detail h1 {
+    color: #141F2B;
+    font-family: Rubik;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+}
+
+.listing-canvas-detail h2 {
+    color: #8F92A1;
+    font-family: Rubik;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: -0.2px;
+    text-transform: uppercase;
+}
+
+.canvas-icon {
+    vertical-align: middle !important;
+}
+
+.canvas-icon span {
+    color: #8F92A1;
+    font-family: Rubik;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: 1px;
+    margin-right: 24px;
+}
+
+.canvas-icon span:last-child {
+    margin-right: 0px;
+}
+
+.details {
+    padding: 72px 0px 16px 42px !important;
+}
+
+.details h1 {
+    color: #141F2B;
+    font-family: Rubik;
+    font-size: 22px;
+    font-style: normal;
+    font-weight: 600;
+    margin: 0px;
+    line-height: normal;
+}
+
+.daily-details {
+    margin-bottom: 25px;
+}
+
+.daily-details h1 {
+    color: #141F2B;
+    font-family: Rubik;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 500;
+    margin: 0px;
+    line-height: normal;
+    width: 158px;
+    margin-right: 50px;
+}
+
+.daily-details h2 {
+    color: #8F92A1;
+    font-family: Rubik;
+    font-size: 16px;
+    font-style: normal;
+    margin: 0px;
+    font-weight: 400;
+    line-height: 22px;
+    /* 137.5% */
+    letter-spacing: 1px;
+}
+
+.values {
+    padding-left: 42px;
+}
+
+.listing-values {
+    padding: 33px 6px 12px 9px;
+}
+
+.listing-values h5 {
+    color: #141F2B;
+    font-family: Rubik;
+    font-size: 22px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+    margin: 0px;
+    padding-left: 42px;
+}
+
+.canvas-content.canvas-footer {
+    width: 551px;
+    margin: 0 auto;
+    padding: 32px 0px 12px 15px;
+}
+
+.status-heading {
+    margin-bottom: 24px;
+    width: 80%;
+}
+
+.status-heading:last-child {
+    margin-bottom: 0px;
+}
+
+.status-heading h1 {
+    color: #141F2B;
+    font-family: Rubik;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    padding-right: 16px;
+    margin: 0px;
+}
+
+.status-heading span {
+    color: #336AEA;
+    font-family: Rubik;
+    font-size: 16px;
+    font-style: normal;
+    vertical-align: middle;
+    font-weight: 500;
+    line-height: normal;
+    letter-spacing: -0.2px;
+}
+
+.status-heading h2 {
+    color: #8F92A1;
+    font-family: Rubik;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 22px;
+    letter-spacing: 1px;
+    padding-right: 16px;
+    margin: 0px;
+}
+
+.main-parent {
+    width: 245px;
+}
+
+.status-heading {
+    width: 100%;
+}
+
+/* LISTING CANVAS CSS END */
+
+/* DRIVER PROFILE VIEW CSS */
+.driver-view-main {
+    width: 100%;
+    flex-shrink: 0;
+}
+
+.rating-box {
+    padding: 35px 0px 35px 14px;
+    gap: 8px;
+}
+
+.rating-box h1 {
+    color: var(--green-900, #14532D);
+    font-family: Rubik;
+    font-size: 26.667px;
+    font-style: normal;
+    font-weight: 400;
+    margin: 0px;
+    line-height: 33.333px;
+}
+
+.rating {
+    border-radius: 18px;
+    border: 1px solid #B3B6DA;
+    padding: 24px 22px 51px 22px;
+    background: #FFF;
+    box-shadow: 0px 7px 24px 0px rgba(0, 0, 0, 0.10);
+}
+
+.rating-title {
+
+    border-bottom: 1px solid #B3B6DA;
+    padding-left: 13px;
+}
+
+.rating-title h2 {
+    color: #727272;
+    font-family: Rubik;
+    font-size: 22px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.rating-star {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 51px;
+}
+
+.rating-star span {
+    color: #141F2B;
+    font-family: Rubik;
+    font-size: 28px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.driver-id {
+    margin-top: 51px;
+}
+
+.driver-id h1 {
+    margin: 0px;
+    color: #141F2B;
+    font-family: Rubik;
+    font-size: 46px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+}
+
+.driver-id p {
+    color: #141F2B;
+    font-family: Rubik;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.vahicle-id-main {
+    text-align: right;
+    margin-bottom: 22px;
+    margin-top: 27px;
+}
+
+.vahicle-number {
+    width: 389px;
+    height: 187px;
+    flex-shrink: 0;
+    border-radius: 18px;
+    border: 1px solid #B3B6DA;
+    padding: 24px 22px 51px 22px;
+    background: #FFF;
+    box-shadow: 0px 7px 24px 0px rgba(0, 0, 0, 0.10);
+}
+
+.vahicle-btn {
+    display: inline-flex;
+    height: 48px;
+    padding: 10px 30px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+    color: #FFF;
+    text-align: center;
+    font-family: Rubik;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 26.709px;
+    /* 166.93% */
+}
+
+.vahicle {
+    border-radius: 18px;
+    border: 1px solid #B3B6DA;
+    padding: 24px 22px 36px 22px;
+    background: #FFF;
+    box-shadow: 0px 7px 24px 0px rgba(0, 0, 0, 0.10);
+}
+
+img.vahicle-img {
+    width: 79px;
+    height: 79px;
+    flex-shrink: 0;
+    border-radius: 18px;
+    border: 1px solid #B3B6DA;
+    background: rgba(51, 106, 234, 0.10);
+}
+
+.car-id {
+    margin-top: 25px !important;
+}
+
+/* DRIVER PROFILE VIEW CSS ENDD */
+
+
+/* RATING COMMENTS CSS */
+.rating-comments {
+    margin-top: 48px;
+    border-radius: 18px;
+    padding: 32px 18px 0px 38px;
+    border: 1px solid rgba(179, 182, 218, 0.50);
+    background: #FFF;
+}
+
+.review-title {
+    border-bottom: 1px solid rgba(179, 182, 218, 0.50);
+}
+
+.review-title h1 {
+    color: #141F2B;
+    font-family: Rubik;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+}
+
+.profiler-comment h1 {
+    color: #141F2B;
+    font-family: Rubik;
+    font-size: 16px;
+    font-style: normal;
+    margin: 0px;
+    gap: 8px;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.profiler-comment span {
+    color: #8F92A1;
+    font-family: Rubik;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    padding-left: 9px;
+    line-height: normal;
+}
+
+.profiler-comment p {
+    color: #8F92A1;
+    font-family: Rubik;
+    font-size: 16px;
+    font-style: normal;
+    width: 1236px;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.top-btn {
+    color: #FFF;
+    text-align: center;
+    font-family: Rubik;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 26.709px;
+    display: inline-flex;
+    height: 48px;
+    padding: 10px 30px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+}
+
+.dropdown.driver-dropdown {
+    width: 147px;
+}
+
+.profiler {
+    gap: 20px;
+}
+
+.drive-btn {
+    background: none;
+    border-radius: 10px;
+    border: 1.5px solid #336AEA;
+
+    font-family: Rubik;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 21px;
+}
+
+span.drive-plus {
+    color: #336AEA;
+}
+
+/* RATING COMMENTS CSS END */
+
+/* MY WALLET CSS */
+.my-wallet-wraper {
+    /* padding: 0px 72px 20px 25px; */
+}
+
+.wallet-title {
+    justify-content: space-between;
+    padding: 32px 32px 0px 36px;
+}
+
+.wallet-title h1 {
+    color: #141F2B;
+    font-family: Rubik;
+    font-size: 50px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+}
+
+button.wallet-btn {
+    display: flex;
+    padding: 10px 30px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+    color: #FFF;
+    text-align: center;
+    font-family: Rubik;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 26.709px;
+}
+
+.wallet-box-1 {
+    border-radius: 18px;
+    border: 1px solid #E0E0E0;
+    background: #FFF;
+    padding: 32px 18px 52px 18px;
+
+    flex-shrink: 0;
+}
+
+.wallet-counter {
+    gap: 15px;
+    margin-right: 50px;
+}
+
+.title-box {
+    border-bottom: 1px solid #E0E0E0;
+    margin-bottom: 27px;
+}
+
+.title-box h1 {
+    color: #141F2B;
+    font-family: Rubik;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+}
+
+.wallet-box-1 span.text {
+    color: #336AEA;
+    font-family: Rubik;
+    font-size: 46px;
+    padding: 27px 0px 52px 0px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    letter-spacing: 1px;
+    text-transform: capitalize;
+}
+
+.wallet-box-1 span.text-gray {
+    color: #8F92A1;
+    font-family: Rubik;
+    font-size: 46px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    letter-spacing: 1px;
+    text-transform: capitalize;
+}
+
+.wallet-box-1 strong {
+    color: #008000;
+    font-family: Rubik;
+    font-size: 46px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    letter-spacing: 1px;
+    text-transform: capitalize;
+}
+
+.Transactions-wrap {
+    border-radius: 18px;
+    border: 1px solid #E0E0E0;
+    background: #FFF;
+    margin-top: 8px;
+    padding: 24px;
+}
+
+.wraper-title {
+    border-bottom: 1px solid #E0E0E0;
+
+}
+
+.wraper-title h1 {
+    color: #141F2B;
+    font-family: Rubik;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 26px;
+    /* 130% */
+    letter-spacing: -0.2px;
+}
+
+td img {
+    margin-right: 15px;
+}
+
+/* MY WALLET CSS END */

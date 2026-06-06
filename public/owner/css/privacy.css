@@ -1,0 +1,127 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Rubik", sans-serif;
+    box-sizing: border-box;
+}
+
+h1.mainPageHeading {
+    font-size: 60px;
+    line-height: 71px;
+    color: #336AEA;
+    margin-bottom: 60px;
+    margin-top: 124px;
+    text-align: center;
+    font-weight: 700;
+}
+
+section {
+    width: 1680px;
+    margin: 0 auto 35px auto;
+}
+
+section h2 {
+    font-size: 30px;
+    line-height: 35px;
+    font-weight: 500;
+    color: #336AEA;
+    margin-bottom: 25px;
+}
+
+section h3 {
+    font-size: 24px;
+    margin-bottom: 25px;
+    line-height: 28px;
+    font-weight: 500;
+    color: #000000;
+}
+
+section div {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+section div ul li,
+section div p {
+    font-size: 18px;
+    line-height: 21px;
+}
+
+section div ul{
+    padding-left: 20px;
+}
+section div ul  li{
+    list-style: disc;
+}
+section div ul.numberList {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+section div ul.numberList li {
+    list-style: decimal;
+}
+section div ul.numberList li ul{
+    margin-top: 15px;
+}
+section div ul.numberList li li{
+    list-style: disc;
+}
+
+@media screen and (max-width : 1700px) {
+    section{
+        width: 95%;
+    }
+}
+@media screen and (max-width : 768px) {
+    h1.mainPageHeading{
+        font-size: 40px;
+        line-height: 50px;
+        margin-left: 10px;
+        margin-right: 10px;
+    }
+   
+}
+@media screen and (max-width : 450px) {
+    
+    .containerWrapper{
+        margin-left: 10px;
+        margin-right: 10px;
+        border: 1px solid #346BEA;
+        margin-top: 74px;
+    }
+    h1.mainPageHeading{
+        font-size: 18px;
+        line-height: 21px;
+        padding: 11px 0;
+        text-align: center;
+        background: #336AEA;
+        margin: 0;
+        color: white;
+        margin-bottom: 20px;
+    }
+     section {
+        margin-bottom: 25px;
+     }
+     section h2{
+        font-size: 16px;
+        line-height: 18px;
+        margin-bottom: 15px;
+    }
+    section h3{
+        font-size: 14px;
+        line-height: 16px;
+        margin-bottom: 15px;
+    }
+    section div ul {
+        padding-left: 14px;
+    }
+
+    section div ul li, section div p {
+font-size: 12px;
+line-height: 14px;
+}
+    }

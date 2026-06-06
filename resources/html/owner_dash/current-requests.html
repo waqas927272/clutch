@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NewCo DashBoard</title>
+    <!-- SHORTCUT ICON -->
+    <link rel="icon" href="assets/images/logo_02.png">
+
+
+    <!-- GOOGLE FONTS CDN -->
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <!-- VANDOR BOOSTRAP FILE -->
+    <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.css">
+
+    <!-- VANDOR CSS FILE -->
+    <link rel="stylesheet" href="assets/css/style.css">
+
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header id="header">
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#"><img src="assets/images/logo_02.png" alt="#"> <span>NewCo</span></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <form class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <div class="search">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18"
+                                fill="none">
+                                <path
+                                    d="M15.75 15.75L11.25 11.25M12.75 7.5C12.75 10.3995 10.3995 12.75 7.5 12.75C4.60051 12.75 2.25 10.3995 2.25 7.5C2.25 4.60051 4.60051 2.25 7.5 2.25C10.3995 2.25 12.75 4.60051 12.75 7.5Z"
+                                    stroke="#A1A1AA" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                            <input type="text" class="form-control" placeholder="Type To Search">
+                        </div>
+                    </form>
+                    <div class="profile d-flex align-items-center">
+                        <img src="assets/images/bell-icon.png" class="bell-icon" alt="#">
+                        <img src="assets/images/profile_02.png" class="profile-pic" alt="#">
+                        <div class="dropdown">
+                            <a href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                John Doe
+                            </a>
+                            <img src="assets/images/caret-down.png" class="caret" alt="#">
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Action</a></li>
+                                <li><a class="dropdown-item" href="#">Another action</a></li>
+                                <li><a class="dropdown-item" href="#">Something else here</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <!-- HEADER CLOSE -->
+
+    <!-- SIDEBAR NAV  -->
+    <div id="content">
+        <aside id="aside">
+            <button type="button" class="btn btn-primary add-btn"><span class="plus">+</span>Add New Listing</button>
+            <div class="item">
+                <h3>Dashboard</h3>
+                <ul>
+                    <li><a href="listing-start.html" class="active"><img src="assets/images/hover-img.png" class="img">
+                            <img src="assets/images/user.png" alt="user" class="hover-img">Owner
+                            Dashboard</a></li>
+                    <li class="active"><a href="rental-request.html"><img src="assets/images/car.png" class="img"
+                                alt="user"> <img src="assets/images/car-hover.png" class="hover-img" alt="#">
+                            Rentals</a></li>
+                    <li><a href="#."><img src="assets/images/Group.png" class="img" alt="user"> <img
+                                src="assets/images/listing-hover.png" class="hover-img" alt="#"> Listings</a></li>
+                    <li><a href="#."><img src="assets/images/Group 1000005477.png" class="img" alt="user"> <img
+                                src="assets/images/coin-hover.png" class="hover-img" alt="#"> Financial</a></li>
+                    <li><a href="#."><img src="assets/images/Group 1000006208.png" class="img" alt="user"> <img
+                                src="assets/images/wallet-hover.png" class="hover-img" alt="#"> My Wallet</a></li>
+                    <li><a href="#."><img src="assets/images/Group 1000006261.png" class="img" alt="user"> <img
+                                src="assets/images/profiles-hover.png" class="hover-img" alt="#"> Refer and Earn</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="items">
+                <h3>Setting</h3>
+                <ul>
+                    <li><a href="#."><img src="assets/images/fluent_chat-32-regular.png" class="img" alt="user"> <img
+                                src="assets/images/chat-hover.png" class="hover-img" alt="#"> Message</a></li>
+                    <li><a href="#."><img src="assets/images/iconamoon_settings-light.png" class="img" alt="user"> <img
+                                src="assets/images/setting-hoevr.png" class="hover-img" alt="#"> Settings</a></li>
+                    <li><a href="#."><img src="assets/images/log-out.png" class="img" alt="user"> <img
+                                src="assets/images/log-out-hover.png" class="hover-img" alt="#"> logout</a></li>
+                </ul>
+
+                <div class="terms d-flex">
+                    <a href="#.">
+                        Terms of Services
+                    </a>
+                    <a href="#.">
+                        Privacy Policy
+                    </a>
+                </div>
+            </div>
+        </aside>
+        <article>
+            <div class="container-fluid">
+                <div class="row rental-container" style="flex-direction: column; gap: 16px;">
+                    <div class="request-box">
+                        <div class="rental-title-listing rental-box-title">
+                            <ul>
+                                <li>
+                                    <h1>Orders</h1>
+                                </li>
+                                <li><a href="rental-request.html">Requests</a></li>
+                                <li><a href="current-requests.html" class="active">Current</a></li>
+                                <li><a href="past-requests.html">Past</a></li>
+                            </ul>
+                        </div>
+                        <div class="rental-box-content">
+                            <div class="rental-title-listing box-title d-flex justify-content-between align-items-center">
+                                <div class="title-box d-flex align-items-center">
+                                    <h1>Current Rentals</h1>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                        <g clip-path="url(#clip0_312_7251)">
+                                          <path d="M18.3336 2.22266H1.66688C1.51954 2.22266 1.37823 2.28119 1.27405 2.38537C1.16986 2.48956 1.11133 2.63087 1.11133 2.77821V3.70599C1.11143 3.8372 1.1375 3.9671 1.18804 4.08819C1.23857 4.20929 1.31257 4.31918 1.40577 4.41155L7.778 10.8782V16.5449L8.88911 16.9671V10.556C8.88953 10.4829 8.87551 10.4104 8.84787 10.3427C8.82022 10.275 8.77948 10.2135 8.728 10.1615L2.22244 3.66155V3.33377H17.778V3.67266L11.2947 10.1615C11.2391 10.2116 11.1943 10.2723 11.1628 10.3401C11.1313 10.4079 11.1138 10.4813 11.1113 10.556V17.8949L12.2224 18.3338V10.8338L18.5947 4.44488C18.6894 4.35017 18.7642 4.2375 18.8148 4.11348C18.8653 3.98945 18.8906 3.85658 18.8891 3.72266V2.77821C18.8891 2.63087 18.8306 2.48956 18.7264 2.38537C18.6222 2.28119 18.4809 2.22266 18.3336 2.22266Z" fill="#336AEA"/>
+                                        </g>
+                                        <defs>
+                                          <clipPath id="clip0_312_7251">
+                                            <rect width="20" height="20" fill="white"/>
+                                          </clipPath>
+                                        </defs>
+                                      </svg>
+                                      <h3>Add Filter</h3>
+                                </div>
+                                <div class="box-search">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18"
+                                        fill="none">
+                                        <path
+                                            d="M15.75 15.75L11.25 11.25M12.75 7.5C12.75 10.3995 10.3995 12.75 7.5 12.75C4.60051 12.75 2.25 10.3995 2.25 7.5C2.25 4.60051 4.60051 2.25 7.5 2.25C10.3995 2.25 12.75 4.60051 12.75 7.5Z"
+                                            stroke="#A1A1AA" stroke-width="1.5" stroke-linecap="round"
+                                            stroke-linejoin="round" />
+                                    </svg>
+                                    <input type="text" class="form-control" placeholder="Search driver name, year, make, model">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="main-request-box">
+                            <div class="main-box-content">
+                                <h1>You do not have any Current Rentals</h1>
+                                <h3>In the meantime, you could...</h3>
+                                <button type="submit"><a href="#">List a Car</a></button>
+                                <a href="#">Set Up Payment</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </article>
+    </div>
+    </div>
+
+    <!-- SIDEBAR NAV END -->
+
+    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.js"></script>
+</body>
+
+</html>

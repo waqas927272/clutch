@@ -1,0 +1,6604 @@
+/* RESPONSIVE FROM 1201 TO 1500PX */
+@media(max-width:2560px) {
+    .accordion {
+        display: none;
+    }
+
+    .page.referrals>.left .card.referrals_card .card_body input {
+        min-width: 70%;
+    }
+
+    .page.referrals>.left .card .card_body a.copy {
+        min-width: 30%;
+    }
+}
+
+@media(max-width:2488px) {
+    .accordion {
+        display: none;
+    }
+}
+
+@media(max-width:2288px) {
+    .accordion {
+        display: none;
+    }
+}
+
+@media(max-width:2000px) {
+    .accordion {
+        display: none;
+    }
+}
+
+@media (max-width:1920px) {
+    .accordion {
+        display: none;
+    }
+
+    .page.referrals>.left .card.referrals_card .card_body input {
+        min-width: 70%;
+    }
+
+    .page.referrals>.left .card .card_body a.copy {
+        min-width: 30%;
+    }
+}
+
+@media (max-width:1600px) {
+    table.tm_table th {
+        font-size: 14px !important;
+        line-height: 125% !important;
+    }
+
+    table.tm_table tbody td {
+        font-size: 14px !important;
+        line-height: 125% !important;
+    }
+
+    section#notifications .wrapper {
+        width: 560px;
+    }
+
+    section#notifications .wrapper .main_area .not_list {
+        padding: 25px 25px;
+    }
+
+    .rentals-main-listing3.responsive-screen {
+        width: 97%;
+    }
+
+    .page.referrals {
+        padding-left: 320px
+    }
+
+    .page.referrals>.left .card .card_body {
+        padding: 43px 17px;
+    }
+
+    .page.referrals>.left {
+        padding-left: 0;
+    }
+
+    .rentals-main-listing2.responsive-screen {
+        width: 69.7%;
+        padding-bottom: 33%;
+    }
+    .reservationsPay.page.profile.dashboard.article-container {
+        padding-left: 350px !important;
+    }
+    .reservationsPay.page.profile .payment_information .payment_option .option .block.receipt{
+        flex-direction: column;
+    gap: 0;
+    }
+}
+
+@media (max-width:1515px) {
+    .page.profile{
+        flex-direction: column-reverse !important;
+    }
+    .page.profile .edit_profile {
+        margin: 1rem 0rem 1rem 1rem !important;
+    }
+
+    .page.profile .edit_profile .card_body .top_section {
+        margin-top: 25px;
+    }
+
+    .page.profile .account_verification {
+        margin: 0rem 1rem !important;
+        margin-left: 1rem !important;
+        margin-right: 0 !important;
+        padding: 0;
+    }
+
+    .page.dashboard>.left .listing .item .right .bottom .sub_left {
+        width: 50%;
+    }
+
+    .profile-article {
+        flex-direction: column !important;
+    }
+
+    .profile-edit-container,
+    .account-verfification-container {
+        width: 100% !important;
+    }
+
+    .profile-card-body {
+        padding: 0 !important;
+    }
+
+    .profile-edit-container,
+    .profile-article,
+    .profile-account-status {
+        margin: 0 !important;
+    }
+
+    .profile-edit-container,
+    .profile-account-status {
+        padding: 0 10px;
+    }
+}
+
+@media (max-width:1500px) {
+
+    table.tm_table th {
+        font-size: 14px !important;
+        line-height: 125% !important;
+    }
+
+    table.tm_table tbody td {
+        font-size: 14px !important;
+        line-height: 125% !important;
+    }
+
+    .rentals-main-listing2.responsive-screen {
+        padding-bottom: 7.6% !important;
+    }
+
+    .rentals-main-listing2.responsive-screen.pricing-responsive {
+        width: 67%;
+    }
+
+    .upload_box .before_upload .button {
+        margin-top: 2rem;
+    }
+
+    .text {
+        display: block;
+    }
+
+
+    .rentals-main-listing2.responsive-screen.car-image-box {
+        width: 55% !important;
+        margin: 0 auto;
+        margin-top: 33px;
+    }
+
+    .car-img-box p {
+        font-size: 14px;
+    }
+
+    .insert-img {
+        display: block !important;
+        margin-left: 10px;
+    }
+
+    output.image_display {
+        margin-bottom: 20px;
+    }
+
+    .progress-box {
+        padding: 0px;
+        border: none;
+    }
+
+
+    output.image_display {
+        width: 100%;
+    }
+
+    .calendar {
+        margin-top: -8%;
+        margin-left: 12px;
+    }
+
+    .rentals-main-listing2.responsive-screen.doc-img {
+        width: 60%;
+    }
+
+
+    .none-element {
+        width: auto !important;
+    }
+
+    .card-tick {}
+
+    .card {}
+
+    div.listing-txt {
+        padding: 0px;
+    }
+
+
+    .card-tick {}
+
+    .card {}
+
+    .right-box {
+        margin-left: 30px;
+    }
+
+    .card-tick {}
+
+    .rentals-main-listing.top-screen-response.screen-responsive {
+        width: 97.6%;
+    }
+
+}
+
+@media (max-width:1500px) {
+    div#group_chat_users{
+        margin-left: 10px;
+    }
+    div#group_chat_users h2{
+        font-size: 16px !important;
+    }
+    .page.chats>.right .card_head {
+        padding: 16px 10px !important;
+    }
+    .container-fluid {
+        margin: 0 auto;
+    }
+
+    .asignees-status {
+        margin: 0 auto;
+    }
+
+    .rental-title h1 {
+        font-size: 14px;
+    }
+
+    .table th {
+        font-size: 12px;
+        font-weight: 400;
+    }
+
+    .table td.focused {
+        font-size: 12px;
+        font-weight: 400;
+    }
+
+    .accordion {
+        display: none;
+    }
+
+    .table td {
+        font-size: 15px;
+        font-weight: 400;
+    }
+
+    .rental-title {
+        gap: 10px;
+    }
+
+    button.close {
+        display: none;
+    }
+
+    .wallet-title-box h1 {
+        font-size: 24px !important;
+    }
+
+    .search {
+        width: 35%;
+    }
+
+    .header-search-field {
+        width: 90% !important;
+    }
+}
+
+
+@media(max-width:1480) {
+    .rentals-main-listing2.responsive-screen {
+        width: 65.6%;
+        padding-bottom: 37.6%;
+    }
+}
+
+@media(max-width:1440px) {
+    table.tm_table th {
+        font-size: 12px !important;
+        line-height: 125% !important;
+    }
+
+    table.tm_table tbody td {
+        font-size: 12px !important;
+        line-height: 125% !important;
+    }
+
+
+    .page.dashboard>.left .listing .item .right .bottom .sub_left {
+        width: 100%;
+    }
+
+    .rentals-main-listing2.responsive-screen {
+        width: 65.6%;
+        padding-bottom: 37.6%;
+    }
+
+    /* Transaction Page Media Query  */
+    table.tm_table th {
+        font-size: 14px;
+    }
+
+    table.tm_table tbody td {
+        font-size: 14px;
+    }
+
+    /* Wallet Page Media Query  */
+
+    .wallet-card-row {
+        flex-wrap: wrap;
+    }
+
+    .wallet-card {
+        width: 49% !important;
+        margin-bottom: 1rem !important
+    }
+
+    /* Chat Page Media Query  */
+    .left-chat-container,
+    .right-chat-container {
+        margin-left: 0;
+        margin-right: 0;
+        width: 100% !important;
+    }
+
+    .page.chats>.right .card_head {
+        align-items: center;
+    }
+
+    .page.chats>.right .card_head .chat_close {
+        display: flex;
+        width: 30px;
+        height: 30px;
+        cursor: pointer;
+    }
+
+    #chat_rooms {
+        max-height: 100%;
+        /* overflow-y: visible !important; */
+    }
+    
+    .width-90-1440 {
+        width: 90% !important;
+    }
+    /* Book Page Media Query */
+    .page.dashboard>.left{
+        padding-left: 1rem;
+    }
+
+    .page.single_vehicle>.left .main .bottom.meta .request_box .profile-card-column,
+    .page.single_vehicle>.left .main .bottom.meta .request_box .bottom_row {
+        width: 100% !important;
+    }
+
+    .page.single_vehicle>.left .main .bottom.meta .request_box .bottom_row {
+        margin-top: 16px;
+    }
+
+    .page.single_vehicle>.left .main .bottom.meta .request_box .bottom_row .group {
+        width: 100%;
+        margin-top: 0;
+    }
+}
+
+@media (max-width:1366px) {
+    .rentals-main-listing2.responsive-screen {
+        width: 63.4%;
+        padding-bottom: 40.6%;
+    }
+
+    .page.single_vehicle>.left .main .bottom.meta .request_box .top_row .input-group:not(.rental_timeframe) {
+        justify-content: space-between;
+        flex-direction: column;
+    }
+
+    .rentals-main-listing2.responsive-screen.pricing-responsive {
+        width: 63%;
+    }
+}
+
+@media (max-width:1330px) {
+
+    .header-search-box {
+        width: 300px;
+    }
+
+    .listing-search {
+        width: 213px;
+    }
+}
+
+@media (max-width:1280px) {
+    .retal-responsive {
+        flex: none;
+        width: 100%;
+        text-align: center;
+    }
+
+    .wallet-title h1 {
+        font-size: 38px;
+    }
+
+    button.wallet-btn {
+        margin-top: 10px;
+    }
+
+    .wallet-box-1 span.text {
+        font-size: 38px;
+        padding-bottom: 0px;
+    }
+
+    .driver-view-main {
+        width: 1374px;
+    }
+
+    .driver-cards-row {
+        justify-content: space-between;
+    }
+
+    .driver-card-profile {
+        display: none;
+    }
+
+    .driver-card {
+        width: 45%;
+    }
+
+    .calendar {
+        margin-top: -8%;
+        margin-left: 12px;
+    }
+
+    .rentals-main-listing2.responsive-screen.doc-img {
+        width: 60%;
+    }
+
+    .rental-title h1 {
+        font-size: 16px;
+    }
+
+    .rental-view {
+        flex: none;
+        width: 100%;
+    }
+
+    /* div.text {
+        display: none;
+    } */
+
+    .show-text {
+        display: block !important;
+    }
+
+    .rentals-main-listing2.responsive-screen.pricing-responsive {
+        width: 96%;
+        max-width: none;
+    }
+
+    .table td {
+        font-size: 13px;
+        font-weight: 400;
+    }
+
+    .boxes img {
+        width: 250px;
+    }
+
+    .asignees-status {
+        margin: auto;
+        margin-left: 16.7%;
+        align-items: center;
+        margin-right: 16%;
+    }
+
+    .rentals-main-listing2.responsive-screen {
+        max-width: 592px;
+        padding-bottom: 42.6%;
+    }
+
+    .protection-plan {
+        width: 100% !important;
+    }
+
+    .premium-text {
+        width: 100%;
+        padding: 0px 0px 0px 20px;
+    }
+
+    .earn-text {
+        margin-right: 20px;
+    }
+
+    .wallet-title-box h1 {
+        font-size: 17px !important;
+        margin: 0 !important;
+    }
+
+    .rentals-main-listing2.responsive-screen.car-image-box {
+        width: 55% !important;
+        margin: 0 auto;
+        margin-top: 33px;
+    }
+
+    .car-img-box p {
+        font-size: 14px;
+    }
+
+    .text-center {
+        display: none;
+    }
+
+    .insert-img {
+        display: block !important;
+        margin-left: 10px;
+    }
+
+    output.image_display {
+        margin-bottom: 20px;
+    }
+
+    .progress-box {
+        padding: 0px;
+        border: none;
+    }
+
+    output.image_display {
+        width: 100%;
+    }
+
+    .none-element {
+        width: auto !important;
+    }
+
+    div.listing-txt {
+        padding: 0px;
+    }
+
+    .card-field {
+        width: 100%;
+    }
+
+    input#card {
+        width: 100%;
+    }
+
+    input#card-holder {
+        width: 100%;
+    }
+
+    .listing-payment-digits {
+        justify-content: space-between;
+    }
+
+    .listing-none-element {
+        width: 100% !important;
+    }
+
+    .card-holder-container {
+        width: 100%;
+    }
+
+    .listing-payment-digits .right-box {
+        margin-left: 30px;
+    }
+
+}
+
+@media (max-width:1205px) {
+    .container-fluid {
+        margin: 0 auto;
+    }
+
+    .asignees-status {
+        margin: 0 auto;
+    }
+
+    .rental-title h1 {
+        font-size: 14px;
+    }
+
+    .table th {
+        font-size: 12px;
+        font-weight: 400;
+    }
+
+    .table td.focused {
+        font-size: 12px;
+        font-weight: 400;
+    }
+
+    .table td {
+        font-size: 15px;
+        font-weight: 400;
+    }
+
+    .accordion {
+        display: none;
+    }
+
+    .rental-title {
+        gap: 10px;
+    }
+
+    button.close {
+        display: none;
+    }
+
+    row {
+        flex-direction: column;
+    }
+}
+
+@media (max-width:1200px) {
+    .rentals-main-listing {
+        margin: 32px auto 0px;
+    }
+    .page.chats>.right{
+        margin: 3rem 0 !important;
+        height: calc(100% - 3rem);
+    }
+    .car-img-box p {
+        display: none;
+    }
+    .page.chats>.right{
+        margin-top: 0;
+        margin: 2rem;
+    }
+
+}
+
+@media (max-width:1169px) {
+    .page.dashboard>.right.map {
+		width: 26.7% !important;
+	}
+    .article-container{
+        padding-top: 120px !important;
+    }
+    .page.chats>.left{
+        margin-top: 3rem !important;
+        height: calc(100% - 3rem);
+    }
+    .page.dashboard>.left {
+        width: 74%;
+        margin-top: 2rem;
+    }
+    
+    .right.map {
+        width: 45% !important;
+        height: calc(100vh - 125px) !important;
+        top: 125px !important;
+        margin-top: 5px !important;
+    }
+
+    .page.single_vehicle>.left .main .bottom.meta {
+        margin: 21px !important
+    }
+
+    .page.referrals>.right {
+        /* margin-top: 1rem; */
+    }
+
+    .page.profile .edit_profile {
+        margin: 1rem 0rem 1rem 0rem !important;
+    }
+
+    .page.profile .account_verification {
+        margin: 0rem 0rem !important;
+    }
+
+    .page.dashboard>.left {
+        margin: 0;
+    }
+
+    .page.referrals {
+        padding-left: 0 !important;
+    }
+
+    .dashboard-left-full {
+        width: 100% !important;
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+    }
+
+    .reservations.dashboard>.left {
+        padding: 0px !important;
+    }
+
+    button.add-btn {
+        width: calc(100% - 40px) !important;
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+
+    .referrals.dashboard .left .card {
+        margin: 1rem 1rem;
+    }
+
+    .page.referrals>.left {
+        padding-top: 0;
+    }
+
+    .listing-article {
+        padding-top: 156px;
+    }
+
+    .header-search-box {
+        width: 300px;
+    }
+
+    .big-width-aside {
+        display: none !important;
+    }
+
+    .mobile-aside-menu {
+        display: flex;
+        height: 60px;
+        align-items: flex-start;
+        position: relative;
+    }
+
+    .mobile-search {
+        /* position: absolute;
+        left: 120px;
+        top: 96px; */
+        position: relative;
+        left: -30px;
+        top: 0;
+        width: 85%;
+        background: #FFF;
+        z-index: 10;
+    }
+
+    .hamburger-menu {
+        width: 160px;
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+    }
+
+    .menu__btn {
+        left: -20px;
+        padding: 0;
+        width: 100%;
+        display: flex;
+        /* justify-content: center; */
+        padding-left: 60px;
+        height: 60px;
+        margin: 0;
+        position: relative !important;
+        top: 0px;
+        z-index: 3;
+        background: #fff;
+    }
+
+    .menu__box {
+        margin-top: -30px !important;
+        padding-top: 50px;
+        z-index: -100;
+    }
+
+    .mobile-item {
+        padding: 18px 45px 40px;
+    }
+
+    .mobile-item ul li {
+        margin-bottom: 25px;
+    }
+
+    .mobile-item ul li a img {
+        margin-right: 12px;
+    }
+
+    .web-search-box {
+        display: none;
+    }
+
+    #header {
+        height: 70px;
+    }
+
+    nav.navbar {
+        height: 70px;
+        background: #fff;
+    }
+
+    .navbar-brand {
+        margin-right: 0;
+    }
+
+    nav.navbar .navbar-brand img {
+        height: 50px;
+    }
+
+    .article-container {
+        padding-left: 0 !important;
+        padding-right: 0;
+    }
+
+    .page.reservations.dashboard.article-container,
+    .page.chats.dashboard.article-container,
+    .page.profile.dashboard.article-container,
+    .page.wallet.dashboard.article-container,
+    .page.transactions.dashboard.article-container {
+        margin-right: 0;
+        padding: 1rem;
+        padding-top: 90px !important;
+    }
+    .page.profile.dashboard.article-container{
+        padding: 1rem !important;
+
+    }
+    .page.profile.dashboard.article-container{
+        padding-top: 130px !important;
+    }
+    .listing-search {
+        width: 324px;
+    }
+
+    .profile {
+        margin-right: 24px;
+    }
+
+    .search {
+        width: 100%;
+        height: 100%;
+        padding-bottom: 10px;
+    }
+
+    .menu__btn {
+        padding-bottom: 10px;
+    }
+
+    .header-search-field {
+        width: 90% !important;
+    }
+
+    /* Profile 5 Media Query  */
+
+    .profile-status-body {
+        padding: 24px 0 !important;
+    }
+
+    /* Chat Page Medai Query  */
+    .chat-article-container {
+        justify-content: center;
+    }
+
+    .left-chat-container {
+        margin-right: 0 !important;
+        width: 97% !important;
+        position: relative !important;
+        top: 0 !important;
+        left: 0 !important;
+    }
+/* 
+    .page.dashboard>.left {
+        width: 55%;
+        margin-top: 2rem;
+    } */
+
+    .page.dashboard>.right.map {
+        width: 45%;
+        height: calc(100vh - 130px);
+        margin-top: 45px;
+    }
+.reservationsPay.page.profile.dashboard.article-container{
+    padding-top: 150px !important;
+}
+.reservationsPay.page.profile.dashboard.article-container {
+    padding-left: 15px !important;
+}
+}
+
+@media (max-width:1024px) {
+    
+    .table-responsive {
+        display: none;
+    }
+
+    .driver-view-main {
+        width: 1374px;
+    }
+
+
+    button.wallet-btn {
+        margin-top: 10px;
+    }
+
+    .wallet-counter {
+        display: block !important;
+    }
+
+    .wallet-box-1 {
+        margin-bottom: 15px;
+    }
+
+    .col-md-3 {
+        width: 100%;
+    }
+
+    .wallet-title h1 {
+        font-size: 35px;
+    }
+
+    .accordion {
+        display: block;
+    }
+
+    .asignees-status {
+        margin: auto;
+        margin-left: 12.7%;
+        align-items: center;
+        margin-right: 16%;
+    }
+
+    .calendar {
+        margin-top: -8%;
+        margin-left: 12px;
+    }
+
+    .rentals-main-listing2.responsive-screen {
+        width: 88%;
+        padding-bottom: 9%;
+    }
+
+    .rentals-main-listing3.responsive-screen {
+        width: 88%;
+    }
+
+    .listing-tracker-text {
+        padding: 32px 0px 0 29px;
+    }
+
+    .rentals-main-listing2.responsive-screen.car-image-box {
+        width: 100% !important;
+        margin: 0 auto;
+    }
+
+    .insert-img {
+        display: block !important;
+        margin-left: 10px;
+    }
+
+    output.image_display {
+        margin-bottom: 20px;
+    }
+
+    .progress-box {
+        padding: 0px;
+        border: none;
+    }
+
+    output.image_display {
+        width: 100%;
+    }
+
+    .rentals-main-listing {
+        width: 96%;
+        margin: 0px;
+    }
+
+    .listing-96-width {
+        width: 96%;
+    }
+
+    .none-element {}
+
+    .card-tick {}
+
+    .card {}
+
+    div.listing-txt {
+        padding: 0px;
+    }
+    .page.wallet>.left>.balance_row .card .bottom .value{
+        font-size: 29px !important;
+    }
+    
+}
+
+@media (max-width:991px) {
+    .page.profile .payment_information .payment_option .option .block {
+        width: 100%;
+    }
+    .page.profile .payment_information .payment_option .option .block.account_number svg{
+        top: 54px !important;
+    }
+
+    section#notifications .wrapper {
+        width: 450px;
+    }
+
+    .menu__btn {
+        padding-left: 40px;
+    }
+
+    .responsive-screen {
+        width: 85%;
+        margin: 20px auto 0 !important;
+    }
+
+    .premium-text.doc-content {
+        display: block;
+        padding-bottom: 10px !important;
+        text-align: center;
+    }
+
+    .calendar {
+        margin-top: 1% !important;
+        margin-left: 12px;
+    }
+
+    .protection-plan {
+        width: 100% !important;
+    }
+
+    .premium-text {
+        width: 100%;
+    }
+
+    input#card {
+        width: 100%;
+    }
+
+    input#card-holder {
+        width: 100%;
+    }
+
+    .responsive-plans-screen {
+        margin-left: 0 !important;
+        margin: 20px auto 0 !important;
+    }
+
+    .inner-box-footer {
+        justify-content: center !important;
+    }
+
+    .boxes {
+        flex-direction: column !important;
+    }
+
+    .box-1 {
+        width: 95%;
+    }
+
+    .box-1:first-child {
+        margin-top: 30px;
+    }
+
+    .table-responsive {
+        display: block;
+    }
+
+    .accordion {
+        display: none;
+    }
+
+    .table th {
+        font-size: 10px;
+        font-weight: 400;
+    }
+
+    .table td {
+        font-size: 10px;
+        font-weight: 400;
+    }
+
+    span.status {
+        font-size: 10px;
+        padding: 0;
+    }
+
+    span.status-pending {
+        font-size: 10px;
+        padding: 0;
+    }
+
+    span.status::before {
+        transform: translate(520%, -50%);
+        width: 6px;
+        height: 6px;
+    }
+
+    span.status-pending::before {
+        transform: translate(400%, -50%);
+        width: 6px;
+        height: 6px;
+    }
+
+    .navbar-brand {
+        margin: 0;
+    }
+
+    nav.navbar {
+        padding: 0 2rem;
+    }
+
+    .profile {
+        gap: 12px;
+        justify-content: center;
+        margin-left: 0;
+    }
+
+    .search {
+        width: 100%;
+    }
+
+    .boxes img {
+        width: 70%;
+        margin: 0 auto;
+    }
+
+    #aside button.close {
+        display: block;
+    }
+
+    button.menu-icon {
+        width: 40px;
+        height: 35px;
+        border: none;
+        background: blue;
+        border-radius: 8px;
+        position: absolute;
+        top: 115px;
+        left: 0;
+        right: 0;
+        margin: 0 auto;
+        display: block;
+    }
+
+    svg.bi.bi-list {
+        width: 100%;
+        height: 100%;
+        color: white;
+    }
+
+    .rentals-main {
+        text-align: center;
+    }
+
+    div.text {
+        display: block !important;
+    }
+
+    div.width-90-1440 {
+        display: flex !important;
+    }
+
+    .accordion-button::after {
+        display: none;
+    }
+
+    button.accordion-button img.arrow-right {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%) rotate(0deg);
+        right: 20px;
+        transition: 0.4s;
+    }
+
+    .accordion-button:not(.collapsed) img.arrow-right {
+        transform: translateY(-50%) rotate(90deg);
+        transition: 0.4s;
+    }
+
+    .accordion-body {
+        text-align: left;
+    }
+
+    .accordion-link-btn a {
+        color: #336AEA;
+        font-family: Rubik;
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+        text-decoration-line: underline;
+    }
+
+    .responsive-screen {
+        width: 500px !important;
+        margin: 0 auto;
+    }
+
+    .listing-fee-box {
+        width: 100% !important;
+    }
+
+    .protection-plan {
+        width: 100% !important;
+    }
+
+    .premium-text {
+        width: 100%;
+    }
+
+    .responsive-plans-screen {
+        margin-left: 0 !important;
+        margin: 0 auto !important;
+    }
+
+    .accordion-button {
+        margin-top: 0;
+    }
+
+    .rental-container {
+        width: 100% !important;
+        margin: 0 !important;
+    }
+
+    .rental-container {
+        width: 100% !important;
+        margin: 0 !important;
+    }
+
+    .rental-title-listing h1 {
+        font-size: 13px !important;
+        margin: 0 !important;
+    }
+
+    .rental-box-title ul li a {
+        width: 77px !important;
+        height: 17px !important;
+        font-size: 11px !important;
+    }
+
+    .main-box-content {
+        text-align: center;
+    }
+
+    .listing-heading-filter {
+        gap: 18px;
+    }
+
+    .main-box-content h1 {
+        font-size: 25px !important;
+    }
+
+    .main-box-content h3 {
+        font-size: 14px !important;
+        line-height: 19px;
+    }
+
+    .title-box {
+        border: none;
+        margin: 0;
+    }
+
+    .main-box-content button {
+        margin-block: 14px !important;
+        width: 122px !important;
+        height: 34px !important;
+    }
+
+    .main-box-content button a {
+        font-size: 15px !important;
+    }
+
+    .main-box-content a {
+        font-size: 13px;
+    }
+
+    .title-box h3 {
+        font-size: 11px;
+    }
+
+    div.controls {
+        padding-inline: 15px !important;
+    }
+
+    div.pagination ul li {
+        width: 20px !important;
+        height: 20px !important;
+    }
+
+    div.controls button {
+        width: 65px !important;
+        height: 26px !important;
+        font-size: 11px !important;
+    }
+
+    div.controls button svg {
+        display: none !important;
+    }
+
+    .table-responsive {
+        display: block !important;
+    }
+
+    .table td {
+        font-size: 10px !important;
+        white-space: nowrap;
+        padding-inline: 20px !important;
+    }
+
+    .filter-list {
+        display: none !important;
+    }
+
+    .fisrt-profile img {
+        width: 60px !important;
+        height: 60px !important;
+    }
+
+    .keyless-img img {
+        width: 25px !important;
+        height: 25px !important;
+    }
+
+    .keyless-img img {
+        width: 75px !important;
+        height: 12px !important;
+    }
+
+    .profiler-comment p {
+        width: auto !important;
+        font-size: 8px !important;
+    }
+
+    .page.profile .account_verification .card_head {
+        flex-wrap: wrap;
+        position: relative !important;
+    }
+
+    .page.profile .account_verification .card_head .right {
+        width: 100%;
+        margin-top: 1rem;
+        position: relative !important;
+    }
+
+
+}
+
+@media (max-width:900px) {
+    .right.map {
+        width: 40%;
+    }
+
+    .page.reservations>.left {
+        padding: 1rem !important;
+    }
+
+    .page.dashboard>.right.map {
+        width: 40%;
+    }
+
+    .referrals.dashboard>.left {
+        width: 100% !important;
+    }
+
+    .page.referrals>.left {
+
+        width: 55% !important;
+    }
+
+    .driver.dashboard>.left>.top_row {
+        flex-direction: column;
+    }
+
+    .driver.dashboard>.left>.top_row>div {
+        width: 100%;
+    }
+
+    .page.reservations>.left>.orders table tbody td.status_column .pill {
+        width: 110px;
+        white-space: nowrap;
+    }
+}
+
+@media (max-width:850px) {
+    .right.map {
+        width: 40% !important;
+        position: fixed !important;
+        left: auto !important;
+        right: 0 !important;
+    }
+
+    .page.single_vehicle>.left .main .bottom.meta .request_box .top_row .input-group {
+        width: 100%;
+    }
+
+}
+
+@media (max-width:830px) {
+
+    /* Profile Page 4 Media Query */
+    .profile-subtext {
+        font-size: 14px !important;
+    }
+
+    .profile-card-column {
+        display: flex !important;
+        flex-direction: column;
+        align-items: flex-start !important;
+    }
+
+    .profile-payment-card {
+        width: 100% !important;
+    }
+
+    .width-100-830 {
+        width: 100% !important;
+    }
+
+    .profile-choose-file-btn {
+        min-width: 100%;
+    }
+
+    .profile-submit-btn {
+        margin-top: 24px !important;
+    }
+
+    /* Profile Page 2 Media Query  */
+    .profile-card-head {
+        flex-direction: column !important;
+        align-items: flex-start;
+    }
+
+    .profile-front-photo,
+    .profile-side-photo {
+        width: 50%;
+    }
+
+    .profile-front-side-upload {
+        width: 100%;
+    }
+
+    .profile-driver-radio {
+        margin-left: 0 !important;
+    }
+
+}
+
+@media (max-width:810px) {
+    .dashboard-left-full {
+        padding-left: 1rem !important;
+        padding-right: 1rem !important;
+    }
+
+    .driver-info {
+        padding-left: 0px;
+    }
+
+    .rating-comments {
+        margin-bottom: 48px;
+    }
+
+    .hidden-item {
+        width: 333%;
+    }
+
+    .fee-box.responsive-screen.screen-responsive {
+        width: 100% !important;
+    }
+
+    .wallet-box-1 span.text {
+        font-size: 22px;
+    }
+
+    .wallet-title h1 {
+        font-size: 33px;
+    }
+
+    button.wallet-btn {
+        margin-top: 10px;
+    }
+
+    .title-box h1 {
+        font-size: 15px;
+    }
+
+    .wallet-box-1 {
+        padding: 32px 18px 0px 18px;
+    }
+
+    .wallet-box-1 strong {
+        font-size: 22px;
+    }
+
+    .wallet-box-1 span.text-gray {
+        font-size: 22px;
+    }
+
+    .table td {
+        padding-inline: 29.7px !important;
+    }
+
+    .card-field {
+        width: 100% !important;
+    }
+
+    .card-field .input-card-field {
+        width: 100% !important;
+    }
+
+    /* .left {
+        margin: 0;
+        position: absolute;
+        left: 0px;
+        right: 0;
+    } */
+
+    .left-top {
+        top: 132px !important;
+    }
+
+    .profile-relative {
+        position: relative !important;
+        left: 0 !important;
+    }
+
+    .middle {
+        position: absolute;
+        right: -6px;
+        bottom: 10px;
+    }
+
+    .menu-icon {
+        left: 20px;
+        bottom: 26px;
+        display: block;
+        cursor: pointer;
+    }
+
+    #aside {
+        left: -200%;
+        transition: 0.3s;
+    }
+
+    article {
+        padding-left: 0;
+    }
+
+    .boxes {
+        flex-direction: column;
+    }
+
+    .box-1 {
+        width: 95%;
+    }
+
+    .box-1:first-child {
+        margin-top: 30px;
+    }
+
+    .table-responsive {
+        display: block;
+    }
+
+    .accordion {
+        display: none;
+    }
+
+    .table th {
+        font-size: 10px;
+        font-weight: 400;
+    }
+
+    .table td {
+        font-size: 10px;
+        font-weight: 400;
+    }
+
+    span.status {
+        font-size: 10px;
+        padding: 0;
+    }
+
+    span.status-pending {
+        font-size: 10px;
+        padding: 0;
+    }
+
+    span.status::before {
+        transform: translate(520%, -50%);
+        width: 6px;
+        height: 6px;
+    }
+
+    span.status-pending::before {
+        transform: translate(400%, -50%);
+        width: 6px;
+        height: 6px;
+    }
+
+    .navbar-brand {
+        margin: 0;
+    }
+
+    .profile {
+        /* margin-top: 15px; */
+        gap: 12px;
+        justify-content: center;
+        margin-left: 0;
+    }
+
+    .search {
+        width: 100%;
+    }
+
+    .boxes img {
+        width: 70%;
+        margin: 0 auto;
+    }
+
+    #aside button.close {
+        display: block;
+    }
+
+    button.menu-icon {
+        width: 40px;
+        height: 35px;
+        border: none;
+        background: blue;
+        border-radius: 8px;
+        position: absolute;
+        top: 115px;
+        left: 0;
+        right: 0;
+        margin: 0 auto;
+        display: block;
+    }
+
+    svg.bi.bi-list {
+        width: 100%;
+        height: 100%;
+        color: white;
+    }
+
+    .rentals-main {
+        text-align: center;
+    }
+
+    .footer {
+        display: flex;
+        justify-content: center;
+    }
+
+    .footer::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 6px;
+        width: 134px;
+        height: 3px;
+        border-radius: 12px;
+        background-color: #141F2B;
+        margin: 0 auto;
+    }
+
+    .footer .icons {
+        padding-inline: 35px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+    }
+
+    .footer .icons a {
+        width: 26px;
+        height: 26px;
+        position: relative;
+    }
+
+    .footer .icons a::before {
+        content: "";
+        position: absolute;
+        top: -56%;
+        width: 82px;
+        height: 2px;
+        background: #336AEA;
+        left: -30px;
+        display: none;
+    }
+
+    .footer .icons a:first-child:before {
+        left: -35px;
+        width: 95px;
+    }
+
+    .footer .icons a:last-child:before {
+        left: -33px;
+        width: 95px;
+    }
+
+    .footer .icons a:hover img.static-img {
+        display: none;
+    }
+
+    .footer .icons a:hover img.img-hvr {
+        display: block;
+    }
+
+    .footer .icons a.current img.static-img {
+        display: none;
+    }
+
+    .footer .icons a.current img.img-hvr {
+        display: block;
+    }
+
+    .footer .icons a img.static-img {
+        display: block;
+    }
+
+    .footer .icons a img.img-hvr {
+        display: none;
+    }
+
+    .footer .icons a:hover::before {
+        display: block;
+    }
+
+    .footer .icons a.current::before {
+        display: block;
+    }
+
+    .footer .icons a img {
+        width: 100%;
+    }
+
+    div.text {
+        display: block !important;
+    }
+
+    div.width-90-1440 {
+        display: flex !important;
+    }
+
+    .accordion-button::after {
+        display: none;
+    }
+
+    button.accordion-button img.arrow-right {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%) rotate(0deg);
+        right: 20px;
+        transition: 0.4s;
+    }
+
+    .accordion-button:not(.collapsed) img.arrow-right {
+        transform: translateY(-50%) rotate(90deg);
+        transition: 0.4s;
+    }
+
+    .accordion-body {
+        text-align: left;
+    }
+
+    .accordion-link-btn a {
+        color: #336AEA;
+        font-family: Rubik;
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+        text-decoration-line: underline;
+    }
+
+    .responsive-screen {
+        width: 500px !important;
+        margin: 0 auto;
+    }
+
+    .protection-plan {
+        width: 100% !important;
+    }
+
+    .premium-text {
+        width: 100%;
+    }
+
+    .responsive-plans-screen {
+        margin-left: 0 !important;
+        margin: 0 auto !important;
+    }
+
+    .boxes {
+        display: flex;
+        flex-direction: row !important;
+    }
+
+    .box-1 {
+        margin: 0 auto;
+        margin-top: 20px;
+    }
+
+    .accordion-button::after {
+        display: none;
+    }
+
+    button.accordion-button img.arrow-right {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%) rotate(0deg);
+        right: 20px;
+        transition: 0.4s;
+    }
+
+    .accordion-button:not(.collapsed) img.arrow-right {
+        transform: translateY(-50%) rotate(90deg);
+        transition: 0.4s;
+    }
+
+    .accordion-body {
+        text-align: left;
+    }
+
+    .accordion-link-btn a {
+        color: #336AEA;
+        font-family: Rubik;
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+        text-decoration-line: underline;
+    }
+
+    button.accordion-button {
+        margin-top: 0px;
+    }
+
+    .boxes img {
+        width: 172px !important;
+        margin: 0 auto;
+    }
+
+    .asignees-status {
+        display: flex;
+    }
+
+    .asignees-status {
+        margin-top: 20px !important;
+    }
+
+    .menu-icon svg {
+        display: block;
+    }
+
+    aside.active {
+        left: 0 !important;
+        background: rgb(234 240 253) !important;
+        max-width: 320px !important;
+        top: 122px !important;
+        z-index: 3 !important;
+    }
+
+    button.add-btn {
+        width: 232px;
+    }
+
+    .terms a {
+        font-size: 13px;
+    }
+
+    .box-text {
+        align-items: center;
+    }
+
+    .box-text h1 {
+        font-size: 14px;
+    }
+
+    .boxes {
+        align-items: center;
+    }
+
+    .box-text h2 {
+        font-size: 14px;
+    }
+
+    .box-1:first-child {
+        margin-top: 20px !important;
+    }
+
+    .rental-container {
+        width: 100% !important;
+        margin: 0 !important;
+    }
+
+    .rental-title-listing h1 {
+        font-size: 13px !important;
+        margin: 0 !important;
+    }
+
+    .rental-box-title ul li a {
+        width: 77px !important;
+        height: 17px !important;
+        font-size: 11px !important;
+    }
+
+    .main-box-content {
+        text-align: center;
+    }
+
+    .main-box-content h1 {
+        font-size: 25px !important;
+    }
+
+    .main-box-content h3 {
+        font-size: 14px !important;
+        line-height: 19px;
+    }
+
+    .title-box {
+        border: none;
+        margin: 0;
+    }
+
+    .main-box-content button {
+        margin-block: 14px !important;
+        width: 122px !important;
+        height: 34px !important;
+    }
+
+    .main-box-content button a {
+        font-size: 15px !important;
+    }
+
+    .main-box-content a {
+        font-size: 13px;
+    }
+
+    .title-box h3 {
+        font-size: 11px;
+    }
+
+    div.controls {
+        padding-inline: 15px !important;
+    }
+
+    div.pagination ul li {
+        width: 20px !important;
+        height: 20px !important;
+    }
+
+    div.controls button {
+        width: 65px !important;
+        height: 26px !important;
+        font-size: 11px !important;
+    }
+
+    div.controls button svg {
+        display: none !important;
+    }
+
+    .table-responsive {
+        display: block !important;
+    }
+
+    .table td {
+        font-size: 10px !important;
+        white-space: nowrap;
+        padding-inline: 20px !important;
+    }
+
+    .filter span {
+        line-height: 10px !important;
+        font-size: 10px !important;
+    }
+
+    .filter-list {
+        display: none !important;
+    }
+
+    .fisrt-profile img {
+        width: 60px !important;
+        height: 60px !important;
+    }
+
+    .keyless-img img {
+        width: 75px !important;
+        height: 12px !important;
+    }
+
+    .profiler-comment p {
+        width: auto !important;
+        font-size: 8px !important;
+    }
+
+
+}
+
+@media (max-width:768px) {
+
+    .car-item-card {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .car-item-card .bottom {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .car-item-card .bottom .sub_left,
+    .car-item-card .bottom .sub_right {
+        width: 100%;
+        align-items: flex-start !important;
+    }
+
+
+    .owner-sub-right {
+        flex-direction: row !important;
+        justify-content: space-between !important;
+        margin-top: 16px;
+    }
+
+    .owner-sub-right .rating {
+        display: flex !important;
+        justify-content: end;
+    }
+    .page.profile .payment_information .section_title {
+        /* padding: 12px; */
+        margin-top: 0 !important;
+    }
+    body .account_status .card_body{
+        padding-top: 0 !important;
+    }
+    .page.profile .account_verification .card_head{
+        /* display : none */
+    }
+    .terms-and-privacy{
+        width: 100%;
+        padding: 10px 20px 0px;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+    .page.chats>.left{
+        height: 100%;
+    }
+    .terms-and-privacy a{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 60px;
+        background: #346BEA;
+        color: #fff !important;
+        border-radius: 5px;
+        color: #fff;
+        font-weight: 500;
+    }
+    .page.reservations.dashboard.article-container{
+        padding-left: 0px !important;
+        padding-right: 0px !important;
+    }
+    .form-group select {
+        border-radius: 0px !important;
+    }
+
+    .page.referrals>.right {
+        margin-top: 0px !important;
+    }
+
+    .page.chats>.right .card_head .chat_close::before,
+    .page.chats>.right .card_head .chat_close::after {
+        display: none !important;
+    }
+
+    .page.chats>.right .card_head .chat_close {
+        position: absolute;
+        background: url('data:image/svg+xml,<svg width="11" height="20" viewBox="0 0 11 20" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M8.96867 18.7373L1.27637 10.4614L8.96867 2.18555" fill="%23336AEA"/><path d="M8.96867 18.7373L1.27637 10.4614L8.96867 2.18555" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>');
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: contain;
+    }
+
+    .page.chats>.right .card_head .chat_head {
+        margin-left: 40px;
+    }
+
+    .page.chats>.right .card_body .texts_area .text .img {
+        display: flex !important;
+    }
+
+    .page.chats>.right .card_body .texts_area .text .img {
+        margin-right: 0px !important;
+    }
+
+    .page.chats>.right .card_body .texts_area .text .text_area {
+        padding: 10px 30px 12px 13px !important;
+    }
+
+    .page.chats>.right .card_body .texts_area .text.receive .text_area {
+        background: #EBF1FD !important;
+        color: #383838 !important;
+    }
+
+    .page.chats>.right .card_body .texts_area .text.receive .text_area svg path {
+        fill: #EBF1FD !important;
+    }
+
+    .page.chats>.right .card_body .texts_area .text {
+        margin-bottom: 15px;
+        display: flex !important;
+    }
+
+    .page.chats>.right .card_body .texts_area .text.receive .text_area {
+        border-top-left-radius: 0 !important;
+        border-top-right-radius: 10px !important;
+    }
+
+    .page.chats>.right .card_body .texts_area .text.receive .text_area,
+    .page.chats>.right .card_body .texts_area .text.send .text_area {
+        border-radius: 10px;
+    }
+
+    .page.chats>.right .card_body .texts_area .text.send .text_area .triangle_icon {
+        top: 0 !important;
+    }
+    .page.chats>.right{
+        margin: 0px !important;
+    }
+    .page.dashboard.chats.article-container.chat-article-container {
+        position: relative;
+        top: 0;
+        left: 0;
+        width: 100%;
+        border: 0px !important;
+        padding: 0px !important;
+        z-index: 10000;
+        border: none !important;
+        height: calc(100vh - 54px) !important;
+        top: 0 !important;
+    }
+
+    .page.chats>.right .card_body .texts_area {
+        height: calc(100vh - 110px);
+        margin-top: 5px !important;
+        max-height: 100% !important;
+        padding-bottom: 35px !important;
+    }
+
+    .page.chats>.right .card_body .texts_area .text.receive .text_area .triangle_icon {
+        transform: rotate(107deg) !important;
+        top: 0 !important;
+        left: -9px !important;
+    }
+
+    .page.chats>.right .card_body {
+        padding: 24px 20px 16px;
+        padding-top: 0px !important;
+    }
+
+    .page.chats>.right .card_body .texts_area .text.receive .text_area {
+        color: #fff;
+    }
+
+    .page.chats.dashboard>.left {
+        border-radius: 0 !important;
+        border: none !important;
+    }
+
+    .page.chats>.right {
+        padding: 0;
+        margin-top: 0;
+        height: 100vh !important;
+        position: absolute;
+        top: 0;
+        left: 0;
+        z-index: 100000;
+        padding-bottom: 0px !important;
+        margin: 0px;
+        border-radius: 0;
+        border: none;
+    }
+
+    .page.chats>.right .card_body .input_area .input-group textarea {
+        border-radius: 0px !important;
+        /* height: 46px !important; */
+        min-height: 36px;
+    }
+
+    .page.chats.dashboard.article-container {
+        height: 100vh;
+    }
+
+    .page.profile.dashboard.article-container {
+        flex-direction: column !important;
+    }
+
+    .dashboard.profile .card {
+        border: 1px solid #336AEA !important;
+        border-radius: 0px !important;
+    }
+
+    .page.profile .account_verification . .faint_text {
+        margin-bottom: 29px;
+    }
+
+    .page.profile .ehailing_driver.card .card_head .right {
+        position: absolute !important;
+        margin: 0;
+        top: 92px;
+        width: 100%;
+        justify-content: center;
+        display: flex !important;
+        left: 0;
+    }
+
+    .page.profile .ehailing_driver.card .card_body {
+        padding-top: 85px !important;
+    }
+
+    .page.profile .account_verification .ehailing_driver .card_head .right label {
+        margin: 0 !important;
+        margin-left: 14px !important;
+    }
+
+    .page.profile .account_verification .driver_liscence.card.active .card_body {
+        padding-top: 137px;
+    }
+
+    .page.profile .account_verification .ehailing_driver .card_head .right label:nth-child(2) {
+        margin-right: 75px !important;
+    }
+
+    .page.profile .account_verification .driver_liscence.card .card_head .right {
+        position: absolute !important;
+        top: 76px;
+        margin-top: 1rem !important;
+        flex-direction: column;
+        left: 0;
+        padding: 0 27px;
+    }
+
+    .dashboard.profile .card . {
+        border-radius: 0px !important;
+    }
+
+    .page.profile .account_verification .card_head {
+        border: 1px solid #336AEA;
+        color: #336AEA !important;
+        font-weight: 600;
+        justify-content: flex-start;
+    }
+
+
+    .page.profile .account_verification .card .card_head .right {
+        margin-top: 0 !important
+    }
+
+    .page.profile .account_verification .card .card_body .upload_box {
+        margin: auto;
+    }
+
+    .page.profile .account_verification .card .card_body .upload_box .before_upload {
+        border-radius: 0;
+    }
+
+    .page.profile .account_verification .card.active .card_body .wrapper .ehailing_driver_input {
+        display: flex;
+        flex-direction: column;
+        margin-left: 0 !important;
+        width: 100%;
+    }
+
+    .page.profile .account_verification .card.active .card_body .wrapper {
+        width: 100%;
+    }
+
+    .page.profile .account_verification .card .card_body .upload_box .before_upload .icon {
+        display: none;
+    }
+
+    .upload_box .before_upload .text {
+        text-align: center;
+    }
+
+    .page.profile .account_verification .card .card_body .upload_box .before_upload button {
+        border-radius: 0;
+    }
+
+    .card .card_head.no_border {
+        padding-bottom: 20px !important;
+    }
+    .page.profile .account_verification .card_head{
+        padding-bottom: 0px !important; 
+        padding: 0 !important;
+    }
+    .page.profile .account_verification .account_status .card_head{
+        display : none
+    }
+    .page.profile .account_verification .card_head .text{
+        width: 100%;
+        height: 100%;
+        padding: 20px 28px !important;
+    }
+    .article-container {
+        padding-bottom: 60px !important;
+    }
+
+    .profile.d-flex.align-items-center ul {
+        display: block;
+    }
+
+    .profile.d-flex.align-items-center ul li:nth-child(1) {
+        font-size: 0px;
+    }
+
+    .page.single_vehicle>.left .main .bottom.meta {
+        margin: 21px;
+    }
+
+    .profile.d-flex.align-items-center ul li:nth-child(1) img {
+        display: none;
+    }
+
+    .page.profile .account_verification .references .card_body .wrapper {
+        width: 100%;
+    }
+
+    .page.profile .account_verification .card.driver_nin.active .card_body .wrapper {
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .page.profile .account_verification .card.references .card_body label {
+        font-weight: 400;
+    }
+
+    .page.profile .account_verification .references .card_body .ref .input-group {
+        margin-bottom: 15px;
+    }
+
+    .page.profile .account_verification .references .card_body .ref {
+        margin-bottom: 10px !important;
+    }
+
+    .page.profile .account_verification .card.references .card_body input,
+    .page.profile .account_verification .card.driver_nin.active .card_body .wrapper input {
+        width: 100%;
+        border-radius: 0;
+        border: 1px solid #B3B6DA;
+    }
+
+    .profile.d-flex.align-items-center ul li:nth-child(1) {
+        width: 30px;
+    }
+
+    .profile.d-flex.align-items-center ul li:nth-child(1) .hover-img {
+        font-size: 30px;
+        height: 26px;
+        width: auto;
+        display: flex;
+    }
+    .article-container {
+        padding-bottom: 60px !important;
+    }
+    .profile.d-flex.align-items-center ul li:nth-child(2) {
+        display: none;
+    }
+
+    .dashboard.profile .card.edit_profile {
+        padding: 0;
+    }
+
+    .dashboard.profile .card.edit_profile .card_head {
+        border: 1px solid #336AEA;
+        color: #336AEA;
+    }
+
+    .dashboard.profile .card.edit_profile .card_body .top_section {
+        flex-direction: column;
+        margin-top: 25px;
+        gap: 15px;
+    }
+
+    .dashboard.profile .card.edit_profile .card_body .top_section .profile_pic {
+        width: 156px;
+        height: 156px;
+    }
+
+    .dashboard.profile .card.edit_profile .card_body .form .button,
+    .dashboard.profile .card.edit_profile .card_body .top_section .change_dp {
+        background: #336AEA;
+        color: white;
+        border-radius: 0;
+    }
+
+    .dashboard.profile .card.edit_profile .card_body form {
+        padding: 0 18px
+    }
+
+    .dashboard.profile .card.edit_profile .card_body form input {
+        border: 1px solid #B3B6DA;
+        border-radius: 0;
+    }
+
+    .dashboard.profile .card.edit_profile .card_body form label {
+        font-weight: 400;
+    }
+
+    .dashboard.profile .card.edit_profile .card_body form input:disabled {
+        background: #EBF1FD;
+    }
+
+    .menu__box {
+        right: 0px !important;
+        overflow: hidden;
+        padding-top: 70px;
+        width: 100%;
+        height: auto !important;
+        top: auto;
+        bottom: -100% !important;
+        z-index: 10000;
+        background: #fff;
+    }
+
+    .mobileBottomNav {
+        z-index: 10000 !important;
+    }
+
+    .mobile-item ul li:nth-child(1) {
+        display: none;
+    }
+
+    .items ul li:last-child {
+        margin-bottom: 0px;
+        height: 60px;
+        margin-top: 10px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 5px;
+        border: 1.5px solid #346BEA;
+    }
+    .items ul li:last-child{
+        display: none !important;
+    }
+
+    .page.dashboard>.left {
+        padding: 0px 20px !important;
+    }
+
+    .mobile-item {
+        padding: 0px 20px !important;
+    }
+
+    .mobile-item h3 {
+        font-weight: 500;
+        position: absolute;
+        top: 25px;
+        font-size: 22px;
+        color: #141F2B !important;
+    }
+
+    .page.dashboard>.left .listing .car-item-card {
+        width: 100%;
+        bottom: 0px !important;
+        top: auto !important;
+        background: #fff;
+        overflow: hidden;
+        z-index: 100;
+    }
+
+    .page.dashboard>.left .listing .car-item-card img {
+        height: 300px;
+    }
+
+    .menu__box button {
+        height: 60px;
+        background: #346BEA;
+        color: #fff !important;
+        border-radius: 5px;
+    }
+
+    .page.dashboard>.left {
+        padding: 0px 20px !important;
+    }
+
+    .page.dashboard>.left .listing .car-item-card {
+        padding: 0;
+        border-radius: 0;
+    }
+
+    .page.dashboard>.left .listing .item .left {
+        border-radius: 0;
+    }
+
+    .page.dashboard>.left .listing .item .left {
+        width: 100%;
+        height: 300px;
+        margin-right: 0px;
+        border-radius: 0;
+    }
+
+
+    .mobileBottomNav {
+        position: fixed;
+        bottom: 0;
+        z-index: 100;
+        align-items: center;
+        background: white;
+        width: 100%;
+        display: flex;
+
+    }
+
+    .page.dashboard>.left .listing .car-item-card {
+        padding: 0;
+        overflow: hidden;
+    }
+
+    .page.dashboard>.left .listing .item .left {
+        border-bottom-left-radius: 0;
+        border-bottom-right-radius: 0;
+    }
+
+    .page.dashboard>.left .listing .item .right {
+        padding: 3px 7px;
+    }
+
+    .page.dashboard>.left .listing .item .right .bottom {
+        height: 55px;
+    }
+
+    .page.dashboard>.left .listing .item .right .bottom .sub_right .rating {
+        position: absolute;
+        top: 9px;
+        right: 15px;
+    }
+    .page.dashboard>.left .listing .item .right .bottom .sub_right .rating p {
+        position: absolute;
+
+        display: block !important;
+        bottom: -23px;
+        right: 10px;
+    }
+
+    .page.dashboard>.left .listing .item .right .bottom .sub_left .row .text {
+        font-size: 14px !important;
+        line-height: normal;
+        width: 190px !important;
+    }
+
+    .page.dashboard>.left .listing .item .right .bottom .sub_left .row {
+        position: absolute;
+        bottom: 12px;
+        left: 83px !important;
+    }
+
+    .page.dashboard>.left .listing .item .right .bottom .sub_right .owner .name {
+        color: #141F2B;
+        font-family: "Poppins", sans-serif;
+        font-size: 20px;
+        font-weight: 500;
+        margin-top: -20px;
+    }
+
+    .page.single_vehicle.dashboard>.left .listing .item .right .bottom .sub_right .owner .name {
+        font-size: 16px !important;
+    }
+
+    .page.single_vehicle.dashboard>.left .listing .item .right .bottom .sub_left .row .text {
+        width: max-content !important;
+    }
+
+    .page.single_vehicle.dashboard>.left .listing .item .right .top .top_right {
+        right: 15px;
+
+    }
+
+    .page.single_vehicle.dashboard>.left .listing .item .right .top .top_right {
+        top: 88px
+    }
+
+    .page.single_vehicle.dashboard>.left .listing .item .right .top {
+        margin-bottom: 20px;
+    }
+
+
+    .page.dashboard>.left .listing .item .right .top {
+        height: 45px;
+    }
+
+    .page.dashboard:not(.single_vehicle)>.left .listing .item .right .bottom .sub_right .rating svg {
+        width: 130px !important;
+        height: 35px;
+        margin-right: -100px !important;
+    }
+
+    .page.dashboard>.left .listing .item .right .top .top_left .title {
+        font-size: 20px;
+    }
+
+    .page.dashboard>.left .listing .item .right .bottom .sub_left .row .icon {
+        display: none;
+    }
+
+    .page.dashboard>.left .listing .item .right {}
+
+    .page.dashboard>.left .listing .item .right {
+        position: relative;
+    }
+
+    .page.dashboard>.left .listing .item .right {
+        padding-bottom: 14px !important;
+    }
+
+    .page.dashboard>.left .listing .item .right .bottom .sub_right .label {
+        display: none;
+    }
+
+    .page.dashboard>.left .listing .item .right .bottom .sub_right .owner .image {
+        width: 40px;
+        height: 40px;
+    }
+
+    .page.dashboard>.left .listing .item .right .top .top_right .price {
+        font-size: 24px;
+    }
+
+    .page.dashboard>.left .listing .item .right .bottom .sub_right {
+        margin-top: 0;
+    }
+
+    .page.dashboard>.left .listing .item .right .top .top_right {
+        position: absolute;
+        right: 15px;
+        top: 88px;
+    }
+
+    .page.single_vehicle.dashboard>.left {
+        padding: 0 !important;
+    }
+
+    .page.single_vehicle>.left .main .top .tm_carousel .slick-list {
+        border-radius: 0;
+    }
+
+    .page.single_vehicle>.left .main .top .tm_carousel .slick-list {
+        height: 100% !important;
+    }
+
+    .page.single_vehicle>.left .main .top {
+        height: 214px;
+    }
+
+    .page.single_vehicle>.left .main .top .tm_carousel {
+        height: 100%;
+    }
+
+    .page.single_vehicle>.left .main .top .tm_carousel .slick-list {
+        height: 100%;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom .rating {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 7.5px 0;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom .rating  {
+        right: 0 !important;
+        width: 96px;
+    }
+    .page.single_vehicle>.left.mobileLeft .bottom .rating  p{
+        position: absolute;
+        right: 40px;
+    }
+    .page.single_vehicle>.left.mobileLeft .bottom .rating svg {
+        width: 100px !important;
+        height: 15px;
+        margin-right: 0 !important;
+    }
+    .page.single_vehicle>.left.mobileLeft .bottom .rating svg:nth-last-child(1){
+        margin-left: -60px !important;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom .rating p {
+        font-size: 16px;
+        color: #8F92A1;
+        line-height: 19px;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom form {
+        border-top: 1px solid #E0E0E0;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom form .inputGroup:not(.TotalPrice) {}
+
+
+    .page.single_vehicle>.left.mobileLeft .bottom form {
+        border-top: 1px solid #E0E0E0;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom form .inputGroup {
+
+        display: flex;
+        flex-direction: column;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom form .inputGroup {
+        margin-top: 15px;
+        width: 100%;
+
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom form .inputGroup .buttons {
+        display: flex;
+        gap: 5px;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom form .inputGroup .buttons button {
+        padding: 8px 12.5px;
+        background: #336AEA;
+        color: white;
+        font-weight: 400;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom form .inputGroup .buttons button:nth-child(2) {
+        background: white;
+        border: 1px solid #336AEA;
+        color: #336AEA;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom form .inputGroup.rentalTimeMb {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom form .inputGroup label {
+        font-size: 16px;
+        width: 100%;
+        line-height: 33px;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom form .inputGroup .row {
+        position: relative;
+        width: max-content;
+        margin-left: 0;
+        background: white;
+        color: #336AEA;
+        border: 1px solid #336AEA;
+        padding: 6px 12px;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom form .inputGroup .row:has(input:checked) {
+        background: #336AEA;
+        color: white;
+
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom form .inputGroup .row input {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        /* background: #336AEA; */
+        opacity: 0;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom form .inputGroup .row label {
+        color: #336AEA;
+        font-size: 16px;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom form .inputGroup .row input:checked~label {
+        color: white;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom form .inputGroup input {
+        height: 40px;
+        width: 100%;
+        font-size: 16px;
+        border: 1px solid #B3B6DA;
+        border-radius: 0;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom form .inputGroup .input {
+        display: flex;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom form .inputGroup.rentalPrice label {
+        font-weight: 600;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom form .inputGroup.rentalPrice div {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom form .inputGroup.rentalPrice div p {
+        height: 50px;
+        font-size: 16px;
+        color: #336AEA;
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        padding-left: 1rem;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom form .bottomText {
+        font-size: 16px;
+        margin-top: 15px;
+        color: #8F92A1;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom form .inputGroup.rentalPrice div .calcPrice {
+        width: 69%;
+        height: 50px !important;
+        background: #EBF1FD;
+        color: #336AEA;
+        border: 0;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom form .inputGroup.rentalPrice div p.totalPrice {
+        justify-content: center;
+        padding-left: 0;
+        width: 29%;
+        font-size: 16px;
+        color: #336AEA;
+        border: 1px solid #336AEA;
+        height: 50px;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom form .inputGroup.TotalPrice {
+        display: flex;
+        justify-content: space-between;
+        height: auto;
+        width: 100%;
+        flex-direction: column !important;
+        border: 1px solid black;
+        flex-direction: row;
+        padding: 10px;
+        align-items: center;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom form .inputGroup.TotalPrice p {
+        display: flex;
+        width: 100%;
+        justify-content: space-between;
+        align-items: center;
+        font-size: 16px;
+        font-weight: 600;
+    }
+    .page.single_vehicle>.left.mobileLeft .bottom form .inputGroup.TotalPrice p span:nth-child(2) {
+        color: #336AEA;
+    }
+    
+
+    .page.single_vehicle>.left.mobileLeft .bottom form button.submit {
+        font-size: 16px;
+        color: white;
+        font-weight: 600;
+        background: #336AEA;
+        width: 100%;
+        height: 50px;
+        margin-top: 40px;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom #mapMb {
+        width: 100%;
+        height: 257px;
+        margin-top: 30px;
+        margin-bottom: 30px;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom .owner {
+        padding-top: 10px;
+        margin-top: 30px;
+        border-top: 1px solid #E0E0E0;
+        display: flex;
+        align-items: center;
+    }
+    .page.single_vehicle>.left.mobileLeft .bottom .owner .ownerName .d-flex{
+        width: 96px;
+        position: relative;
+        left: -9px;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom .owner img {
+        min-width: 58px;
+        margin-right: 10px;
+        height: 58px;
+        border-radius: 100%;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom .owner .ownerName {}
+
+    .page.single_vehicle>.left.mobileLeft .bottom .owner .ownerName p:nth-child(1) {
+        font-size: 18px;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom .owner .ownerName p:nth-child(2) {
+        width: max-content;
+        max-width: max-content;
+        font-size: 16px;
+        color: #8F92A1;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom .owner .ownerName svg {
+        width: 100px;
+        height: 15px;
+        margin-right: -60px !important;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom .description .top button.share,
+    .page.single_vehicle>.left.mobileLeft .bottom .owner button.message {
+        font-size: 16px;
+        padding: 8px 12px;
+        color: white;
+        background: #346BEA;
+        border: 0;
+        margin-left: auto;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 33px;
+        gap: 10px;
+
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom .description {
+        margin-top: 30px;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom .description .top {
+        display: flex;
+        height: 47px;
+        justify-content: space-between;
+        padding-bottom: 14px;
+        border-bottom: 1px solid #E0E0E0;
+        margin-bottom: 14px;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom .description .top p {
+        font-size: 20px;
+        font-weight: 800;
+        line-height: 23px;
+        color: #141F2B;
+
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom .description .descriptionText {
+        font-size: 16px;
+        line-height: 22px;
+        color: #383838;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom .features {
+        margin-top: 15px;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom .features h2 {
+        font-size: 16px;
+        line-height: 33px;
+        font-weight: 600;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom .features ul {
+        padding-top: 15px;
+        border-top: 1px solid #E0E0E0;
+        display: flex;
+        gap: 15px;
+        flex-direction: column;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom .features ul li {
+        font-size: 16px;
+        line-height: 18px;
+        color: #383838;
+        display: flex;
+        align-items: center;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom .features ul li::before {
+        content: "";
+        width: 6px;
+        height: 6px;
+        display: flex;
+        margin-right: 6px;
+        border-radius: 100%;
+        background: #336AEA;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom .Reviews {
+        margin-top: 30px;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom .Reviews h2 {
+        font-size: 20px;
+        font-weight: 600;
+        line-height: 24px;
+        margin-bottom: 13px;
+
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom .Reviews .reviewsContainer {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        padding-top: 15px;
+        border-top: 1px solid #E0E0E0;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom .Reviews .reviewsContainer .review .top {
+        display: flex;
+        justify-content: flex-start;
+        border: 0;
+        height: auto;
+        margin: 0;
+        padding: 0;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom .Reviews .reviewsContainer .review .top img {
+        width: 35px;
+        height: 35px;
+        border-radius: 100%;
+        margin-right: 10px;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom .Reviews .reviewsContainer .review .top .name h2 {
+        font-size: 16px;
+        line-height: 18px;
+        font-weight: 400;
+        margin-bottom: 5px;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom .Reviews .reviewsContainer .review .top .name svg {
+        width: 60px;
+        height: 10px;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom .Reviews .reviewsContainer .review .top .time {
+        font-size: 16px;
+        color: #8F92A1;
+        margin-left: auto;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom .Reviews .reviewsContainer .review .reviewText {
+        font-size: 16px;
+        color: #6A6A6C;
+        margin-top: 9px;
+        margin-left: 46px;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom .WriteAReview {
+        margin-top: 30px;
+
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom .WriteAReview h2 {
+        font-size: 20px;
+        line-height: 23px;
+        font-weight: 600;
+        color: #141F2B;
+        margin-bottom: 13px;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom .WriteAReview {
+        margin-top: 30px;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom .WriteAReview label {
+        font-size: 16px;
+        line-height: 32px;
+        color: #141F2B;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom .WriteAReview label span {
+        color: #336AEA;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom .WriteAReview form {
+        display: flex;
+        padding-top: 15px;
+        gap: 10px;
+        flex-direction: column;
+        margin-top: 15px;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom .WriteAReview textarea,
+    .page.single_vehicle>.left.mobileLeft .bottom .WriteAReview input {
+        width: 100%;
+        height: 55px;
+        padding-left: 24px;
+        font-size: 16px;
+        border-radius: 0;
+        color: #A1A1AA;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom .WriteAReview textarea {
+        height: 200px;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom .WriteAReview .stars {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom .WriteAReview .stars h2 {
+        font-weight: 500;
+        font-size: 18px;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom .WriteAReview .stars i {
+        font-size: 24px !important;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom .WriteAReview .submit {
+        width: 100%;
+        height: 50px;
+        background: #336AEA;
+        margin-top: 15px;
+        font-size: 16px;
+        font-weight: 500;
+        color: white;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom .recommendations {
+        margin-top: 30px;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom .recommendations .topH {
+        font-size: 16px;
+        line-height: 33px;
+        color: #141F2B;
+        border-bottom: 1px solid #E0E0E0;
+        margin-bottom: 15px;
+        font-weight: 600;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom .recommendations .listing .right {
+        padding: 3px 18px;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom .recommendations .listing .bottom {
+        border: 0;
+        height: auto;
+        padding: 0;
+        margin: 0;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom .recommendations .listing .bottom .owner {
+        margin: 0;
+        padding: 0;
+        border: 0;
+    }
+
+    .mobileBottomNav .container {
+        display: flex;
+        width: 100%;
+        height: 54px;
+        padding: 0;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .page.referrals>.left>.top_row {
+        display: none
+    }
+
+    .mobileBottomNav .container .navItem {
+        width: 20%;
+        padding: 14px 0;
+        justify-content: center;
+        display: flex;
+    }
+
+    .mobileBottomNav .container .navItem .menu__btn {
+        padding-left: 0;
+        padding-bottom: 0;
+        position: static !important;
+        display: flex;
+        justify-content: center;
+    }
+
+    /* #menu__toggle:checked~.menu__box {
+        left: initial;
+        right: 0;
+        bottom: 0px !important;
+    } */
+    .menu__box.moved-up {
+        left: initial;
+        right: 0;
+        bottom: 0px !important;
+    }
+
+    .mobileBottomNav .container .navItem a.navLink ,.mobileBottomNav .container .navItem {
+        display: grid !important;
+        justify-content: center !important;
+        align-items: center !important;
+        justify-items: center !important;
+        align-content: end !important;
+    }
+    .mobileBottomNav .container .navItem.active {
+        width: 82px;
+        border-top: 2px solid #336AEA;
+    }
+
+    .mobile-item ul li a img {
+        display: none !important;
+    }
+
+    body .menu__box .mobile-item ul li a img.hover-img {
+        display: flex !important;
+    }
+
+    .mobileBottomNav .container img.hover-img {
+        display: none !important;
+    }
+
+    .mobile-item ul li a {
+        font-size: 14px;
+        color: #346BEA;
+    }
+
+    .mobile-aside-menu {
+        display: none !important;
+        padding: 0 20px
+    }
+
+    .mobile-search {
+        left: 0 !important;
+        width: 100% !important
+    }
+
+    .mobileBottomNav .container .navItem.active img.hover-img {
+        display: flex !important;
+    }
+
+    .mobileBottomNav .container .navItem.active img.img {
+        display: none !important;
+    }
+
+    .page.referrals>.left {
+        width: 100% !important;
+    }
+
+    .page.dashboard>.right.map {
+        position: relative !important;
+        width: 100% !important;
+        height: 280px !important;
+        margin-top: 30px !important;
+        order: 1;
+        top: 0 !important;
+    }
+
+    .page.dashboard>.left {
+        padding: 0px 20px !important;
+        margin-top: 0 !important;
+    }
+
+    .page.reservations>.left>.orders {
+        padding: 0px !important;
+        border-radius: 0px !important;
+    }
+
+    .page.single_vehicle>.left .main .bottom.meta .request_box .top_row {
+        gap: 16px;
+    }
+
+    .page.single_vehicle>.left .main .bottom.meta .request_box .top_row .input-group {
+        margin-bottom: 0 !important
+    }
+
+    .accordion-button::after {
+        display: none;
+    }
+
+    .driver-view-main {
+        width: auto;
+    }
+
+    .page.referrals>.right {
+        width: 100%;
+        padding: 0 20px;
+        border: none
+    }
+
+    .driver-cards-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 18px;
+    }
+
+    .driver-card {
+        width: 100%;
+    }
+
+    .page.referrals {
+        flex-direction: column !important;
+    }
+
+    .rating-comments {
+        padding: 24px 0px 24px 0px;
+        ;
+    }
+
+
+    .wallet-box-1 span.text {
+        font-size: 22px;
+    }
+
+    .wallet-box-1 {
+        padding: 32px 18px 0px 18px;
+    }
+
+    .page.chats>.right {
+        padding: 0;
+        margin-top: 0;
+        height: 100%;
+    }
+
+    .page.chats>.right .card_head {
+        background: #336AEA;
+        height: 63px !important;
+    }
+
+    .card .card_head:not(.no_border)::after {
+        display: none !important;
+    }
+
+    .page.chats>.right .card_head .head_main .title {
+        color: white;
+    }
+
+    .page.chats>.right .card_head .img {
+        width: 40px;
+        height: 40px;
+
+    }
+
+    .page.chats>.right .card_head .chat_close {
+        height: 25px;
+    }
+
+    .page.chats>.right .card_head .head_main {
+        display: flex;
+        align-items: center;
+    }
+
+    .page.chats>.right .card_head .head_main .time {
+        display: none;
+    }
+
+    .page.chats>.right .card_body .texts_area .text .text_area {
+        background: #346BEA !important;
+        border-top-right-radius: 0 !important;
+        font-size: 16px !important;
+    }
+
+    .page.chats>.right .card_body .texts_area .text.receive .text_area {
+        background-color: ;
+    }
+
+    .page.chats>.right .card_body .texts_area .text .text_area svg path {
+        fill: #336AEA
+    }
+
+    .page.chats>.right .card_body .texts_area .text .text_area .time {
+        font-size: 13px;
+    }
+
+    .wallet-box-1 strong {
+        font-size: 22px;
+    }
+
+    .page.chats>.right .card_body .texts_area .text .text_area .triangle_icon {
+        top: 0;
+    }
+
+    .wallet-box-1 span.text-gray {
+        font-size: 22px;
+    }
+
+    .table td {
+        padding-inline: 26px !important;
+    }
+
+    button.accordion-button img.arrow-right {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%) rotate(0deg);
+        right: 20px;
+        transition: 0.4s;
+    }
+
+    .accordion-button:not(.collapsed) img.arrow-right {
+        transform: translateY(-50%) rotate(90deg);
+        transition: 0.4s;
+    }
+
+    .accordion-body {
+        text-align: left;
+    }
+
+    .accordion-link-btn a {
+        color: #336AEA;
+        font-family: Rubik;
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+        text-decoration-line: underline;
+    }
+
+    .insert-img {
+        display: block !important;
+        margin-left: 10px;
+    }
+
+    .premium-text.doc-content {
+        display: block;
+        padding-bottom: 10px !important;
+        text-align: center;
+    }
+
+    .calendar {
+        margin-top: 0px;
+    }
+
+    .responsive-screen {
+        width: 352px;
+        margin: 0 auto;
+    }
+
+    .responsive-space {
+        padding-top: 148px;
+    }
+
+    .protection-plan {
+        width: 100% !important;
+    }
+
+    .rentals-main-listing2.responsive-screen.responsive-plans-screen {
+        width: 100%;
+    }
+
+    .responsive-plans-screen {
+        margin-left: 43px;
+        width: 100%;
+    }
+
+    .inner-box-footer {
+        justify-content: start;
+        gap: 20px;
+    }
+
+    .earn-text {
+        text-align: center;
+        margin: 0 auto;
+    }
+
+    .car-img-box p {
+        display: none;
+    }
+
+    .rentals-main-listing2.responsive-screen.car-image-box {
+        width: 100% !important;
+    }
+
+    .insert-img {
+        display: block !important;
+        margin-left: 10px;
+    }
+
+    output.image_display {
+        margin-bottom: 20px;
+    }
+
+    .progress-box {
+        padding: 0px;
+        border: none;
+    }
+
+
+    output.image_display {
+        width: 100%;
+    }
+
+    .screen-none {
+        display: none;
+    }
+
+    .fee-title {
+        display: none;
+    }
+
+    .screen-responsive {
+        width: 100%;
+    }
+
+    .true-block {
+        display: block;
+    }
+
+    .none-element {}
+
+    .bank-info {
+        margin-left: 12px;
+    }
+
+    .card-field {
+        width: 333px;
+    }
+
+    input#card {
+        width: 360px;
+    }
+
+    .card {}
+
+    .card-tick {}
+
+    input#card-holder {}
+
+    .digits {
+        display: block;
+    }
+
+    div.listing-txt {
+        padding-right: 0px;
+    }
+
+
+
+    .page.reservations>.left>.orders {
+        padding: 0;
+    }
+
+    .page.reservations>.left>.orders .top_row {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 0;
+        border: 0;
+    }
+
+    .page.reservations>.left>.orders .top_row .title {
+        padding: 12px;
+        width: 100%;
+        text-align: center;
+        background: #336AEA;
+        color: white;
+    }
+
+    .page.reservations>.left>.orders .top_row .tm_tabs {
+        margin-top: 9px;
+        margin-left: 10px;
+        width: 100%;
+    }
+
+    .page.reservations>.left>.orders .top_row .tm_tabs .filter {
+        min-width: 79px;
+        border-radius: 0;
+        height: 25px;
+        padding: 0;
+        text-align: center;
+        align-items: center;
+        display: flex;
+        justify-content: center;
+        margin-right: 7px;
+        border: 1px solid #E4E4E7;
+    }
+
+    .page.reservations>.left>.orders .top_row .tm_tabs .filter.active {
+        border: 0;
+        border-radius: 0;
+    }
+
+    .page.refunds>.left>.orders .top_row:nth-child(1) {
+        background: #336AEA
+    }
+    .page.transactions>.left>.orders .top_row:nth-child(2) .form{
+        padding: 0 !important;
+    }
+    .page.refunds>.left>.orders .top_row{
+        padding: 15px;
+    }
+    .page.refunds>.left>.orders .top_row .search_button{
+        border-radius: 0;
+    }
+    .page.refunds>.left>.orders .top_row input{
+        border-radius: 0;
+        padding: 12px;
+    }
+    .page.transactions>.left>.orders .top_row:nth-child(2) .form div{
+        align-items: center;
+        gap: 5px;
+    }
+    .page.transactions>.left>.orders .top_row .title {
+        color: white;
+    }
+
+    .page.transactions>.left>.orders {
+        padding: 0;
+    }
+
+    .page.profile .total_amount {
+        position: absolute;
+        width: 100%;
+        justify-content: space-between;
+        top: 82px !important;
+        margin-top: 0;
+        padding: 0 20px;
+    }
+
+    .page.profile .total_amount #amount {
+        background: none;
+        font-size: 40px;
+        border: 0;
+    }
+
+    .page.profile .payment_information .payment_option {
+        padding: 0;
+    }
+
+    .page.profile .payment_information hr.section_separator {
+        width: 100%;
+        margin-left: 0;
+    }
+
+    .page.profile .payment_information .payment_option .option {
+        display: none;
+    }
+
+    .page.profile .payment_information .payment_option.active .option {
+        display: flex
+    }
+
+    .page.profile .payment_information .section_title {
+        margin-top: 25px;
+        margin-bottom: 86px;
+        padding-left: 20px;
+        background: #336AEA;
+        color: white;
+        font-size: 18px;
+    }
+
+    .page.profile .payment_information .payment_option {
+        margin-top: 0;
+        padding: 0 10px !important;
+    }
+
+    .page.profile .payment_information .payment_option .option_title {
+        margin: 0 0 14px;
+    }
+
+    .page.profile .payment_information .payment_option #amount {
+        font-size: 40px;
+        line-height: 47px;
+    }
+
+    .page.profile .account_verification .submit_row {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .page.profile .payment_information~.submit_row .left {
+        margin-right: 0;
+    }
+
+    .page.profile .payment_information~.submit_row .right {
+        display: flex;
+    }
+
+    .page.profile .payment_information .payment_option .option .block>.subtext {
+        display: none;
+    }
+
+    .page.profile .payment_information .payment_option .option .block.cvv input,
+    .page.profile .payment_information .payment_option .option .block.expiry input,
+    .page.profile .payment_information .payment_option .option .block>input {
+        border: 1px solid #B3B6DA;
+        border-radius: 0;
+        line-height: 18px !important;
+    }
+
+    .page.profile .payment_information .payment_option .option .block>input:disabled {
+        background: #EBF1FD;
+    }
+
+    .page.profile .payment_information .payment_option .option_title {
+        height: 55px;
+        background: #336AEA33;
+        padding: 0 7px;
+    }
+
+    .dashboard.book-car-article-container {
+        z-index: 0;
+        position: relative;
+    }
+
+    .faint_text,
+    .stepper {
+        display: none !important;
+    }
+    .reservationsPay .card_head {
+        background: #336AEA;
+        color: white;
+        font-size: 18px;
+        justify-content: center;
+        padding: 10px;
+    }
+    
+    .reservationsPay.page.profile .payment_information .section_title{
+        background: white;
+        margin-top: 0;
+        color: black;
+    }
+    .reservationsPay.page.profile .total_amount{
+        top: 112px !important;
+        left: 00;
+    }
+    .reservationsPay.page.profile .total_amount #amount{
+        width: max-content;
+    }
+    .reservationsPay .card .card_body{
+        padding: 24px 10px !important;
+    }
+    .reservationsPay.page.profile .payment_information .payment_option .option .block.receipt .left{
+        height: 200px;
+        justify-content: space-around;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 0;
+        border: 1px solid #B3B6DA;
+    }
+    .reservationsPay.page.profile .payment_information .payment_option .option .block.receipt{
+        flex-direction: column;
+        gap: 0;
+    }
+    .reservationsPay.page.profile .payment_information .payment_option .option .block.receipt .left{
+        gap: 0 !important;
+    }
+    .reservationsPay.page.profile.dashboard.article-container {
+        padding-top: 100px !important;
+    }
+    .dashboard.book-car-article-container.single_vehicle{
+        padding-top: 70px !important;
+    }
+.page.reservations>.left>.orders .top_row:not(.top-row-order) form {
+    padding-left: 12px;
+    margin-top: 15px;
+    width: 500px;
+    flex-wrap: wrap;
+    row-gap: 10px;
+}
+.page.reservations>.left>.orders .top_row:not(.top-row-order) form button {
+    border-radius: 0;
+    margin-left: 0;
+}
+.page.reservations>.left>.orders .top_row:not(.top-row-order) form input{
+    padding: 8px;
+    border-radius: 0;
+}
+.page.profile.dashboard.article-container{
+    padding-top: 100px !important;
+}
+}
+
+@media (max-width:767px) {
+    .page.referrals>.left .card .card_body {
+        padding: 2rem 2rem;
+    }
+
+    .page.referrals>.left .card {
+        margin: 1rem 1rem;
+    }
+
+    .fee-box.responsive-screen.screen-responsive {
+        width: 100% !important;
+    }
+
+    .middle {
+        position: absolute;
+        right: -6px;
+        bottom: 10px;
+    }
+
+    .menu-icon {
+        left: 20px;
+        bottom: 26px;
+        display: block;
+        cursor: pointer;
+    }
+
+    #aside {
+        left: -200%;
+        transition: 0.3s;
+    }
+
+    article {
+        padding-left: 0;
+    }
+
+    .boxes {
+        flex-direction: column !important;
+    }
+
+    .box-1 {
+        width: 95%;
+    }
+
+    .box-1:first-child {
+        margin-top: 30px;
+    }
+
+    .table-responsive {
+        display: block;
+    }
+
+    .accordion {
+        display: none;
+    }
+
+    .table th {
+        font-size: 10px;
+        font-weight: 400;
+    }
+
+    .table td {
+        font-size: 10px;
+        font-weight: 400;
+    }
+
+    span.status {
+        font-size: 10px;
+        padding: 0;
+    }
+
+    span.status-pending {
+        font-size: 10px;
+        padding: 0;
+    }
+
+    span.status::before {
+        transform: translate(520%, -50%);
+        width: 6px;
+        height: 6px;
+    }
+
+    span.status-pending::before {
+        transform: translate(400%, -50%);
+        width: 6px;
+        height: 6px;
+    }
+
+    .navbar-brand {
+        margin: 0;
+    }
+
+    .profile {
+        gap: 12px;
+        justify-content: center;
+        margin-left: 0;
+    }
+
+    .search {
+        width: 90%;
+    }
+
+    .boxes img {
+        width: 70%;
+        margin: 0 auto;
+    }
+
+    #aside button.close {
+        display: block;
+    }
+
+    button.menu-icon {
+        width: 40px;
+        height: 35px;
+        border: none;
+        background: blue;
+        border-radius: 8px;
+        position: absolute;
+        top: 115px;
+        left: 0;
+        right: 0;
+        margin: 0 auto;
+        display: block;
+    }
+
+    svg.bi.bi-list {
+        width: 100%;
+        height: 100%;
+        color: white;
+    }
+
+    .rentals-main {
+        text-align: center;
+    }
+
+    .footer {
+        display: flex;
+        justify-content: center;
+    }
+
+    .footer::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 6px;
+        width: 134px;
+        height: 3px;
+        border-radius: 12px;
+        background-color: #141F2B;
+        margin: 0 auto;
+    }
+
+    .footer .icons {
+        padding-inline: 35px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+    }
+
+    .footer .icons a {
+        width: 26px;
+        height: 26px;
+        position: relative;
+    }
+
+    .footer .icons a::before {
+        content: "";
+        position: absolute;
+        top: -56%;
+        width: 82px;
+        height: 2px;
+        background: #336AEA;
+        left: -30px;
+        display: none;
+    }
+
+    .footer .icons a:first-child:before {
+        left: -35px;
+        width: 95px;
+    }
+
+    .footer .icons a:last-child:before {
+        left: -33px;
+        width: 95px;
+    }
+
+    .footer .icons a:hover img.static-img {
+        display: none;
+    }
+
+    .footer .icons a:hover img.img-hvr {
+        display: block;
+    }
+
+    .footer .icons a.current img.static-img {
+        display: none;
+    }
+
+    .footer .icons a.current img.img-hvr {
+        display: block;
+    }
+
+    .footer .icons a img.static-img {
+        display: block;
+    }
+
+    .footer .icons a img.img-hvr {
+        display: none;
+    }
+
+    .footer .icons a:hover::before {
+        display: block;
+    }
+
+    .footer .icons a.current::before {
+        display: block;
+    }
+
+    .footer .icons a img {
+        width: 100%;
+    }
+
+    div.text {
+        display: block !important;
+    }
+
+    div.width-90-1440 {
+        display: flex !important;
+    }
+
+    .accordion-button::after {
+        display: none;
+    }
+
+    button.accordion-button img.arrow-right {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%) rotate(0deg);
+        right: 20px;
+        transition: 0.4s;
+    }
+
+    .accordion-button:not(.collapsed) img.arrow-right {
+        transform: translateY(-50%) rotate(90deg);
+        transition: 0.4s;
+    }
+
+    .accordion-body {
+        text-align: left;
+    }
+
+    .accordion-link-btn a {
+        color: #336AEA;
+        font-family: Rubik;
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+        text-decoration-line: underline;
+    }
+
+    .responsive-screen {
+        width: 500px !important;
+        margin: 0 auto;
+    }
+
+    .protection-plan {
+        width: 100% !important;
+    }
+
+    .premium-text {
+        width: 100%;
+    }
+
+    .responsive-plans-screen {
+        margin-left: 0 !important;
+        margin: 0 auto !important;
+    }
+
+
+    .accordion-button {
+        margin-top: 0 !important;
+    }
+
+    .rental-container {
+        width: 100% !important;
+        margin: 0 !important;
+    }
+
+    .page.dashboard>.left {
+        width: 100%;
+    }
+
+    .driver.dashboard>.left {
+        width: 100%;
+        margin-top: 280px;
+    }
+
+    .page.dashboard>.right.map {
+        width: 100%;
+        display: none;
+        height: 250px;
+    }
+
+}
+
+@media (max-width:701px) {
+    .page.reservations>.left>.orders .top_row {
+        gap: 10px;
+    }
+
+    .page.dashboard>.left .listing .item .right .bottom .sub_left .row {
+        flex-wrap: inherit !important;
+    }
+
+    .profile {
+        gap: 6px;
+        margin-right: 6px;
+    }
+
+    .profile ul li a {
+        font-size: 0px !important;
+    }
+
+    
+
+    
+    .profile a {
+        color: #141F2B;
+        font-family: Rubik;
+        font-size: 14px;
+        font-style: normal;
+        font-weight: 600;
+        line-height: normal;
+        margin: 0px;
+        text-decoration: none;
+    }
+    .page.profile .payment_information .payment_option .option .block.receipt .right a{
+        border-radius: 0;
+    }
+
+    .navbar-brand {}
+
+
+    /* Rental Request Page Media Query  */
+
+    .request-page-title-listing,
+    .request-page-box-title {
+        padding: 0;
+    }
+
+    .request-page-title-listing ul {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+
+    .request-page-title-listing ul .order-div {
+        display: flex;
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .request-page-box-title {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        align-items: flex-start !important;
+    }
+
+    .request-box-search {
+        width: 100%
+    }
+
+    .request-order-first {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .rental-main-box-content,
+    .past-main-box-content,
+    .current-main-box-content {
+        padding-top: 104px;
+        padding-bottom: 43px;
+    }
+
+    /* .thead-tr th:nth-child(2),
+    .thead-tr th:nth-child(3),
+    .thead-tr th:nth-child(4),
+    .thead-tr th:nth-child(6) {
+        display: none !important;
+    }
+
+    .no-padding-x td:nth-child(2),
+    .no-padding-x td:nth-child(3),
+    .no-padding-x td:nth-child(4),
+    .no-padding-x td:nth-child(6) {
+        display: none !important;
+    } */
+
+    /* Wallet Page Media Query  */
+    .wallet-main-title {
+        flex-direction: column;
+    }
+
+    .wallet-title-left {
+        font-size: 30px;
+    }
+
+    .wallet-card {
+        width: 100% !important;
+        ;
+    }
+
+    .paging_simple_numbers span {
+        display: none !important;
+    }
+
+    .top-row-order {
+        flex-direction: column;
+        align-items: flex-start !important;
+    }
+
+    /* Profile Page 4 Media Query  */
+    .page.profile .edit_profile .card_body .top_section .profile_pic {
+        width: 60px;
+        height: 60px;
+    }
+
+    .stepper .step .text {
+        font-size: 10px;
+        padding: 0;
+    }
+
+
+    .page.profile section.verification_pending .title {
+        font-size: 18px !important;
+    }
+
+    .page.profile section.verification_pending .text {
+        font-size: 16px !important;
+    }
+
+    /* Profile Page 2 Media Query  */
+    .profile-photo-card-body {
+        flex-direction: column;
+    }
+
+    .profile-front-photo,
+    .profile-side-photo {
+        width: 100%;
+    }
+
+    .profile-front-side-upload {
+        height: 210px;
+    }
+
+    .page.profile .account_verification .references .card_body .wrapper {
+        flex-direction: column;
+    }
+
+    .page.profile .account_verification .references .card_body .ref {
+        width: 100%;
+        margin-bottom: 2rem;
+    }
+}
+
+@media (max-width:684px) {
+    .upload_box .upload_progress .top_row .title {
+        font-size: 16px;
+    }
+
+    section#notifications .wrapper .close_button {
+        height: 60px;
+    }
+
+    section#notifications .wrapper {
+        width: 100%;
+    }
+
+    section#notifications .wrapper .main_area .not_list {
+        padding: 25px 19px 25px 21px;
+    }
+
+    .protection-plan {
+        width: 100% !important;
+    }
+
+    .calendar {
+        margin-top: -8%;
+        margin-left: 12px;
+    }
+
+    .inner-box-footer {
+        justify-content: start;
+        gap: 20px;
+    }
+
+    .earn-text {
+        text-align: center;
+        margin: 0 auto;
+    }
+
+
+    .rentals-main-listing2.responsive-screen.car-image-box {
+        width: 100% !important;
+    }
+
+    .insert-img {
+        display: block !important;
+        margin-left: 10px;
+    }
+
+    output.image_display {
+        margin-bottom: 20px;
+    }
+
+    .progress-box {
+        padding: 0px;
+        border: none;
+    }
+
+    .rentals-main-listing2.responsive-screen {
+        padding-bottom: 19% !important;
+    }
+
+    output.image_display {
+        width: 100%;
+    }
+
+
+    .bank-info span {
+        display: none;
+    }
+
+    .number-pagination {
+        display: none !important;
+    }
+
+    .number-pagination-mobile {
+        display: flex;
+        gap: 16px;
+        justify-content: center;
+        margin-top: 16px;
+    }
+
+    .number-pagination-mobile button {
+        padding: 8px 14px;
+        width: 48px;
+        height: 36px;
+        gap: 8px;
+        border-radius: 8px;
+        border: 1px solid #D0D5DD;
+        background: white;
+        box-shadow: 0px 1px 2px 0px rgba(16, 24, 40, 0.05);
+        color: #141F2B;
+        font-family: Rubik;
+        font-size: 14px;
+        font-style: normal;
+        font-weight: 500;
+    }
+
+}
+
+@media (max-width:675px) {
+    .table-responsive {
+        display: none;
+    }
+
+
+    .title-box {
+        width: 100%;
+    }
+
+    .listing-filter-title-box {
+        flex-direction: column;
+        align-items: flex-start !important;
+        gap: 8px;
+    }
+
+    .listing-heading-filter {
+        width: 100%;
+        display: flex;
+        justify-content: space-between !important;
+    }
+
+    .listing-search {
+        width: 100%;
+    }
+
+    .pc-listing-table {
+        display: none !important;
+    }
+
+    .accordion {
+        display: block;
+    }
+
+    .accordion-button::after {
+        display: none;
+    }
+
+    button.accordion-button img.arrow-right {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%) rotate(0deg);
+        right: 20px;
+        transition: 0.4s;
+    }
+
+    .accordion-button:not(.collapsed) img.arrow-right {
+        transform: translateY(-50%) rotate(90deg);
+        transition: 0.4s;
+    }
+
+    .accordion-body {
+        text-align: left;
+    }
+
+    .accordion-link-btn a {
+        color: #336AEA;
+        font-family: Rubik;
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+        text-decoration-line: underline;
+    }
+
+
+    .responsive-screen {
+        width: 96% !important;
+        margin: 0 auto;
+    }
+
+
+    .car-img-box p {
+        display: none;
+    }
+
+    .rentals-main-listing2.responsive-screen.car-image-box {
+        width: 100% !important;
+    }
+
+    .insert-img {
+        display: block !important;
+        margin-left: 10px;
+    }
+
+    output.image_display {
+        margin-bottom: 20px;
+    }
+
+    .progress-box {
+        padding: 0px;
+        border: none;
+    }
+
+    output.image_display {
+        width: 100%;
+    }
+}
+
+@media (max-width:667px) {
+    .protection-plan {
+        width: 100% !important;
+    }
+
+    button.wallet-btn {
+        padding: 10px;
+        margin-top: -8px;
+    }
+
+    .wallet-title h1 {
+        font-size: 22px;
+    }
+
+    .wallet-counter {
+        display: block !important;
+        margin-right: 0;
+
+    }
+
+    .wallet-box-1 {
+        margin-bottom: 15px;
+        padding: 32px 18px 13px 18px;
+    }
+
+    .wallet-box-1 span.text {
+        padding-bottom: 13px;
+    }
+
+
+    .inner-box-footer {
+        justify-content: start;
+        gap: 20px;
+    }
+
+    .calendar {
+        margin-top: -8%;
+        margin-left: 12px;
+    }
+
+    .earn-text {
+        text-align: center;
+        margin: 0 auto;
+    }
+
+
+    .rentals-main-listing2.responsive-screen.car-image-box {
+        width: 100% !important;
+    }
+
+    .insert-img {
+        display: block !important;
+        margin-left: 10px;
+    }
+
+    .driver-view-main {
+        width: auto;
+    }
+
+    output.image_display {
+        margin-bottom: 20px;
+    }
+
+    .progress-box {
+        padding: 0px;
+        border: none;
+    }
+
+    .rentals-main-listing2.responsive-screen {
+        padding-bottom: 19% !important;
+    }
+
+    output.image_display {
+        width: 100%;
+    }
+
+    .bank-info span {
+        display: none;
+    }
+
+    .screen-none {
+        display: none;
+    }
+
+    .bank-info {
+        margin-left: 10px;
+    }
+
+    .fee-box-content.fee-title {
+        display: none;
+    }
+
+    .card {}
+
+    .card-tick {}
+}
+
+@media (max-width:625px) {
+
+    .page.profile .account_verification .driver_photos .front_photo,
+    .page.profile .account_verification .driver_photos .side_photo {
+        width: 50%;
+    }
+    .page.reservations>.left>.orders .top_row:not(.top-row-order) form div{
+display: flex;
+flex-direction: column;
+    }
+    .page.transactions>.left>.orders .top_row form{
+        flex-direction: column;
+        display: flex;
+        gap: 10px;
+    }
+    .page.transactions>.left>.orders .top_row form label{
+        line-height: 18px;
+    }
+    .page.transactions>.left>.orders .top_row form button{
+        margin-left: 0;
+    }
+    .page.single_vehicle>.left.mobileLeft .bottom .rating p{
+        right: 23px;
+    }
+    .page.reservations>.left>.orders .top_row:not(.top-row-order) form label{
+        line-height: 18px;
+    }
+    .upload_photo {
+        width: 100%;
+    }
+
+    .page.profile .payment_information {
+        padding: 0 !important;
+    }
+
+    .page.referrals>.left {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+        padding: 2rem 1rem 1rem 1rem !important;
+    }
+
+    .page.referrals>.left .card {
+        margin: 0rem 0rem;
+    }
+
+    .table-responsive {
+        display: none;
+    }
+
+    .accordion {
+        display: block;
+    }
+
+    .accordion-button::after {
+        display: none;
+    }
+
+    button.accordion-button img.arrow-right {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%) rotate(0deg);
+        right: 20px;
+        transition: 0.4s;
+    }
+
+    .accordion-button:not(.collapsed) img.arrow-right {
+        transform: translateY(-50%) rotate(90deg);
+        transition: 0.4s;
+    }
+
+    .accordion-body {
+        text-align: left;
+    }
+
+    .accordion-link-btn a {
+        color: #336AEA;
+        font-family: Rubik;
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+        text-decoration-line: underline;
+    }
+
+    .responsive-screen {
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    .accordion-button {
+        margin-top: 20px !important;
+    }
+
+    .car-info-box {
+        padding: 24px 4px 24px 16px;
+    }
+
+    .listing-select-box-container {
+        flex-direction: column;
+    }
+
+    .listing-select-box {
+        width: 100%;
+    }
+
+    .tracker-price span {
+        width: 100%;
+    }
+
+    .book-btn {
+        display: none;
+    }
+
+    /* Book page Media uery */
+    .page.single_vehicle>.left .main .bottom.meta .title_row {
+        padding: 0 !important;
+    }
+
+    .page.single_vehicle>.left .main .bottom.meta .title_row .title {
+        font-size: 16px;
+    }
+
+    .page.single_vehicle>.left .main .bottom.meta .title_row .title_right .label,
+    .page.single_vehicle>.left .main .bottom.meta .title_row .title_right .price,
+    .page.single_vehicle>.left .main .bottom.meta .title_row .title_right .duration {
+        font-size: 14px;
+    }
+
+    .page.single_vehicle>.left .description_section {
+        padding: 0 1rem !important;
+    }
+
+    .page.dashboard>.left {
+        padding: 0;
+    }
+
+    .page.dashboard>.left .listing .item .right .bottom .sub_right .label,
+    .page.dashboard>.left .listing .item .right .top .top_left .title {
+
+        font-size: 16px;
+    }
+
+    .car-item-card .left,
+    .car-item-card .right {
+        width: 100% !important;
+        margin: 0 !important;
+    }
+
+    .page.single_vehicle>.left .description_section .subsection.owner .owner.inner {
+        flex-direction: column;
+        gap: 12px;
+        align-items: flex-start;
+    }
+
+    .page.single_vehicle>.left .description_section .subsection.write_review .write_review.inner form .bottom_row {
+        flex-direction: column;
+        gap: 24px;
+    }
+
+
+
+    .page.dashboard>.left .listing .item .right .bottom .sub_left .row .icon {
+        margin-right: 0;
+    }
+
+    .width-90-1440 {
+        font-size: 14px !important;
+    }
+
+    .page.single_vehicle>.left .description_section .subsection.description .mileage_meta {
+        padding: 16px;
+    }
+
+    .page.single_vehicle>.left .description_section .subsection.owner .owner.inner {
+        padding-left: 12px;
+    }
+
+    /* Dashboard  */
+    .page.dashboard>.left {
+        padding: 2rem 1rem;
+    }
+
+    .page.dashboard>.left>.top_row {
+        flex-wrap: wrap;
+    }
+
+    .page.dashboard>.left>.top_row>div {
+        width: 100%;
+    }
+
+    .page.dashboard>.left .listing .item .right .top .top_right .label,
+    .page.dashboard>.left .listing .item .right .top .top_right .price,
+    .page.dashboard>.left .listing .item .right .top .top_right .duration {
+        font-size: 14px;
+    }
+
+    .page.single_vehicle>.left .description_section .subsection.write_review .write_review.inner form .bottom_row .right .submit {
+        display: flex;
+        margin-bottom: 2rem;
+    }
+
+    .page.single_vehicle>.left .similar_section {
+        padding: 0 1rem;
+    }
+
+    .dataTables_wrapper .dataTables_paginate {
+        margin-top: 1em;
+        margin-bottom: 1em;
+    }
+}
+
+
+@media (max-width:500px) {
+    table.dataTable td.dataTables_empty{
+        width: 100% !important;
+        text-align: center;
+        display: flex;
+        justify-content: center;
+        padding: 0 !important;
+    }
+    body input[type="text"] {
+        height: 40px !important;
+        border-radius: 0px !important;
+    }
+    #chat_text {
+        padding: 7px 65px 6px 15px !important;
+        padding: 7px 65px 6px 15px !important;
+        min-height: 36px !important;
+        height: 36px;
+    }
+    #svgContainer {
+    left: 11px !important;
+    top: 10px !important;
+}
+    .upload_box .upload_progress {
+        border-radius: 0px !important;
+    }
+    .page.transactions>.left>.orders .top_row:nth-child(2){
+        height: auto;
+        justify-content: flex-start;
+    }
+    .page.profile .payment_information .payment_option .option .block.account_number svg{
+        top: 46px !important;
+    }
+    .page.profile .account_verification .driver_liscence.card.active .card_body {
+        padding-top: 110px !important;
+    }
+
+    .page.profile .account_verification .references .card_body .ref {
+        margin-bottom: 0px !important;
+    }
+
+    .page.chats>.right .card_body .texts_area .text.send .text_area,
+    .page.chats>.right .card_body .texts_area .text.receive .text_area {
+        width: 74% !important;
+    }
+
+    .page.chats>.right .card_head .img {
+        height: 35px !important;
+        width: 35px !important;
+    }
+
+    .page.chats>.right .card_head {
+        height: 63px !important;
+        min-height: 63px !important;
+        padding-bottom: 0px;
+    }
+
+    .page.chats>.right .card_head .head_main .title {
+        font-size: 18px;
+        font-weight: 500;
+    }
+
+    .mobileBottomNav .container .navItem.active img.img {
+        display: none;
+    }
+
+    .reservations.dashboard table.dataTable.orders_table {
+        display: none
+    }
+
+    .table.dataTable.no-footer {
+        display: none
+    }
+
+    .mobiletable {
+        position: relative;
+        display: block !important;
+        height: calc(100% - 180px);
+        overflow: scroll;
+    }
+
+    table.dataTable.no-footer {
+        padding: 0px !important;
+    }
+
+    .mobiletable .tableHead {
+        display: flex;
+        padding: 0px;
+        margin-top: 0px;
+        border-bottom: 1px solid #336AEA;
+    }
+
+    .mobiletable .tableHead tr {
+        width: 100%;
+        display: flex;
+    }
+
+    .mobiletable .tableHead th {
+        text-transform: uppercase;
+        font-size: 16px;
+        border: 0;
+        color: #336AEA;
+        font-weight: 600;
+        width: 50% !important;
+        min-width: 50% !important;
+    }
+
+    .page.transactions>.left>.orders .top_row {
+        height: 36px;
+    }
+
+    .page.transactions.dashboard>.left {
+        padding: 0 10px !important
+    }
+
+    .page.transactions {
+        padding-left: 10px !important;
+        padding-right: 10px !important;
+    }
+
+    .page.transactions>.left>.orders {
+        border-color: #336AEA;
+    }
+
+    .mobiletable .tableHead th:nth-child(1) {
+        width: 50% !important;
+        padding-left: 30px;
+        min-width: 45% !important;
+    }
+
+    .mobiletable .tableBody {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .mobiletable .tableBody .row {
+        display: flex;
+        margin: 0;
+        padding: 15px 0;
+        border-bottom: 1px solid #E0E0E0;
+    }
+
+    .mobiletable .tableBody td {
+        font-size: 16px;
+        width: 50%;
+        box-sizing: border-box;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding-right: 30px;
+        color: #727272;
+        padding: 0;
+        padding-right: 30px;
+    }
+
+    .mobiletable .tableBody .row td .pills {
+        display: flex;
+        max-width: 119px;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        row-gap: 7px;
+    }
+
+    .mobiletable .tableBody .row td .pills .pill svg {
+        width: 5px;
+        height: 5px;
+    }
+
+    .mobiletable .tableBody .row td .pills>.pill {
+        width: 118px;
+        height: 19px;
+        border-radius: 50px;
+        padding-left: 8px;
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        font-size: 10px;
+    }
+
+    .mobiletable .tableBody .row td .pills>a .pill {
+        margin: auto;
+        display: flex;
+        justify-content: center;
+    }
+
+    .mobiletable .tableBody .row td .pills>a .pill svg {
+        display: none;
+    }
+
+    .mobiletable .tableBody .row td .pills>a {
+        width: 57px;
+        height: 22px;
+    }
+
+    .mobiletable .tableBody .row td .pills>a .pill {
+        font-size: 14px;
+        color: #336AEA;
+    }
+
+    .mobiletable .tableBody .row td .pills .pill.yellow_pill {
+        background: #FEF9C3;
+    }
+    .mobiletable .tableBody .row td .pills .pill.yellow_pill {
+        color: #383838;
+    }
+
+    .mobiletable .tableBody .row td .pills .pill.yellow_pill svg circle {
+        fill: #FFD748;
+    }
+
+    .mobiletable .tableBody .row td .pills .pill.blue_pill {
+        background: rgb(51 106 234 / 20%);
+    }
+    .mobiletable .tableBody .row td .pills .pill.blue_pill svg path{
+        fill: #22C53C;
+    }
+    
+    .mobiletable .tableBody .row td .pills .pill.green_pill {
+        background: #A0FFB0;
+    }
+    .mobiletable .tableBody .row td .pills .pill.blue_pill svg circle {
+        fill: #33A8EA;
+    }
+
+    .mobiletable .tableBody .row td .pills .pill.green_pill {
+        background: #DCFCE7;
+    }
+
+    .mobiletable .tableBody .row td .pills .pill.green_pill svg circle {
+        fill: #22C55E;
+    }
+
+    .mobiletable .tableBody .tdRightArrowMb {
+        height: 16px;
+    }
+
+    .mobiletable .tableBody td:nth-child(1) {
+        width: 50%;
+        padding-left: 30px;
+        padding-right: 0;
+        box-sizing: border-box;
+    }
+
+    .DetailsMb {
+        flex-direction: column;
+    }
+
+    .DetailsMb .InnerRow {
+        display: flex;
+        padding: 15px 0;
+        align-items: center;
+        border-bottom: 1px solid #E4E4E7;
+    }
+
+    .page.transactions>.left>.orders .top_row {
+        /* padding: 12px 31px; */
+        display: flex;
+        align-items: center;
+        border-bottom: 1px solid #E0E0E0;
+        justify-content: center;
+    }
+    .page.transactions>.left>.orders .top_row:nth-child(2){
+        padding: 10px 15px !important;
+    }
+    .orders_table {
+        padding: 0 10px;
+    }
+    .page.reservations>.left>.orders .top_row:not(.top-row-order) form{
+        margin-top: 0 !important;
+        
+    }
+    .page.reservations>.left>.orders .top_row:not(.top-row-order) form div{
+        width: 45%;
+    }
+    .page.reservations>.left>.orders .top_row:not(.top-row-order) form input{
+        width: 100% !important;
+    }
+
+    .DetailsMb {
+        display: none;
+        position: fixed;
+        padding-top: 50px;
+        background: white;
+        padding-bottom: 80px;
+        width: 100%;
+        z-index: 10;
+        height: max-content;
+        padding-top: 0;
+        width: calc(100% - 20px);
+        left: 50%;
+        transform: translateX(-50%);
+        top: 90px;
+        border: 1px solid #336AEA;
+        padding: 0;
+    }
+
+
+    .mobileMap {
+        display: block !important
+    }
+
+    .DetailsMb .left {
+        padding-left: 30px;
+        padding-right: 15px;
+    }
+
+    .DetailsMb .right {
+        padding-left: 30px;
+    }
+
+    .DetailsMb .right,
+    .DetailsMb .left {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+        justify-content: center;
+        height: 100%;
+        width: 50%;
+    }
+
+    .DetailsMb .top {
+        min-height: 36px;
+        width: 100%;
+        background: #336AEA;
+        color: white;
+        font-weight: 600;
+        position: relative;
+        margin-bottom: 52px;
+
+        font-size: 18px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .DetailsMb .left h2 {
+        font-size: 16px;
+        line-height: 27px;
+        font-weight: 400;
+        color: #336AEA;
+        text-transform: uppercase;
+    }
+
+
+    .DetailsMb .right p {
+        font-size: 16px;
+        width: 100%;
+        line-height: 27px;
+        padding-left: 0 !important;
+        color: #727272;
+        text-transform: capitalize;
+        word-wrap: break-word;
+        padding-right: 10px;
+    }
+
+    .DetailsMb .right a{
+        /* background: #336AEA33; */
+        width: 100%;
+        height: 29px;
+    }
+    .DetailsMb .right a .pill{
+        background: #336AEA33 !important; 
+    }
+    .DetailsMb .right a:has(.yellow_pill),
+    .DetailsMb .right a:has(.green_pill) ,
+    .DetailsMb .right a:has(.blue_pill) {
+        background: transparent;
+    }
+    .DetailsMb .right>.pill {
+        width: 118px !important;
+    }
+
+    .DetailsMb .right a .pill {
+        font-size: 14px;
+        width: 100%;
+        padding: 0;
+        background-color: none !important;
+        height: 100%;
+        color: #336AEA !important;
+        margin: auto;
+        display: flex;
+        justify-content: center;
+        border-radius: 0 !important;
+    }
+    .DetailsMb .right a .yellow_pill{
+     color: #383838 !important;   
+    }
+
+    .DetailsMb .right a .pill svg {
+        display: none;
+    }
+
+    .DetailsMb .right:has(a) {
+        width: max-content;
+        max-width: 152px;
+        gap: 0 !important;
+        row-gap: 7px !important;
+        flex-direction: row;
+    }
+
+    .DetailsMb .right {
+        display: flex;
+        max-width: 100%;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        row-gap: 7px;
+    }
+
+    .DetailsMb .right img {
+        min-width: 163px;
+    }
+
+    .DetailsMb .right .pill {
+        display: flex;
+        gap: 8px;
+        width: 100px;
+        height: 26px;
+        border-radius: 50px;
+        font-size: 12px;
+        align-items: center;
+        padding-left: 8px;
+    }
+
+    .DetailsMb .right .pill.blue_pill {
+        background: #DCFCE7;
+        color: #14532D;
+    }
+
+    .DetailsMb .right .pill.blue_pill svg path {
+        fill: #22C55E;
+    }
+
+    .DetailsMb .right .pill.yellow_pill {
+        color: #383838;
+        background: #FEF9C3;
+    }
+
+    .DetailsMb .right .pill.yellow_pill svg circle {
+        fill: #FACC15;
+    }
+
+    .DetailsMb .right .pill.green_pill {
+        background: #DCFCE7;
+    }
+
+    .DetailsMb .right .pill.green_pill svg circle {
+        fill: #33A8EA;
+    }
+
+    .DetailsMb .closeDetailsMb {
+        position: absolute;
+        left: 8px;
+    }
+
+    @media screen and (max-height : 768px) {
+        .page.reservations>.left>.orders {
+            height: 70vh !important;
+        }
+    }
+
+    /* .dataTables_wrapper {
+        position: absolute;
+        bottom: 0;
+        width: 100%;
+    } */
+
+    .page.reservations>.left>.orders {
+        height: 75vh;
+        overflow: scroll;
+        position: relative;
+    }
+
+    .mobileBottomNav .container .navItem.active img.img {
+        display: none;
+    }
+
+    .page.profile .payment_information .payment_option .option .block.cvv,
+    .page.profile .payment_information .payment_option .option .block.expiry,
+    .page.profile .payment_information .payment_option .option .block.receipt {
+        flex-direction: column;
+    }
+
+    .page.profile .payment_information .payment_option .option .block.cvv .right,
+    .page.profile .payment_information .payment_option .option .block.expiry .right,
+    .page.profile .payment_information .payment_option .option .block.receipt .right {
+        max-width: 100%;
+    }
+
+    .page.profile .account_verification .driver_photos .front_photo,
+    .page.profile .account_verification .driver_photos .side_photo {
+        width: 100% !important;
+        display: flex !important;
+        justify-content: center;
+    }
+
+    .page.profile .account_verification .driver_photos .card_body {
+        flex-direction: column;
+    }
+
+    .upload_photo {
+        width: 255px !important;
+        height: 255px !important;
+    }
+
+    .page.profile .account_verification .driver_photos .front_photo,
+    .page.profile .account_verification .driver_photos .side_photo {
+        padding: 24px 12px !important;
+        margin: 0 !important;
+    }
+
+    .page.profile .account_verification .driver_photos .card_body {
+        padding: 20px 20px;
+    }
+
+    .page.single_vehicle>.left .description_section .subsection.description .mileage_meta .row .text {
+        padding: 0;
+    }
+
+    .page.single_vehicle>.left .description_section .subsection.description .mileage_meta .row {
+        width: 100% !important;
+        white-space: normal;
+    }
+
+    .dataTables_wrapper .dataTables_paginate {
+        display: flex;
+        justify-content: center;
+        gap: 16px;
+    }
+
+    .dataTables_paginate .paginate_button.previous,
+    .dataTables_paginate .paginate_button.next {
+        font-size: 0;
+        padding: 12px 18px;
+    }
+
+    .dataTables_paginate .paginate_button.previous svg,
+    .dataTables_paginate .paginate_button.next svg {
+        margin: 0 !important;
+    }
+
+    .page.chats>.right .card_body {
+        padding: 24px 10px 16px;
+        display: flex;
+        flex-direction: column;
+        min-height: calc(100% - 70px);
+    }
+
+    .page.chats>.right .card_body .input_area .input-group textarea {
+        padding: 7px 65px 6px 42px;
+    }
+
+    .page.chats>.right .card_head {
+        padding: 15px 15px;
+    }
+
+    .page.chats>.right .card_head {
+        padding: 0px 10px;
+    }
+
+    .page.chats>.right .card_body {
+        padding: 0 20px;
+    }
+
+    .page.dashboard.chats>.right .card_body {
+        padding: 0px 10px 16px !important;
+    }
+
+    .page.referrals>.left {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .page.referrals>.left .card {
+        margin: 0rem 0rem;
+    }
+
+    .page.referrals>.left .card.earning_card .card_body .input_row input {
+        padding: 0rem 1rem;
+    }
+
+    .page.referrals>.left .card .card_body {
+        padding: 30px 10px;
+    }
+
+    .page.referrals>.left .card.referrals_card .card_body input {
+        min-width: 70%;
+        min-height: 55px;
+        height: 55px;
+        
+    }
+
+    .page.referrals>.left .card .card_body a.copy {
+        min-width: 30%;
+        min-height: 55px;
+        height: 55px;
+    }
+
+    .page.single_vehicle>.left .main .bottom.meta .request_box .bottom_row {
+        margin-bottom: 30px !important;
+    }
+
+    .page.single_vehicle>.left .main .bottom.meta .request_box .submit_row {
+        padding-top: 30px;
+        border-top: 1px solid #E0E0E0;
+    }
+}
+
+@media screen and (max-width:450px) {
+    .mobile-aside-menu,
+    nav.navbar{
+        padding: 0px 10px !important;
+    }
+    .page.profile .total_amount #amount{
+        font-size: 40px !important;
+        width: max-content !important;
+        margin: 0 !important;
+    }
+    .page.profile .payment_information .section_title{
+        background: #336AEA1A !important;
+        color: #336AEA;
+        border: 1px solid #336AEA;
+    }
+    .page.single_vehicle>.left.mobileLeft .bottom .Reviews .reviewsContainer .review .top .name h2{
+        color: #141F2B;
+    }
+    .page.profile .payment_information .payment_option .option .block.account_number svg{
+        top: 36px !important;
+    }
+    .page.single_vehicle>.left.mobileLeft .bottom .Reviews .reviewsContainer .review .reviewText{
+        color : #6A6A6C
+    }
+    .page.single_vehicle>.left.mobileLeft .bottom .rating p{
+        font-size: 13px;
+        right: 13px;
+    }
+    .page.dashboard>.left{
+        padding: 0px 10px !important;
+    }
+    .article-container {
+        padding-top: 80px !important;
+    }
+
+    .DetailsMb {
+        top: 80px !important;
+    }
+    .reservationsPay .page.profile .payment_information .payment_option{
+        padding: 0 !important;
+    }
+    .reservationsPay.page.profile .payment_information .payment_option .option .block>label{
+        font-weight: 400;
+    }
+    .reservationsPay.page.profile .payment_information .payment_option.active .option{
+        border: 0 !important;
+        padding: 0 !important;
+        margin-top: 25px ;
+    }
+    .reservationsPay.page.profile .payment_information .payment_option .option .block.receipt .left{
+        justify-content: center;
+    }
+    .reservationsPay.page.profile .payment_information .payment_option .option .block.receipt .left .subtext{
+        color: #8F92A1;
+        margin-top: 10px;
+        margin-bottom: 28px;
+    }
+    .reservationsPay.page.profile .payment_information .payment_option .option .block.receipt .left a{
+        border-radius: 0;
+        font-weight: 400;
+    }
+    .reservationsPay.page.profile .payment_information~.submit_row .right{
+        margin: auto;
+        
+    }
+    .reservationsPay.page.profile .payment_information .payment_option .option .block.receipt{
+        margin-bottom: 0;
+    }
+    .reservationsPay.page.profile .payment_information .payment_option{
+        margin-bottom: 20px;
+    }
+    .reservationsPay.profile a.submit{
+        border-radius: 0;
+    font-weight: 400;
+    }
+   
+    .page.chats>.left .card_body .contact .right_main .title_row .time {
+        font-size: 13px !important;
+        line-height: 100% !important;
+    }
+    .page.dashboard>.left .listing .item .right .top .top_right .price{
+        font-size: 24px !important;
+    }
+    .page.dashboard>.left .listing .item .right .top .top_right .label,
+    .page.dashboard>.left .listing .item .right .top .top_right .duration{
+        font-size: 14px !important;
+    }
+    .page.chats>.left .card_body .contact .right_main .title_row .title {
+        font-weight: 500;
+    }
+
+    .page.chats>.left .card_body .contact .image_left .img {
+        width: 45px;
+        height: 45px;
+    }
+
+    .page.chats>.left .card_body .contact .right_main .summ_row {
+        font-size: 13px !important;
+        line-height: 100% !important;
+    }
+
+    .page.chats>.right .card_head .chat_head {
+        margin-left: 30px;
+    }
+
+    .page.chats>.right .card_head .chat_close {
+        height: 18px !important;
+    }
+
+    .mobileTopButton .buttons button {
+        font-size: 12px;
+    }
+
+    .page.single_vehicle.dashboard>.left .listing .item .right .top .top_right {
+        top: 68px;
+    }
+
+    .dashboard.profile .card.edit_profile .card_head {
+        padding: 12px 18px;
+        line-height: 11px;
+        background: #336AEA1A;
+    }
+    .page.reservations>.left>.orders .top_row .tm_tabs .filter.active{
+        border: 0 !important;
+    }
+   
+    .page.profile .payment_information .payment_option .option_title {
+        height: 45px;
+    }
+    .page.profile .total_amount{
+        top: 64px !important;
+    }
+    .page.profile .payment_information .payment_option .option_title .text {
+        font-size: 16px;
+        line-height: 18px;
+
+    }
+
+    .profile a.submit,
+    .dashboard.profile .card.edit_profile .card_body .form .button,
+    .dashboard.profile .card.edit_profile .card_body .top_section .change_dp {
+        padding: 13px 19px;
+        width: 224px;
+    }
+
+    .page.profile .payment_information .section_title {
+        font-size: 18px;
+        line-height: 21px;
+        font-weight: 700;
+        padding: 12px 0;
+        text-align: center;
+    }
+
+    .page.profile .payment_information .payment_option .option .block.expiry .right input {
+        width: 114px;
+    }
+
+    .page.profile .payment_information {
+        padding: 0;
+    }
+
+    .dashboard.profile .card.edit_profile .card_body form {
+        margin-top: 29px;
+    }
+
+    .page.profile.dashboard.article-container {
+        padding-left: 10px !important;
+        padding-right: 10px !important;
+    }
+
+    .dashboard.profile .card.edit_profile .card_body form label {
+        line-height: 10px;
+        margin-bottom: 10px;
+    }
+
+    .dashboard.profile .card.edit_profile .card_body form input {
+        line-height: 10px;
+        padding: 17px 6px;
+    }
+
+    .dashboard.profile .card.edit_profile .card_body form .form-group {
+        margin-bottom: 15px;
+    }
+
+    .page.profile .payment_information .payment_option .option .block {
+        margin: 0;
+        margin-top: 20px;
+    }
+
+    .page.profile .payment_information .payment_option .option .block>label {
+        line-height: 18px;
+        margin-bottom: 10px;
+    }
+
+    .page.profile .payment_information .payment_option .option .block.cvv input,
+    .page.profile .payment_information .payment_option .option .block.expiry input,
+    .page.profile .payment_information .payment_option .option .block>input {
+        font-size: 16px;
+        height: 45px;
+    }
+
+    .page.profile .payment_information .payment_option .option_title {
+        margin-bottom: 0;
+    }
+
+    .page.profile .payment_information .payment_option.active .option {
+        padding: 0 14px;
+        padding-top: 5px;
+        border: 1px solid #336AEA33;
+    }
+
+    .page.profile .payment_information .payment_option .option .block.cvv .subtext,
+    .page.profile .payment_information .payment_option .option .block.expiry .subtext {
+        display: none;
+    }
+
+    #header .open-filter-popup {
+        min-width: 90px !important;
+        font-size: 12px;
+        padding: 10px 15px;
+        gap: 5px;
+        height: 40px;
+        width: 90px !important;
+    }
+
+    .page.chats>.left .searchBar {
+        height: 36px !important
+    }
+
+    .page.chats>.left .searchBar input {
+        font-size: 13px !important;
+    }
+
+    .page.profile .account_verification .card.active .card_body .wrapper .ehailing_driver_input label,
+    .page.profile .account_verification .card.references .card_body label,
+    .page.profile .account_verification .card.driver_nin.active .card_body .wrapper label {
+        font-size: 16px;
+        line-height: 18px;
+        margin-bottom: 10px;
+        font-weight: 400;
+    }
+
+    .page.profile .account_verification .card.references .active .card_body input,
+    .page.profile .account_verification .card.driver_nin.active .card_body .wrapper input {
+        padding-left: 5px;
+        line-height: 18px;
+    }
+
+    .page.profile .account_verification .card.active .card_body .wrapper .ehailing_driver_input a {
+        border-radius: 0;
+        background: #336AEA;
+        color: white;
+        text-align: center;
+        display: flex;
+        justify-content: center;
+        margin-left: 0;
+    }
+
+    .page.profile .account_verification .card.active .card_body .wrapper .ehailing_driver_input label {
+        color: #8F92A1;
+        text-align: center;
+    }
+
+    .search input {
+        height: 40px !important;
+    }
+
+    .page.profile .ehailing_driver.card .card_head .right {
+        top: 71px;
+    }
+
+    .page.profile .account_verification .driver_liscence.card .card_head .right {
+        top: 56px;
+        padding: 0 18px;
+    }
+
+    .navbar-brand img {
+        height: auto !important;
+        width: 75px;
+    }
+
+    .profile img.profile-pic {
+        min-width: 30px;
+        height: 30px;
+    }
+
+    .profile img.bell-icon {
+        margin-right: 0px;
+    }
+
+
+
+
+    .page.dashboard>.left .listing .item .left {
+        height: 214px !important;
+    }
+    
+
+    .page.dashboard>.left .listing .item .right .top {
+        height: 30px !important;
+    }
+
+    .page.dashboard>.left .listing .item .right .bottom .sub_right .owner .name {
+        color: #141F2B;
+        font-family: "Poppins", sans-serif;
+        font-size: 14px;
+        font-weight: 500;
+        margin-top: -20px;
+    }
+
+    .page.dashboard>.left .listing .item .right .bottom .sub_left .row {
+        position: absolute;
+        top: 80px;
+        bottom: 18px;
+        left: 67px !important;
+    }
+
+    .page.dashboard>.left .listing .item .right .bottom {
+        height: 45px;
+    }
+
+    .page.dashboard>.left .listing .item .right .top .top_right {
+        position: absolute;
+        right: 7px;
+        top: 74px;
+    }
+    .page.dashboard:not(.single_vehicle)>.left .listing .item .right .bottom .sub_right .rating{
+        right: 30px !important;
+    }
+    .page.dashboard:not(.single_vehicle)>.left .listing .item .right .bottom .sub_right .rating p{
+    font-size: 8px;
+    color: #8F92A1;
+    bottom: -14px;
+    right: -19px;
+    }
+
+    .page.dashboard:not(.single_vehicle)>.left .listing .item .right .bottom .sub_right .rating svg {
+        width: 130px !important;
+        height: 13px;
+        margin-right: -113px !important;
+    }
+
+    .page.dashboard>.left .listing .item .right {
+        padding-bottom: 5px !important;
+    }
+
+  
+
+    .page.dashboard>.left .listing .item .right .bottom .sub_left .row .text {
+        font-size: 10px !important;
+        line-height: normal;
+        width: max-content !important;
+        max-width: 150px;
+    }
+
+    .page.dashboard>.left .listing .item .right .bottom .sub_right .owner .image {
+        width: 30px;
+        height: 30px;
+    }
+
+    .upload_box .before_upload .text {
+        line-height: 18px;
+    }
+
+    .page.profile .account_verification .card.active .card_body {
+        padding: 25px 18px;
+    }
+
+    .page.profile .account_verification .card_head .text{
+        font-size: 17px;
+        line-height: 20px;
+        padding: 12px 18px !important;
+        background: #336AEA1A;
+    }
+
+    .upload_photo {
+        width: 259px !important;
+        height: 259px !important;
+    }
+
+    .page.profile .account_verification .driver_photos .front_photo,
+    .page.profile .account_verification .driver_photos .side_photo {
+        padding: 12.5px 12px !important;
+    }
+
+    .upload_box .before_upload .button {
+        margin-top: 23px;
+    }
+
+    s .bell-icon-notication {
+        position: relative;
+        height: 24px;
+        min-width: 30px;
+    }
+
+    .profile img.bell-icon {
+        height: 100%;
+    }
+
+    header nav .profile .dropdown {
+        border-radius: 0;
+        position: absolute;
+        top: 50px;
+        min-width: 130px;
+        z-index: 100;
+    }
+
+    .page.single_vehicle>.left .main .bottom.meta .title_row .title_right .price {
+        font-size: 17px;
+    }
+
+    .page.single_vehicle>.left .main .bottom.meta .title_row .title_right .duration {
+        font-size: 10px;
+    }
+
+    .page.single_vehicle>.left .main .bottom.meta .title_row .title_right .label {
+        font-size: 10px;
+    }
+
+    header nav .profile .dropdown .wrapper .row {
+        padding: 10px 14px;
+    }
+
+    header nav .profile .dropdown .wrapper .row:not(:first-child) a {
+        padding: 10px 14px;
+    }
+
+    header nav .profile .dropdown .wrapper {
+        padding-bottom: 8px;
+    }
+
+    header nav .profile .dropdown .wrapper .row .name {
+        font-size: 14px;
+        padding: 0;
+    }
+
+    header nav .profile .dropdown .wrapper .row .type {
+        font-size: 14px;
+        padding: 0;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom form .inputGroup.timeFrame {
+        flex-direction: row;
+    }
+
+    .page.single_vehicle>.left .main .bottom.meta .title_row {
+        padding-bottom: 15px !important;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom form .bottomText {
+        text-align: center;
+    }
+
+    .page.single_vehicle>.left .main .bottom.meta .request_box .input-group .input.startDateMb .append svg {
+        height: 40px;
+        width: 73px;
+    }
+    .page.single_vehicle>.left .main .bottom.meta .request_box .input-group .input.startDateMb .append svg path:nth-child(1){
+        fill-opacity: 1;
+    }
+    .page.single_vehicle>.left .main .bottom.meta .request_box .input-group .input.startDateMb .append svg path:nth-child(2){
+        stroke: white;
+    fill: white;
+    }
+
+    .page.single_vehicle>.left .main .bottom.meta .request_box input:not([type="radio"]),
+    .page.single_vehicle>.left.mobileLeft .bottom form .inputGroup.rentalPrice div .calcPrice,
+    .page.single_vehicle>.left.mobileLeft .bottom form .inputGroup.rentalPrice div p.totalPrice,
+    .page.single_vehicle>.left.mobileLeft .bottom form .inputGroup.TotalPrice {
+        height: 40px !important;
+    }
+    .page.single_vehicle>.left.mobileLeft .bottom form .inputGroup.TotalPrice{
+        min-height: 40px ;
+        height: auto !important;
+        border: 1px solid #336AEA !important;
+    }
+    .page.single_vehicle>.left.mobileLeft .bottom form .inputGroup.TotalPrice p:nth-child(2){
+        /* max-width: 180px; */
+    }
+    .page.single_vehicle>.left.mobileLeft .bottom form .inputGroup.TotalPrice {
+        border-color: #B3B6DA;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom .description .top p {
+        font-weight: 600;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom .Reviews .reviewsContainer .review .reviewText {
+        margin-top: 10px;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom .WriteAReview .stars i {
+        font-size: 16px !important;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom .WriteAReview .submit {
+        margin-top: 12px;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom .recommendations .listing .right {
+        padding: 3px 7px;
+        padding-bottom: 14px !important;
+
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom .WriteAReview form {
+        padding-top: 15px;
+        margin-top: 0;
+    }
+
+    .page.dashboard>.left .listing .item .right .top .top_right {
+        top: 65px;
+    }
+
+    
+
+    .page.single_vehicle>.left .main .bottom.meta {
+        margin: 21px 10px !important;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom form .inputGroup label {
+        width: auto;
+        margin-bottom: 0;
+        align-items: center;
+        margin-right: auto;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom form .inputGroup .row {
+        padding: 4px 12px !important;
+        line-height: 31px;
+        margin-right: 5px;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom form .inputGroup .row label {
+        padding: 0;
+    }
+
+    .page.single_vehicle>.left.mobileLeft .bottom .WriteAReview .stars h2 {
+        margin-bottom: 0;
+    }
+
+    .page.single_vehicle.dashboard>.left .listing .item .right .bottom .sub_right .owner .name {
+        font-size: 14px !important;
+        line-height: 21px !important;
+        font-weight: 700;
+    }
+
+    .page.single_vehicle>.left .main .bottom.meta .request_box {
+        padding-top: 0 !important;
+    }
+    @media screen and (max-height : 520px){
+        .page.profile.dashboard.article-container{
+            padding-bottom: 70px !important;
+        }
+    }
+}
+
+@media (max-width:414px) {
+    .card.ehailing_driver>.card_body>.wrapper>.screenshot_photo {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .page.profile .account_verification .driver_nin .wrapper,
+    .page.profile .account_verification .driver_bvn .wrapper {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .page.reservations>.left>.orders .top_row .tm_tabs .filter {
+        padding: 2px 10px;
+    }
+
+    .mobiletable .tableBody td:nth-child(1) {
+        padding-left: 15px;
+    }
+
+    .mobiletable .tableHead th:nth-child(1) {
+        padding-left: 15px;
+    }
+
+    .DetailsMb .left {
+        padding-left: 25px;
+    }
+
+    .DetailsMb .right {
+        padding-left: 0;
+    }
+
+    .page.reservations.dashboard.article-container {
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    .item ul li::before {
+        left: -25px;
+    }
+
+    button.add-btn {
+        padding: 0px 10px;
+        height: 45px;
+        font-size: 14px;
+    }
+
+
+    .items ul li:last-child {
+        height: 45px !important;
+    }
+
+    .mobile-item {
+        padding: 18px 25px 40px;
+    }
+
+
+    .page.referrals>.left .card.referrals_card .card_body input {
+        min-width: 70%;
+        min-height: 45px;
+        height: 45px;
+    }
+
+    .page.referrals>.left .card .card_body a.copy {
+        min-width: 30%;
+        min-height: 45px;
+        height: 45px;
+    }
+
+    .page.dashboard>.left {
+        padding: 1rem 1rem;
+    }
+
+    .responsive-screen {
+        width: 321px !important;
+        margin: 0 auto !important;
+    }
+
+    .form-group input,
+    .form-group select {
+        padding: 11px 10px;
+    }
+
+    .form-group {
+        margin-bottom: 5px;
+    }
+
+    button.wallet-btn {
+        padding: 10px;
+        margin-top: -8px;
+    }
+
+    .wallet-title h1 {
+        font-size: 22px;
+    }
+
+    .wallet-counter {
+        display: block !important;
+        margin-right: 0;
+
+    }
+
+    .wallet-box-1 {
+        margin-bottom: 15px;
+        padding: 32px 18px 13px 18px;
+    }
+
+    .wallet-box-1 span.text {
+        padding-bottom: 13px;
+    }
+
+    .protection-plan {
+        width: 100% !important;
+    }
+
+    .driver-info {
+        padding-left: 0px;
+    }
+
+    .driver-view-main {
+        width: 390px;
+    }
+
+    .rental-title-listing h1 {
+        font-size: 18px;
+    }
+
+    .premium-text {
+        width: 292px;
+        padding: 8px 0px 0px 30px;
+    }
+
+    .inner-box-footer h1 {
+        font-size: 18px;
+    }
+
+    .star-img span {
+        font-size: 15px;
+    }
+
+    .inner-box-footer {
+        justify-content: start;
+        gap: 26px;
+    }
+
+    .earn-text {
+        text-align: center;
+        margin: 0 auto;
+    }
+
+    .star-img {
+        margin-left: -17px;
+    }
+
+    .box-content label span {
+        font-size: 13px;
+    }
+
+
+    .rentals-main-listing2.responsive-screen.car-image-box {
+        width: 100% !important;
+    }
+
+    .car-img-box p {
+        display: none;
+    }
+
+    .insert-img {
+        display: block !important;
+        margin-left: 10px;
+    }
+
+    output.image_display {
+        margin-bottom: 20px;
+    }
+
+    .progress-box {
+        padding: 0px;
+        border: none;
+    }
+
+    .rentals-main-listing2.responsive-screen {
+        padding-bottom: 19% !important;
+    }
+
+    output.image_display {
+        width: 100%;
+    }
+
+    .premium-text.doc-content {
+        display: block;
+        padding-bottom: 10px !important;
+        text-align: center;
+    }
+
+    .calendar {
+        margin-top: 0px;
+    }
+
+    .tracker-price span {
+        margin-top: 18px;
+    }
+
+    .bank-info span {
+        display: none;
+    }
+
+    .fee-box.screen-none {
+        display: none;
+    }
+
+    .fee-box-screen {
+        width: 347px !important;
+        margin: 0 auto !important;
+    }
+
+    .bank-info {
+        margin-left: 3px;
+    }
+
+    .card {}
+
+    input#card {
+        width: 287px
+    }
+
+    .card-field {
+        width: 297px;
+    }
+
+    .card-tick {}
+
+    input#card-holder {
+        width: 290px;
+    }
+
+    .fee-title-screen {
+        border: none;
+    }
+
+    .fee-title {
+        display: none;
+    }
+
+}
+
+@media (max-width:390px){
+    .page.reservations>.left>.orders .top_row .tm_tabs .filter{
+        min-width: 73px !important;
+        padding: 2px 2px !important;
+        font-size: 13px !important;
+    }
+}
+
+@media (max-width:375px) {
+    .page.dashboard>.left {
+        margin: 0;
+    }
+
+    .accordion-button::after {
+        display: none;
+    }
+
+    button.accordion-button img.arrow-right {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%) rotate(0deg);
+        right: 20px;
+        transition: 0.4s;
+    }
+
+    .driver-view-main {
+        width: 351px;
+    }
+
+    button.wallet-btn {
+        padding: 10px;
+        margin-top: -8px;
+    }
+
+    .wallet-title h1 {
+        font-size: 22px;
+    }
+
+    .wallet-counter {
+        display: block !important;
+        margin-right: 0;
+
+    }
+
+    .wallet-box-1 {
+        margin-bottom: 15px;
+        padding: 32px 18px 13px 18px;
+    }
+
+    .wallet-box-1 span.text {
+        padding-bottom: 13px;
+    }
+
+    .accordion-button:not(.collapsed) img.arrow-right {
+        transform: translateY(-50%) rotate(90deg);
+        transition: 0.4s;
+    }
+
+    .accordion-body {
+        text-align: left;
+    }
+
+    .accordion-link-btn a {
+        color: #336AEA;
+        font-family: Rubik;
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+        text-decoration-line: underline;
+    }
+
+    .responsive-screen {
+        width: 321px;
+        margin: 0 auto;
+    }
+
+    .box-content label {
+        font-size: 15px;
+    }
+
+    .responsive-plans {
+        width: 286px !important;
+    }
+
+    .responsive-txt {
+        width: 288px;
+        padding-left: 15px;
+    }
+
+    .inner-box-footer h1 {
+        font-size: 13px;
+    }
+
+    .inner-box-footer {
+        justify-content: start;
+        gap: 20px;
+    }
+
+    .star-img span {
+        font-size: 13px;
+    }
+
+    .rental-title-listing h1 {
+        font-size: 18px;
+    }
+
+    h1.premium-text-title {
+        font-size: 15px;
+    }
+
+    .premium-text ul li {
+        font-size: 12px;
+    }
+
+    button.navbar-toggler {
+        display: none;
+    }
+
+    .car-img-box p {
+        display: none;
+    }
+
+    .insert-img {
+        display: block !important;
+        margin-left: 20px;
+    }
+
+    output.image_display {
+        margin-bottom: 20px;
+    }
+
+    .progress-box {
+        padding: 0px;
+        border: none;
+    }
+
+    .rentals-main-listing2.responsive-screen {
+        padding-bottom: 19% !important;
+    }
+
+
+    .tracker-price span {
+        margin-top: 18px;
+        width: 77%;
+    }
+
+    .listing-txt {
+        display: none;
+    }
+
+    .bank-info span {
+        display: none;
+    }
+
+    .driver-info {
+        padding-left: 0px;
+    }
+
+    .fee-box.screen-none {
+        display: none;
+    }
+
+    .fee-box-screen {
+        width: 347px !important;
+        margin: 0 auto !important;
+    }
+
+    .bank-info {
+        margin-left: 3px;
+    }
+
+    .card {}
+
+    input#card {
+        width: 287px
+    }
+
+    .card-field {
+        width: 297px;
+    }
+
+    .card-tick {}
+
+    input#card-holder {
+        width: 290px;
+    }
+
+    .fee-title-screen {
+        border: none;
+    }
+
+    .fee-title {
+        display: none;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .refund-add-navbar{
+        height: 60px;
+        margin-top: 10px;
+    }
+    .refund-add-navbar ul{
+        width: 100%;
+        padding: 0px 20px;
+        /* background: red; */
+        box-sizing: border-box;
+        height: 100%;
+    }
+    .refund-add-navbar ul li{
+        display: none;
+    }
+    .refund-add-navbar ul li:nth-last-child(1){
+        display: flex;
+        height: 100%;
+        background: #fff;
+        border: 1px solid #346bea;
+        border-radius: 5px;
+    }
+    
+    .refund-add-navbar ul li:nth-last-child(1) a{
+        font-size: 16px !important;
+        display: flex;
+        align-items: center;
+        text-align: center;
+        justify-content: center;
+        width: 100%;
+        color: #fff;
+        font-family: 'Rubik', sans-serif;
+        font-style: normal;
+        font-weight: 500;
+        line-height: normal;
+        background: #346bea;
+        gap: 10px;
+    }
+    
+    .refund-add-navbar ul li:nth-last-child(1) a .img{
+        filter: brightness(0) invert(1);
+        width: 30px ;
+        height: auto;
+        display: flex !important;
+    }
+    
+    .refund-add-navbar ul li:nth-last-child(1) a .hover-img{
+        display: none;
+    }
+    section#notifications .wrapper .mobile-close {
+        opacity: 1;
+    }
+
+    section#notifications .wrapper .desktop-close {
+        opacity: 0;
+    }
+
+    .dataTables_paginate>span {
+        display: none;
+    }
+
+    table.dataTable.no-footer {
+        width: 900px !important;
+    }
+
+    .dataTables_wrapper {
+        overflow-x: scroll;
+        background: white;
+    }
+
+    .reservations.dashboard table.dataTable thead>tr>th.sorting {
+        min-width: 200px !important;
+        width: 200px !important;
+    }
+
+    table.dataTable:not(.mobiletable) thead>tr>th.sorting {
+        min-width: 275px !important;
+        width: 275px !important;
+    }
+
+    table.tm_table tbody td {
+        font-size: 16px;
+    }
+
+    .transactions.dashboard table.dataTable:not(.mobiletable) thead>tr>th.sorting:nth-child(1) {
+        min-width: 150px !important;
+        width: 150px !important;
+    }
+
+    .page.chats.dashboard.article-container {
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    .page.chats.dashboard>.left {
+        padding: 0 !important;
+        width: 100% !important;
+    }
+
+    .page.chats>.left .card_head {
+        height: 63px;
+        background: #336AEA;
+        color: white;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0;
+        font-size: 18px;
+        font-weight: 700;
+    }
+
+    .page.chats>.left .searchBar {
+        width: calc(100% - 40px);
+        height: 48px;
+        border: 1px solid #D9D9D9;
+        padding-left: 11px;
+        padding-right: 11px;
+        position: relative;
+        display: flex;
+        margin: 0 20px;
+        margin-top: 20px;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .page.chats>.left .searchBar .searchResults{
+        position: absolute;
+        display : flex;
+        background: white;
+        width: 100%;
+        left: 0;
+        top: 100%;
+        box-shadow: 5px 5px 10px #c0c0c052;
+    border-radius: 0 0 16px 16px;
+    }
+    .page.chats>.left .searchBar .searchResults .user{
+        padding: 10px;
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        justify-content: flex-start;
+    }
+    .page.chats>.left .searchBar .searchResults .user img{
+        width: 45px;
+        height: 45px;
+        border-radius: 100%;
+    }
+    .page.chats>.left .searchBar .searchResults .user h2{
+        font-size: 16px;
+        line-height: 18px;
+        color: #383838;
+    }
+
+    .page.chats>.left .searchBar input {
+        width: -webkit-fill-available;
+        height: 100%;
+        font-size: 16px;
+        border: 0;
+        background: transparent;
+    outline: none;
+    }
+
+    .dataTables_paginate {
+        margin: 0 !important;
+        padding: 26px 31px;
+    }
+
+    .dataTables_wrapper .dataTables_paginate {
+        float: none !important;
+        width: 100%;
+        position: sticky;
+        left: 0;
+        padding-bottom: 10px;
+    }
+
+
+    /* Responsive Tables   */
+    /* .tm_table tr {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .tm_table tr th {
+        width: 100% !important;
+    }
+
+    .tm_table tr td {
+        background: white;
+        height: 60px;
+        box-sizing: border-box;
+        cursor: pointer;
+        transition: all .5s ease;
+    }
+
+    .tm_table tr th.face_row {
+        order: -1;
+    }
+
+    .tm_table tr td.face_row {
+        font-weight: 600;
+        order: -1;
+    }
+
+    .tm_table tr:not(.dropped) td:not(.face_row) {
+        position: relative;
+        height: 0;
+        padding: 0;
+        z-index: -1;
+    }
+
+    .tm_table tr td:not(.face_row) {
+        background: rgba(51, 106, 234, 0.08);
+    }
+
+    .tm_table tr td:not(:last-child) {
+        border-bottom: 1px solid #E0E0E0 !important;
+    } */
+}

@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NewCo DashBoard</title>
+    <!-- SHORTCUT ICON -->
+    <link rel="icon" href="assets/images/logo_02.png">
+
+
+    <!-- GOOGLE FONTS CDN -->
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <!-- VANDOR BOOSTRAP FILE -->
+    <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.css">
+
+    <!-- VANDOR CSS FILE -->
+    <link rel="stylesheet" href="assets/css/style.css">
+
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header id="header">
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#"><img src="assets/images/logo_02.png" alt="#"> <span>NewCo</span></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <form class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <div class="search">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18"
+                                fill="none">
+                                <path
+                                    d="M15.75 15.75L11.25 11.25M12.75 7.5C12.75 10.3995 10.3995 12.75 7.5 12.75C4.60051 12.75 2.25 10.3995 2.25 7.5C2.25 4.60051 4.60051 2.25 7.5 2.25C10.3995 2.25 12.75 4.60051 12.75 7.5Z"
+                                    stroke="#A1A1AA" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                            <input type="text" class="form-control" placeholder="Type To Search">
+                        </div>
+                    </form>
+                    <div class="profile d-flex align-items-center">
+                        <img src="assets/images/bell-icon.png" class="bell-icon" alt="#">
+                        <img src="assets/images/profile_02.png" class="profile-pic" alt="#">
+                        <div class="dropdown">
+                            <a href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                John Doe
+                            </a>
+                            <img src="assets/images/caret-down.png" class="caret" alt="#">
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Action</a></li>
+                                <li><a class="dropdown-item" href="#">Another action</a></li>
+                                <li><a class="dropdown-item" href="#">Something else here</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <!-- HEADER CLOSE -->
+
+    <!-- SIDEBAR NAV  -->
+    <div id="content">
+        <aside id="aside">
+            <button type="button" class="btn btn-primary add-btn"><span class="plus">+</span>Add New Listing</button>
+            <div class="item">
+                <h3>Dashboard</h3>
+                <ul>
+                    <li class="active"><a href="#." class="active"><img src="assets/images/user.png" alt="user">Owner
+                            Dashboard</a></li>
+                    <li><a href="rental-request.html"><img src="assets/images/car.png" class="img current" alt="user"> <img
+                                src="assets/images/car-hover.png" class="hover-img active" alt="#"> Rentals</a></li>
+                    <li><a href="listing-table.html"><img src="assets/images/Group.png" class="img" alt="user"> <img
+                                src="assets/images/listing-hover.png" class="hover-img" alt="#"> Listings</a></li>
+                    <li><a href="#."><img src="assets/images/Group 1000005477.png" class="img" alt="user"> <img
+                                src="assets/images/coin-hover.png" class="hover-img" alt="#"> Financial</a></li>
+                    <li><a href="#."><img src="assets/images/Group 1000006208.png" class="img" alt="user"> <img
+                                src="assets/images/wallet-hover.png" class="hover-img" alt="#"> My Wallet</a></li>
+                    <li><a href="#."><img src="assets/images/Group 1000006261.png" class="img" alt="user"> <img
+                                src="assets/images/profiles-hover.png" class="hover-img" alt="#"> Refer and Earn</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="items">
+                <h3>Setting</h3>
+                <ul>
+                    <li><a href="#."><img src="assets/images/fluent_chat-32-regular.png" class="img" alt="user"> <img
+                                src="assets/images/chat-hover.png" class="hover-img" alt="#"> Message</a></li>
+                    <li><a href="#."><img src="assets/images/iconamoon_settings-light.png" class="img" alt="user"> <img
+                                src="assets/images/setting-hoevr.png" class="hover-img" alt="#"> Settings</a></li>
+                    <li><a href="#."><img src="assets/images/log-out.png" class="img" alt="user"> <img
+                                src="assets/images/log-out-hover.png" class="hover-img" alt="#"> logout</a></li>
+                </ul>
+
+                <div class="terms d-flex">
+                    <a href="#.">
+                        Terms of Services
+                    </a>
+                    <a href="#.">
+                        Privacy Policy
+                    </a>
+                </div>
+            </div>
+        </aside>
+        <article>
+            <div class="container-fluid">
+                <div class="row align-items-start" style="gap: 16px;">
+                        <div class="rentals-main-listing">
+                            <div class="rental-title-listing">
+                                <h1>Driver Account Status</h1>
+                            </div>
+                            <div class="rental-items">
+                                <ul>
+                                    <li class="activ">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none" class="active">
+                                            <circle cx="16" cy="16" r="16" fill="white"/>
+                                            <path fill-rule="evenodd" clip-rule="evenodd" d="M1.14282 15.9997C1.14282 12.0594 2.70812 8.28039 5.49438 5.49413C8.28063 2.70788 12.0596 1.14258 16 1.14258C19.9403 1.14258 23.7193 2.70788 26.5056 5.49413C29.2918 8.28039 30.8571 12.0594 30.8571 15.9997C30.8571 19.9401 29.2918 23.7191 26.5056 26.5053C23.7193 29.2916 19.9403 30.8569 16 30.8569C12.0596 30.8569 8.28063 29.2916 5.49438 26.5053C2.70812 23.7191 1.14282 19.9401 1.14282 15.9997ZM15.1521 22.3586L23.7059 11.6654L22.1607 10.4293L14.8669 19.5436L9.70054 15.239L8.43273 16.7604L15.1521 22.3606V22.3586Z" fill="#336AEA"/>
+                                        </svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none" class="current">
+                                            <circle cx="16" cy="16" r="16" fill="white"/>
+                                            <path fill-rule="evenodd" clip-rule="evenodd" d="M1.14282 15.9997C1.14282 12.0594 2.70812 8.28039 5.49438 5.49413C8.28063 2.70788 12.0596 1.14258 16 1.14258C19.9403 1.14258 23.7193 2.70788 26.5056 5.49413C29.2918 8.28039 30.8571 12.0594 30.8571 15.9997C30.8571 19.9401 29.2918 23.7191 26.5056 26.5053C23.7193 29.2916 19.9403 30.8569 16 30.8569C12.0596 30.8569 8.28063 29.2916 5.49438 26.5053C2.70812 23.7191 1.14282 19.9401 1.14282 15.9997ZM15.1521 22.3586L23.7059 11.6654L22.1607 10.4293L14.8669 19.5436L9.70054 15.239L8.43273 16.7604L15.1521 22.3606V22.3586Z" fill="#8F92A1"/>
+                                        </svg>
+                                        Start
+                                    </li>
+                                    <li>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none" class="active">
+                                            <circle cx="16" cy="16" r="16" fill="white"/>
+                                            <path fill-rule="evenodd" clip-rule="evenodd" d="M1.14282 15.9997C1.14282 12.0594 2.70812 8.28039 5.49438 5.49413C8.28063 2.70788 12.0596 1.14258 16 1.14258C19.9403 1.14258 23.7193 2.70788 26.5056 5.49413C29.2918 8.28039 30.8571 12.0594 30.8571 15.9997C30.8571 19.9401 29.2918 23.7191 26.5056 26.5053C23.7193 29.2916 19.9403 30.8569 16 30.8569C12.0596 30.8569 8.28063 29.2916 5.49438 26.5053C2.70812 23.7191 1.14282 19.9401 1.14282 15.9997ZM15.1521 22.3586L23.7059 11.6654L22.1607 10.4293L14.8669 19.5436L9.70054 15.239L8.43273 16.7604L15.1521 22.3606V22.3586Z" fill="#336AEA"/>
+                                        </svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none" class="current">
+                                            <circle cx="16" cy="16" r="16" fill="white"/>
+                                            <path fill-rule="evenodd" clip-rule="evenodd" d="M1.14282 15.9997C1.14282 12.0594 2.70812 8.28039 5.49438 5.49413C8.28063 2.70788 12.0596 1.14258 16 1.14258C19.9403 1.14258 23.7193 2.70788 26.5056 5.49413C29.2918 8.28039 30.8571 12.0594 30.8571 15.9997C30.8571 19.9401 29.2918 23.7191 26.5056 26.5053C23.7193 29.2916 19.9403 30.8569 16 30.8569C12.0596 30.8569 8.28063 29.2916 5.49438 26.5053C2.70812 23.7191 1.14282 19.9401 1.14282 15.9997ZM15.1521 22.3586L23.7059 11.6654L22.1607 10.4293L14.8669 19.5436L9.70054 15.239L8.43273 16.7604L15.1521 22.3606V22.3586Z" fill="#8F92A1"/>
+                                        </svg>
+                                        Pickup Address
+                                    </li>
+                                    <li>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none" class="active">
+                                            <circle cx="16" cy="16" r="16" fill="white"/>
+                                            <path fill-rule="evenodd" clip-rule="evenodd" d="M1.14282 15.9997C1.14282 12.0594 2.70812 8.28039 5.49438 5.49413C8.28063 2.70788 12.0596 1.14258 16 1.14258C19.9403 1.14258 23.7193 2.70788 26.5056 5.49413C29.2918 8.28039 30.8571 12.0594 30.8571 15.9997C30.8571 19.9401 29.2918 23.7191 26.5056 26.5053C23.7193 29.2916 19.9403 30.8569 16 30.8569C12.0596 30.8569 8.28063 29.2916 5.49438 26.5053C2.70812 23.7191 1.14282 19.9401 1.14282 15.9997ZM15.1521 22.3586L23.7059 11.6654L22.1607 10.4293L14.8669 19.5436L9.70054 15.239L8.43273 16.7604L15.1521 22.3606V22.3586Z" fill="#336AEA"/>
+                                        </svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none" class="current">
+                                            <circle cx="16" cy="16" r="16" fill="white"/>
+                                            <path fill-rule="evenodd" clip-rule="evenodd" d="M1.14282 15.9997C1.14282 12.0594 2.70812 8.28039 5.49438 5.49413C8.28063 2.70788 12.0596 1.14258 16 1.14258C19.9403 1.14258 23.7193 2.70788 26.5056 5.49413C29.2918 8.28039 30.8571 12.0594 30.8571 15.9997C30.8571 19.9401 29.2918 23.7191 26.5056 26.5053C23.7193 29.2916 19.9403 30.8569 16 30.8569C12.0596 30.8569 8.28063 29.2916 5.49438 26.5053C2.70812 23.7191 1.14282 19.9401 1.14282 15.9997ZM15.1521 22.3586L23.7059 11.6654L22.1607 10.4293L14.8669 19.5436L9.70054 15.239L8.43273 16.7604L15.1521 22.3606V22.3586Z" fill="#8F92A1"/>
+                                        </svg>
+                                        Car Info
+                                    </li>
+                                    <li>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none" class="active">
+                                            <circle cx="16" cy="16" r="16" fill="white"/>
+                                            <path fill-rule="evenodd" clip-rule="evenodd" d="M1.14282 15.9997C1.14282 12.0594 2.70812 8.28039 5.49438 5.49413C8.28063 2.70788 12.0596 1.14258 16 1.14258C19.9403 1.14258 23.7193 2.70788 26.5056 5.49413C29.2918 8.28039 30.8571 12.0594 30.8571 15.9997C30.8571 19.9401 29.2918 23.7191 26.5056 26.5053C23.7193 29.2916 19.9403 30.8569 16 30.8569C12.0596 30.8569 8.28063 29.2916 5.49438 26.5053C2.70812 23.7191 1.14282 19.9401 1.14282 15.9997ZM15.1521 22.3586L23.7059 11.6654L22.1607 10.4293L14.8669 19.5436L9.70054 15.239L8.43273 16.7604L15.1521 22.3606V22.3586Z" fill="#336AEA"/>
+                                        </svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none" class="current">
+                                            <circle cx="16" cy="16" r="16" fill="white"/>
+                                            <path fill-rule="evenodd" clip-rule="evenodd" d="M1.14282 15.9997C1.14282 12.0594 2.70812 8.28039 5.49438 5.49413C8.28063 2.70788 12.0596 1.14258 16 1.14258C19.9403 1.14258 23.7193 2.70788 26.5056 5.49413C29.2918 8.28039 30.8571 12.0594 30.8571 15.9997C30.8571 19.9401 29.2918 23.7191 26.5056 26.5053C23.7193 29.2916 19.9403 30.8569 16 30.8569C12.0596 30.8569 8.28063 29.2916 5.49438 26.5053C2.70812 23.7191 1.14282 19.9401 1.14282 15.9997ZM15.1521 22.3586L23.7059 11.6654L22.1607 10.4293L14.8669 19.5436L9.70054 15.239L8.43273 16.7604L15.1521 22.3606V22.3586Z" fill="#8F92A1"/>
+                                        </svg>
+                                        Protection Plan
+                                    </li>
+                                    <li>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none" class="active">
+                                            <circle cx="16" cy="16" r="16" fill="white"/>
+                                            <path fill-rule="evenodd" clip-rule="evenodd" d="M1.14282 15.9997C1.14282 12.0594 2.70812 8.28039 5.49438 5.49413C8.28063 2.70788 12.0596 1.14258 16 1.14258C19.9403 1.14258 23.7193 2.70788 26.5056 5.49413C29.2918 8.28039 30.8571 12.0594 30.8571 15.9997C30.8571 19.9401 29.2918 23.7191 26.5056 26.5053C23.7193 29.2916 19.9403 30.8569 16 30.8569C12.0596 30.8569 8.28063 29.2916 5.49438 26.5053C2.70812 23.7191 1.14282 19.9401 1.14282 15.9997ZM15.1521 22.3586L23.7059 11.6654L22.1607 10.4293L14.8669 19.5436L9.70054 15.239L8.43273 16.7604L15.1521 22.3606V22.3586Z" fill="#336AEA"/>
+                                        </svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none" class="current">
+                                            <circle cx="16" cy="16" r="16" fill="white"/>
+                                            <path fill-rule="evenodd" clip-rule="evenodd" d="M1.14282 15.9997C1.14282 12.0594 2.70812 8.28039 5.49438 5.49413C8.28063 2.70788 12.0596 1.14258 16 1.14258C19.9403 1.14258 23.7193 2.70788 26.5056 5.49413C29.2918 8.28039 30.8571 12.0594 30.8571 15.9997C30.8571 19.9401 29.2918 23.7191 26.5056 26.5053C23.7193 29.2916 19.9403 30.8569 16 30.8569C12.0596 30.8569 8.28063 29.2916 5.49438 26.5053C2.70812 23.7191 1.14282 19.9401 1.14282 15.9997ZM15.1521 22.3586L23.7059 11.6654L22.1607 10.4293L14.8669 19.5436L9.70054 15.239L8.43273 16.7604L15.1521 22.3606V22.3586Z" fill="#8F92A1"/>
+                                        </svg>
+                                        Pricing
+                                    </li>
+                                    <li>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none" class="active">
+                                            <circle cx="16" cy="16" r="16" fill="white"/>
+                                            <path fill-rule="evenodd" clip-rule="evenodd" d="M1.14282 15.9997C1.14282 12.0594 2.70812 8.28039 5.49438 5.49413C8.28063 2.70788 12.0596 1.14258 16 1.14258C19.9403 1.14258 23.7193 2.70788 26.5056 5.49413C29.2918 8.28039 30.8571 12.0594 30.8571 15.9997C30.8571 19.9401 29.2918 23.7191 26.5056 26.5053C23.7193 29.2916 19.9403 30.8569 16 30.8569C12.0596 30.8569 8.28063 29.2916 5.49438 26.5053C2.70812 23.7191 1.14282 19.9401 1.14282 15.9997ZM15.1521 22.3586L23.7059 11.6654L22.1607 10.4293L14.8669 19.5436L9.70054 15.239L8.43273 16.7604L15.1521 22.3606V22.3586Z" fill="#336AEA"/>
+                                        </svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none" class="current">
+                                            <circle cx="16" cy="16" r="16" fill="white"/>
+                                            <path fill-rule="evenodd" clip-rule="evenodd" d="M1.14282 15.9997C1.14282 12.0594 2.70812 8.28039 5.49438 5.49413C8.28063 2.70788 12.0596 1.14258 16 1.14258C19.9403 1.14258 23.7193 2.70788 26.5056 5.49413C29.2918 8.28039 30.8571 12.0594 30.8571 15.9997C30.8571 19.9401 29.2918 23.7191 26.5056 26.5053C23.7193 29.2916 19.9403 30.8569 16 30.8569C12.0596 30.8569 8.28063 29.2916 5.49438 26.5053C2.70812 23.7191 1.14282 19.9401 1.14282 15.9997ZM15.1521 22.3586L23.7059 11.6654L22.1607 10.4293L14.8669 19.5436L9.70054 15.239L8.43273 16.7604L15.1521 22.3606V22.3586Z" fill="#8F92A1"/>
+                                        </svg>
+                                        Car Images
+                                    </li>
+                                    <li>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none" class="active">
+                                            <circle cx="16" cy="16" r="16" fill="white"/>
+                                            <path fill-rule="evenodd" clip-rule="evenodd" d="M1.14282 15.9997C1.14282 12.0594 2.70812 8.28039 5.49438 5.49413C8.28063 2.70788 12.0596 1.14258 16 1.14258C19.9403 1.14258 23.7193 2.70788 26.5056 5.49413C29.2918 8.28039 30.8571 12.0594 30.8571 15.9997C30.8571 19.9401 29.2918 23.7191 26.5056 26.5053C23.7193 29.2916 19.9403 30.8569 16 30.8569C12.0596 30.8569 8.28063 29.2916 5.49438 26.5053C2.70812 23.7191 1.14282 19.9401 1.14282 15.9997ZM15.1521 22.3586L23.7059 11.6654L22.1607 10.4293L14.8669 19.5436L9.70054 15.239L8.43273 16.7604L15.1521 22.3606V22.3586Z" fill="#336AEA"/>
+                                        </svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none" class="current">
+                                            <circle cx="16" cy="16" r="16" fill="white"/>
+                                            <path fill-rule="evenodd" clip-rule="evenodd" d="M1.14282 15.9997C1.14282 12.0594 2.70812 8.28039 5.49438 5.49413C8.28063 2.70788 12.0596 1.14258 16 1.14258C19.9403 1.14258 23.7193 2.70788 26.5056 5.49413C29.2918 8.28039 30.8571 12.0594 30.8571 15.9997C30.8571 19.9401 29.2918 23.7191 26.5056 26.5053C23.7193 29.2916 19.9403 30.8569 16 30.8569C12.0596 30.8569 8.28063 29.2916 5.49438 26.5053C2.70812 23.7191 1.14282 19.9401 1.14282 15.9997ZM15.1521 22.3586L23.7059 11.6654L22.1607 10.4293L14.8669 19.5436L9.70054 15.239L8.43273 16.7604L15.1521 22.3606V22.3586Z" fill="#8F92A1"/>
+                                        </svg>
+                                        Documents
+                                    </li>
+                                    <li>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none" class="active">
+                                            <circle cx="16" cy="16" r="16" fill="white"/>
+                                            <path fill-rule="evenodd" clip-rule="evenodd" d="M1.14282 15.9997C1.14282 12.0594 2.70812 8.28039 5.49438 5.49413C8.28063 2.70788 12.0596 1.14258 16 1.14258C19.9403 1.14258 23.7193 2.70788 26.5056 5.49413C29.2918 8.28039 30.8571 12.0594 30.8571 15.9997C30.8571 19.9401 29.2918 23.7191 26.5056 26.5053C23.7193 29.2916 19.9403 30.8569 16 30.8569C12.0596 30.8569 8.28063 29.2916 5.49438 26.5053C2.70812 23.7191 1.14282 19.9401 1.14282 15.9997ZM15.1521 22.3586L23.7059 11.6654L22.1607 10.4293L14.8669 19.5436L9.70054 15.239L8.43273 16.7604L15.1521 22.3606V22.3586Z" fill="#336AEA"/>
+                                        </svg>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none" class="current">
+                                            <circle cx="16" cy="16" r="16" fill="white"/>
+                                            <path fill-rule="evenodd" clip-rule="evenodd" d="M1.14282 15.9997C1.14282 12.0594 2.70812 8.28039 5.49438 5.49413C8.28063 2.70788 12.0596 1.14258 16 1.14258C19.9403 1.14258 23.7193 2.70788 26.5056 5.49413C29.2918 8.28039 30.8571 12.0594 30.8571 15.9997C30.8571 19.9401 29.2918 23.7191 26.5056 26.5053C23.7193 29.2916 19.9403 30.8569 16 30.8569C12.0596 30.8569 8.28063 29.2916 5.49438 26.5053C2.70812 23.7191 1.14282 19.9401 1.14282 15.9997ZM15.1521 22.3586L23.7059 11.6654L22.1607 10.4293L14.8669 19.5436L9.70054 15.239L8.43273 16.7604L15.1521 22.3606V22.3586Z" fill="#8F92A1"/>
+                                        </svg>
+                                        Payment
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    
+                    
+                        <div class="rentals-main-listing2">
+                            <div class="rental-title-listing">
+                                <h1>Getting Started</h1>
+                            </div>
+                            <div class="box-content">
+                                <ol>
+                                    <li>Basic car information (VIN, Make, Model, Year, Color)</li>
+                                    <li>Images of the car</li>
+                                </ol>
+                                <h1>What you'll need eventually</h1>
+                                <ol>
+                                    <li>Proof of ID</li>
+                                    <li>Proof of Address</li>
+                                </ol>
+                                <div class="d-flex align-items-center justify-content-between">
+                                    <button class="exit"><a href="index.html" style="text-decoration: none;">Exit</a></button>
+                                    <button class="start"><a href="listing-address.html" style="color: white; text-decoration: none;">Start</a></button>
+                                </div>
+                            </div>
+                        </div>
+                    
+                    
+                        <div class="rentals-main-listing3 pb-0">
+                            <div class="rental-title-listing">
+                                <h1>Helpful Tips</h1>
+                            </div>
+                            <div class="helpful-content">
+                                <div class="helpful-box">
+                                    <h1>ID, Address and Registration</h1>
+                                    <p>We will need proof of these documents before your listing becomes live. We can stage these cars without these documents for now, but we suggest submitting everything if you have it.</p>
+                                </div>
+                                <div class="helpful-box">
+                                    <h1>What does my state require?</h1>
+                                    <p>Learn more about how your car qualifies for rideshare companies and what documents your state requires <span> <a href="#">here</a> </span></p>
+                                </div>
+                                <div class="helpful-box">
+                                    <h1>Thinking about a GPS tracker?</h1>
+                                    <p>Tracking your car will give you the peace of mind that you need. Check out our partner PassTime GPS <span> <a href="#">Passtime GPS</a> </span></p>
+                                </div>
+                            </div>
+                        </div>
+                    
+                </div>
+            </div>
+
+
+        </article>
+    </div>
+
+    <!-- SIDEBAR NAV END -->
+
+    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.js"></script>
+</body>
+
+</html>

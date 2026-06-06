@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NewCo DashBoard</title>
+    <!-- SHORTCUT ICON -->
+    <link rel="icon" href="assets/images/logo_02.png">
+
+
+    <!-- GOOGLE FONTS CDN -->
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <!-- VANDOR BOOSTRAP FILE -->
+    <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.css">
+
+    <!-- VANDOR CSS FILE -->
+    <link rel="stylesheet" href="assets/css/style.css">
+
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header id="header">
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#"><img src="assets/images/logo_02.png" alt="#"> <span>NewCo</span></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <form class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <div class="search">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18"
+                                fill="none">
+                                <path
+                                    d="M15.75 15.75L11.25 11.25M12.75 7.5C12.75 10.3995 10.3995 12.75 7.5 12.75C4.60051 12.75 2.25 10.3995 2.25 7.5C2.25 4.60051 4.60051 2.25 7.5 2.25C10.3995 2.25 12.75 4.60051 12.75 7.5Z"
+                                    stroke="#A1A1AA" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                            <input type="text" class="form-control" placeholder="Type To Search">
+                        </div>
+                    </form>
+                    <div class="profile d-flex align-items-center">
+                        <img src="assets/images/bell-icon.png" class="bell-icon" alt="#">
+                        <img src="assets/images/profile_02.png" class="profile-pic" alt="#">
+                        <div class="dropdown">
+                            <a href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                John Doe
+                            </a>
+                            <img src="assets/images/caret-down.png" class="caret" alt="#">
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Action</a></li>
+                                <li><a class="dropdown-item" href="#">Another action</a></li>
+                                <li><a class="dropdown-item" href="#">Something else here</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <!-- HEADER CLOSE -->
+
+    <!-- SIDEBAR NAV  -->
+    <div id="content">
+        <aside id="aside">
+            <button type="button" class="btn btn-primary add-btn"><span class="plus">+</span>Add New Listing</button>
+            <div class="item">
+                <h3>Dashboard</h3>
+                <ul>
+                    <li class="active"><a href="listing-start.html" class="active"><img src="assets/images/user.png"
+                                alt="user">Owner
+                            Dashboard</a></li>
+                    <li><a href="rental-request.html"><img src="assets/images/car.png" class="img" alt="user"> <img
+                                src="assets/images/car-hover.png" class="hover-img" alt="#"> Rentals</a></li>
+                    <li><a href="listing-table.html"><img src="assets/images/Group.png" class="img" alt="user"> <img
+                                src="assets/images/listing-hover.png" class="hover-img" alt="#"> Listings</a></li>
+                    <li><a href="#."><img src="assets/images/Group 1000005477.png" class="img" alt="user"> <img
+                                src="assets/images/coin-hover.png" class="hover-img" alt="#"> Financial</a></li>
+                    <li><a href="#."><img src="assets/images/Group 1000006208.png" class="img" alt="user"> <img
+                                src="assets/images/wallet-hover.png" class="hover-img" alt="#"> My Wallet</a></li>
+                    <li><a href="#."><img src="assets/images/Group 1000006261.png" class="img" alt="user"> <img
+                                src="assets/images/profiles-hover.png" class="hover-img" alt="#"> Refer and Earn</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="items">
+                <h3>Setting</h3>
+                <ul>
+                    <li><a href="#."><img src="assets/images/fluent_chat-32-regular.png" class="img" alt="user"> <img
+                                src="assets/images/chat-hover.png" class="hover-img" alt="#"> Message</a></li>
+                    <li><a href="#."><img src="assets/images/iconamoon_settings-light.png" class="img" alt="user"> <img
+                                src="assets/images/setting-hoevr.png" class="hover-img" alt="#"> Settings</a></li>
+                    <li><a href="#."><img src="assets/images/log-out.png" class="img" alt="user"> <img
+                                src="assets/images/log-out-hover.png" class="hover-img" alt="#"> logout</a></li>
+                </ul>
+
+                <div class="terms d-flex">
+                    <a href="#.">
+                        Terms of Services
+                    </a>
+                    <a href="#.">
+                        Privacy Policy
+                    </a>
+                </div>
+            </div>
+        </aside>
+        <article>
+            <div class="container-fluid">
+                <div class="row align-items-start" style="gap: 16px;">
+                    <div class="rentals-main-listing">
+                        <div class="rental-title-listing">
+                            <h1>Driver Account Status</h1>
+                        </div>
+                        <div class="rental-items">
+                            <ul>
+                                <li class="activ">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"
+                                        fill="none" class="active">
+                                        <circle cx="16" cy="16" r="16" fill="white" />
+                                        <path fill-rule="evenodd" clip-rule="evenodd"
+                                            d="M1.14282 15.9997C1.14282 12.0594 2.70812 8.28039 5.49438 5.49413C8.28063 2.70788 12.0596 1.14258 16 1.14258C19.9403 1.14258 23.7193 2.70788 26.5056 5.49413C29.2918 8.28039 30.8571 12.0594 30.8571 15.9997C30.8571 19.9401 29.2918 23.7191 26.5056 26.5053C23.7193 29.2916 19.9403 30.8569 16 30.8569C12.0596 30.8569 8.28063 29.2916 5.49438 26.5053C2.70812 23.7191 1.14282 19.9401 1.14282 15.9997ZM15.1521 22.3586L23.7059 11.6654L22.1607 10.4293L14.8669 19.5436L9.70054 15.239L8.43273 16.7604L15.1521 22.3606V22.3586Z"
+                                            fill="#336AEA" />
+                                    </svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"
+                                        fill="none" class="current">
+                                        <circle cx="16" cy="16" r="16" fill="white" />
+                                        <path fill-rule="evenodd" clip-rule="evenodd"
+                                            d="M1.14282 15.9997C1.14282 12.0594 2.70812 8.28039 5.49438 5.49413C8.28063 2.70788 12.0596 1.14258 16 1.14258C19.9403 1.14258 23.7193 2.70788 26.5056 5.49413C29.2918 8.28039 30.8571 12.0594 30.8571 15.9997C30.8571 19.9401 29.2918 23.7191 26.5056 26.5053C23.7193 29.2916 19.9403 30.8569 16 30.8569C12.0596 30.8569 8.28063 29.2916 5.49438 26.5053C2.70812 23.7191 1.14282 19.9401 1.14282 15.9997ZM15.1521 22.3586L23.7059 11.6654L22.1607 10.4293L14.8669 19.5436L9.70054 15.239L8.43273 16.7604L15.1521 22.3606V22.3586Z"
+                                            fill="#8F92A1" />
+                                    </svg>
+                                    Start
+                                </li>
+                                <li class="activ">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"
+                                        fill="none" class="active">
+                                        <circle cx="16" cy="16" r="16" fill="white" />
+                                        <path fill-rule="evenodd" clip-rule="evenodd"
+                                            d="M1.14282 15.9997C1.14282 12.0594 2.70812 8.28039 5.49438 5.49413C8.28063 2.70788 12.0596 1.14258 16 1.14258C19.9403 1.14258 23.7193 2.70788 26.5056 5.49413C29.2918 8.28039 30.8571 12.0594 30.8571 15.9997C30.8571 19.9401 29.2918 23.7191 26.5056 26.5053C23.7193 29.2916 19.9403 30.8569 16 30.8569C12.0596 30.8569 8.28063 29.2916 5.49438 26.5053C2.70812 23.7191 1.14282 19.9401 1.14282 15.9997ZM15.1521 22.3586L23.7059 11.6654L22.1607 10.4293L14.8669 19.5436L9.70054 15.239L8.43273 16.7604L15.1521 22.3606V22.3586Z"
+                                            fill="#336AEA" />
+                                    </svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"
+                                        fill="none" class="current">
+                                        <circle cx="16" cy="16" r="16" fill="white" />
+                                        <path fill-rule="evenodd" clip-rule="evenodd"
+                                            d="M1.14282 15.9997C1.14282 12.0594 2.70812 8.28039 5.49438 5.49413C8.28063 2.70788 12.0596 1.14258 16 1.14258C19.9403 1.14258 23.7193 2.70788 26.5056 5.49413C29.2918 8.28039 30.8571 12.0594 30.8571 15.9997C30.8571 19.9401 29.2918 23.7191 26.5056 26.5053C23.7193 29.2916 19.9403 30.8569 16 30.8569C12.0596 30.8569 8.28063 29.2916 5.49438 26.5053C2.70812 23.7191 1.14282 19.9401 1.14282 15.9997ZM15.1521 22.3586L23.7059 11.6654L22.1607 10.4293L14.8669 19.5436L9.70054 15.239L8.43273 16.7604L15.1521 22.3606V22.3586Z"
+                                            fill="#8F92A1" />
+                                    </svg>
+                                    Pickup Address
+                                </li>
+                                <li class="activ">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"
+                                        fill="none" class="active">
+                                        <circle cx="16" cy="16" r="16" fill="white" />
+                                        <path fill-rule="evenodd" clip-rule="evenodd"
+                                            d="M1.14282 15.9997C1.14282 12.0594 2.70812 8.28039 5.49438 5.49413C8.28063 2.70788 12.0596 1.14258 16 1.14258C19.9403 1.14258 23.7193 2.70788 26.5056 5.49413C29.2918 8.28039 30.8571 12.0594 30.8571 15.9997C30.8571 19.9401 29.2918 23.7191 26.5056 26.5053C23.7193 29.2916 19.9403 30.8569 16 30.8569C12.0596 30.8569 8.28063 29.2916 5.49438 26.5053C2.70812 23.7191 1.14282 19.9401 1.14282 15.9997ZM15.1521 22.3586L23.7059 11.6654L22.1607 10.4293L14.8669 19.5436L9.70054 15.239L8.43273 16.7604L15.1521 22.3606V22.3586Z"
+                                            fill="#336AEA" />
+                                    </svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"
+                                        fill="none" class="current">
+                                        <circle cx="16" cy="16" r="16" fill="white" />
+                                        <path fill-rule="evenodd" clip-rule="evenodd"
+                                            d="M1.14282 15.9997C1.14282 12.0594 2.70812 8.28039 5.49438 5.49413C8.28063 2.70788 12.0596 1.14258 16 1.14258C19.9403 1.14258 23.7193 2.70788 26.5056 5.49413C29.2918 8.28039 30.8571 12.0594 30.8571 15.9997C30.8571 19.9401 29.2918 23.7191 26.5056 26.5053C23.7193 29.2916 19.9403 30.8569 16 30.8569C12.0596 30.8569 8.28063 29.2916 5.49438 26.5053C2.70812 23.7191 1.14282 19.9401 1.14282 15.9997ZM15.1521 22.3586L23.7059 11.6654L22.1607 10.4293L14.8669 19.5436L9.70054 15.239L8.43273 16.7604L15.1521 22.3606V22.3586Z"
+                                            fill="#8F92A1" />
+                                    </svg>
+                                    Car Info
+                                </li>
+                                <li class="activ">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"
+                                        fill="none" class="active">
+                                        <circle cx="16" cy="16" r="16" fill="white" />
+                                        <path fill-rule="evenodd" clip-rule="evenodd"
+                                            d="M1.14282 15.9997C1.14282 12.0594 2.70812 8.28039 5.49438 5.49413C8.28063 2.70788 12.0596 1.14258 16 1.14258C19.9403 1.14258 23.7193 2.70788 26.5056 5.49413C29.2918 8.28039 30.8571 12.0594 30.8571 15.9997C30.8571 19.9401 29.2918 23.7191 26.5056 26.5053C23.7193 29.2916 19.9403 30.8569 16 30.8569C12.0596 30.8569 8.28063 29.2916 5.49438 26.5053C2.70812 23.7191 1.14282 19.9401 1.14282 15.9997ZM15.1521 22.3586L23.7059 11.6654L22.1607 10.4293L14.8669 19.5436L9.70054 15.239L8.43273 16.7604L15.1521 22.3606V22.3586Z"
+                                            fill="#336AEA" />
+                                    </svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"
+                                        fill="none" class="current">
+                                        <circle cx="16" cy="16" r="16" fill="white" />
+                                        <path fill-rule="evenodd" clip-rule="evenodd"
+                                            d="M1.14282 15.9997C1.14282 12.0594 2.70812 8.28039 5.49438 5.49413C8.28063 2.70788 12.0596 1.14258 16 1.14258C19.9403 1.14258 23.7193 2.70788 26.5056 5.49413C29.2918 8.28039 30.8571 12.0594 30.8571 15.9997C30.8571 19.9401 29.2918 23.7191 26.5056 26.5053C23.7193 29.2916 19.9403 30.8569 16 30.8569C12.0596 30.8569 8.28063 29.2916 5.49438 26.5053C2.70812 23.7191 1.14282 19.9401 1.14282 15.9997ZM15.1521 22.3586L23.7059 11.6654L22.1607 10.4293L14.8669 19.5436L9.70054 15.239L8.43273 16.7604L15.1521 22.3606V22.3586Z"
+                                            fill="#8F92A1" />
+                                    </svg>
+                                    Protection Plan
+                                </li>
+                                <li class="activ">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"
+                                        fill="none" class="active">
+                                        <circle cx="16" cy="16" r="16" fill="white" />
+                                        <path fill-rule="evenodd" clip-rule="evenodd"
+                                            d="M1.14282 15.9997C1.14282 12.0594 2.70812 8.28039 5.49438 5.49413C8.28063 2.70788 12.0596 1.14258 16 1.14258C19.9403 1.14258 23.7193 2.70788 26.5056 5.49413C29.2918 8.28039 30.8571 12.0594 30.8571 15.9997C30.8571 19.9401 29.2918 23.7191 26.5056 26.5053C23.7193 29.2916 19.9403 30.8569 16 30.8569C12.0596 30.8569 8.28063 29.2916 5.49438 26.5053C2.70812 23.7191 1.14282 19.9401 1.14282 15.9997ZM15.1521 22.3586L23.7059 11.6654L22.1607 10.4293L14.8669 19.5436L9.70054 15.239L8.43273 16.7604L15.1521 22.3606V22.3586Z"
+                                            fill="#336AEA" />
+                                    </svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"
+                                        fill="none" class="current">
+                                        <circle cx="16" cy="16" r="16" fill="white" />
+                                        <path fill-rule="evenodd" clip-rule="evenodd"
+                                            d="M1.14282 15.9997C1.14282 12.0594 2.70812 8.28039 5.49438 5.49413C8.28063 2.70788 12.0596 1.14258 16 1.14258C19.9403 1.14258 23.7193 2.70788 26.5056 5.49413C29.2918 8.28039 30.8571 12.0594 30.8571 15.9997C30.8571 19.9401 29.2918 23.7191 26.5056 26.5053C23.7193 29.2916 19.9403 30.8569 16 30.8569C12.0596 30.8569 8.28063 29.2916 5.49438 26.5053C2.70812 23.7191 1.14282 19.9401 1.14282 15.9997ZM15.1521 22.3586L23.7059 11.6654L22.1607 10.4293L14.8669 19.5436L9.70054 15.239L8.43273 16.7604L15.1521 22.3606V22.3586Z"
+                                            fill="#8F92A1" />
+                                    </svg>
+                                    Pricing
+                                </li>
+                                <li class="activ">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"
+                                        fill="none" class="active">
+                                        <circle cx="16" cy="16" r="16" fill="white" />
+                                        <path fill-rule="evenodd" clip-rule="evenodd"
+                                            d="M1.14282 15.9997C1.14282 12.0594 2.70812 8.28039 5.49438 5.49413C8.28063 2.70788 12.0596 1.14258 16 1.14258C19.9403 1.14258 23.7193 2.70788 26.5056 5.49413C29.2918 8.28039 30.8571 12.0594 30.8571 15.9997C30.8571 19.9401 29.2918 23.7191 26.5056 26.5053C23.7193 29.2916 19.9403 30.8569 16 30.8569C12.0596 30.8569 8.28063 29.2916 5.49438 26.5053C2.70812 23.7191 1.14282 19.9401 1.14282 15.9997ZM15.1521 22.3586L23.7059 11.6654L22.1607 10.4293L14.8669 19.5436L9.70054 15.239L8.43273 16.7604L15.1521 22.3606V22.3586Z"
+                                            fill="#336AEA" />
+                                    </svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"
+                                        fill="none" class="current">
+                                        <circle cx="16" cy="16" r="16" fill="white" />
+                                        <path fill-rule="evenodd" clip-rule="evenodd"
+                                            d="M1.14282 15.9997C1.14282 12.0594 2.70812 8.28039 5.49438 5.49413C8.28063 2.70788 12.0596 1.14258 16 1.14258C19.9403 1.14258 23.7193 2.70788 26.5056 5.49413C29.2918 8.28039 30.8571 12.0594 30.8571 15.9997C30.8571 19.9401 29.2918 23.7191 26.5056 26.5053C23.7193 29.2916 19.9403 30.8569 16 30.8569C12.0596 30.8569 8.28063 29.2916 5.49438 26.5053C2.70812 23.7191 1.14282 19.9401 1.14282 15.9997ZM15.1521 22.3586L23.7059 11.6654L22.1607 10.4293L14.8669 19.5436L9.70054 15.239L8.43273 16.7604L15.1521 22.3606V22.3586Z"
+                                            fill="#8F92A1" />
+                                    </svg>
+                                    Car Images
+                                </li>
+                                <li>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"
+                                        fill="none" class="active">
+                                        <circle cx="16" cy="16" r="16" fill="white" />
+                                        <path fill-rule="evenodd" clip-rule="evenodd"
+                                            d="M1.14282 15.9997C1.14282 12.0594 2.70812 8.28039 5.49438 5.49413C8.28063 2.70788 12.0596 1.14258 16 1.14258C19.9403 1.14258 23.7193 2.70788 26.5056 5.49413C29.2918 8.28039 30.8571 12.0594 30.8571 15.9997C30.8571 19.9401 29.2918 23.7191 26.5056 26.5053C23.7193 29.2916 19.9403 30.8569 16 30.8569C12.0596 30.8569 8.28063 29.2916 5.49438 26.5053C2.70812 23.7191 1.14282 19.9401 1.14282 15.9997ZM15.1521 22.3586L23.7059 11.6654L22.1607 10.4293L14.8669 19.5436L9.70054 15.239L8.43273 16.7604L15.1521 22.3606V22.3586Z"
+                                            fill="#336AEA" />
+                                    </svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"
+                                        fill="none" class="current">
+                                        <circle cx="16" cy="16" r="16" fill="white" />
+                                        <path fill-rule="evenodd" clip-rule="evenodd"
+                                            d="M1.14282 15.9997C1.14282 12.0594 2.70812 8.28039 5.49438 5.49413C8.28063 2.70788 12.0596 1.14258 16 1.14258C19.9403 1.14258 23.7193 2.70788 26.5056 5.49413C29.2918 8.28039 30.8571 12.0594 30.8571 15.9997C30.8571 19.9401 29.2918 23.7191 26.5056 26.5053C23.7193 29.2916 19.9403 30.8569 16 30.8569C12.0596 30.8569 8.28063 29.2916 5.49438 26.5053C2.70812 23.7191 1.14282 19.9401 1.14282 15.9997ZM15.1521 22.3586L23.7059 11.6654L22.1607 10.4293L14.8669 19.5436L9.70054 15.239L8.43273 16.7604L15.1521 22.3606V22.3586Z"
+                                            fill="#8F92A1" />
+                                    </svg>
+                                    Documents
+                                </li>
+                                <li>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"
+                                        fill="none" class="active">
+                                        <circle cx="16" cy="16" r="16" fill="white" />
+                                        <path fill-rule="evenodd" clip-rule="evenodd"
+                                            d="M1.14282 15.9997C1.14282 12.0594 2.70812 8.28039 5.49438 5.49413C8.28063 2.70788 12.0596 1.14258 16 1.14258C19.9403 1.14258 23.7193 2.70788 26.5056 5.49413C29.2918 8.28039 30.8571 12.0594 30.8571 15.9997C30.8571 19.9401 29.2918 23.7191 26.5056 26.5053C23.7193 29.2916 19.9403 30.8569 16 30.8569C12.0596 30.8569 8.28063 29.2916 5.49438 26.5053C2.70812 23.7191 1.14282 19.9401 1.14282 15.9997ZM15.1521 22.3586L23.7059 11.6654L22.1607 10.4293L14.8669 19.5436L9.70054 15.239L8.43273 16.7604L15.1521 22.3606V22.3586Z"
+                                            fill="#336AEA" />
+                                    </svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"
+                                        fill="none" class="current">
+                                        <circle cx="16" cy="16" r="16" fill="white" />
+                                        <path fill-rule="evenodd" clip-rule="evenodd"
+                                            d="M1.14282 15.9997C1.14282 12.0594 2.70812 8.28039 5.49438 5.49413C8.28063 2.70788 12.0596 1.14258 16 1.14258C19.9403 1.14258 23.7193 2.70788 26.5056 5.49413C29.2918 8.28039 30.8571 12.0594 30.8571 15.9997C30.8571 19.9401 29.2918 23.7191 26.5056 26.5053C23.7193 29.2916 19.9403 30.8569 16 30.8569C12.0596 30.8569 8.28063 29.2916 5.49438 26.5053C2.70812 23.7191 1.14282 19.9401 1.14282 15.9997ZM15.1521 22.3586L23.7059 11.6654L22.1607 10.4293L14.8669 19.5436L9.70054 15.239L8.43273 16.7604L15.1521 22.3606V22.3586Z"
+                                            fill="#8F92A1" />
+                                    </svg>
+                                    Add Tracker
+                                </li>
+                                <li>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"
+                                        fill="none" class="active">
+                                        <circle cx="16" cy="16" r="16" fill="white" />
+                                        <path fill-rule="evenodd" clip-rule="evenodd"
+                                            d="M1.14282 15.9997C1.14282 12.0594 2.70812 8.28039 5.49438 5.49413C8.28063 2.70788 12.0596 1.14258 16 1.14258C19.9403 1.14258 23.7193 2.70788 26.5056 5.49413C29.2918 8.28039 30.8571 12.0594 30.8571 15.9997C30.8571 19.9401 29.2918 23.7191 26.5056 26.5053C23.7193 29.2916 19.9403 30.8569 16 30.8569C12.0596 30.8569 8.28063 29.2916 5.49438 26.5053C2.70812 23.7191 1.14282 19.9401 1.14282 15.9997ZM15.1521 22.3586L23.7059 11.6654L22.1607 10.4293L14.8669 19.5436L9.70054 15.239L8.43273 16.7604L15.1521 22.3606V22.3586Z"
+                                            fill="#336AEA" />
+                                    </svg>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"
+                                        fill="none" class="current">
+                                        <circle cx="16" cy="16" r="16" fill="white" />
+                                        <path fill-rule="evenodd" clip-rule="evenodd"
+                                            d="M1.14282 15.9997C1.14282 12.0594 2.70812 8.28039 5.49438 5.49413C8.28063 2.70788 12.0596 1.14258 16 1.14258C19.9403 1.14258 23.7193 2.70788 26.5056 5.49413C29.2918 8.28039 30.8571 12.0594 30.8571 15.9997C30.8571 19.9401 29.2918 23.7191 26.5056 26.5053C23.7193 29.2916 19.9403 30.8569 16 30.8569C12.0596 30.8569 8.28063 29.2916 5.49438 26.5053C2.70812 23.7191 1.14282 19.9401 1.14282 15.9997ZM15.1521 22.3586L23.7059 11.6654L22.1607 10.4293L14.8669 19.5436L9.70054 15.239L8.43273 16.7604L15.1521 22.3606V22.3586Z"
+                                            fill="#8F92A1" />
+                                    </svg>
+                                    Payment
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+
+                    <div class="rentals-main-listing2 car-image-box">
+                        <div class="rental-title-listing">
+                            <h1>Upload Images</h1>
+                        </div>
+                        <div class="box-content p-0">
+
+                            <div class="car-img-box border-0">
+                                <p>Click an image to edit. Drag and drop to rearrange order. We accept .jpg or .png
+                                    files up to 3MB.</p>
+                                <div class="insert-img">
+                                    <output class="image_display">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="38" height="42"
+                                            viewBox="0 0 38 42" fill="none">
+                                            <path
+                                                d="M6 34L16 24L19.76 27.76C18.66 29.58 18 31.72 18 34H6ZM12 17C12 15.34 10.66 14 9 14C7.34 14 6 15.34 6 17C6 18.66 7.34 20 9 20C10.66 20 12 18.66 12 17ZM18.18 36H4V4H18V14H28V22.18C28.66 22.08 29.32 22 30 22C30.68 22 31.34 22.08 32 22.18V12L20 0H4C2.93913 0 1.92172 0.421427 1.17157 1.17157C0.421427 1.92172 0 2.93913 0 4V36C0 38.22 1.78 40 4 40H19.62C18.92 38.78 18.42 37.44 18.18 36ZM28 26V32H22V36H28V42H32V36H38V32H32V26H28Z"
+                                                fill="#336AEA" />
+                                        </svg>
+                                        <label for="inputTag">
+                                            Add Image
+                                            <input id="inputTag" type="file" />
+                                        </label>
+                                    </output>
+                                    <output class="image_display display-2">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="38" height="42"
+                                            viewBox="0 0 38 42" fill="none">
+                                            <path
+                                                d="M6 34L16 24L19.76 27.76C18.66 29.58 18 31.72 18 34H6ZM12 17C12 15.34 10.66 14 9 14C7.34 14 6 15.34 6 17C6 18.66 7.34 20 9 20C10.66 20 12 18.66 12 17ZM18.18 36H4V4H18V14H28V22.18C28.66 22.08 29.32 22 30 22C30.68 22 31.34 22.08 32 22.18V12L20 0H4C2.93913 0 1.92172 0.421427 1.17157 1.17157C0.421427 1.92172 0 2.93913 0 4V36C0 38.22 1.78 40 4 40H19.62C18.92 38.78 18.42 37.44 18.18 36ZM28 26V32H22V36H28V42H32V36H38V32H32V26H28Z"
+                                                fill="#336AEA" />
+                                        </svg>
+                                        <label for="inputTag">
+                                            Add Image
+                                            <input id="inputTag" type="file" />
+                                        </label>
+                                    </output>
+                                    <output class="image_display display-3">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="38" height="42"
+                                            viewBox="0 0 38 42" fill="none">
+                                            <path
+                                                d="M6 34L16 24L19.76 27.76C18.66 29.58 18 31.72 18 34H6ZM12 17C12 15.34 10.66 14 9 14C7.34 14 6 15.34 6 17C6 18.66 7.34 20 9 20C10.66 20 12 18.66 12 17ZM18.18 36H4V4H18V14H28V22.18C28.66 22.08 29.32 22 30 22C30.68 22 31.34 22.08 32 22.18V12L20 0H4C2.93913 0 1.92172 0.421427 1.17157 1.17157C0.421427 1.92172 0 2.93913 0 4V36C0 38.22 1.78 40 4 40H19.62C18.92 38.78 18.42 37.44 18.18 36ZM28 26V32H22V36H28V42H32V36H38V32H32V26H28Z"
+                                                fill="#336AEA" />
+                                        </svg>
+                                        <label for="inputTag">
+                                            Add Image
+                                            <input id="inputTag" type="file" />
+                                        </label>
+                                    </output>
+                                    <output class="image_display dispaly-4">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="38" height="42"
+                                            viewBox="0 0 38 42" fill="none">
+                                            <path
+                                                d="M6 34L16 24L19.76 27.76C18.66 29.58 18 31.72 18 34H6ZM12 17C12 15.34 10.66 14 9 14C7.34 14 6 15.34 6 17C6 18.66 7.34 20 9 20C10.66 20 12 18.66 12 17ZM18.18 36H4V4H18V14H28V22.18C28.66 22.08 29.32 22 30 22C30.68 22 31.34 22.08 32 22.18V12L20 0H4C2.93913 0 1.92172 0.421427 1.17157 1.17157C0.421427 1.92172 0 2.93913 0 4V36C0 38.22 1.78 40 4 40H19.62C18.92 38.78 18.42 37.44 18.18 36ZM28 26V32H22V36H28V42H32V36H38V32H32V26H28Z"
+                                                fill="#336AEA" />
+                                        </svg>
+                                        <label for="inputTag">
+                                            Add Image
+                                            <input id="inputTag" type="file" />
+                                        </label>
+                                    </output>
+                                    <output class="image_display display-5">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="38" height="42"
+                                            viewBox="0 0 38 42" fill="none">
+                                            <path
+                                                d="M6 34L16 24L19.76 27.76C18.66 29.58 18 31.72 18 34H6ZM12 17C12 15.34 10.66 14 9 14C7.34 14 6 15.34 6 17C6 18.66 7.34 20 9 20C10.66 20 12 18.66 12 17ZM18.18 36H4V4H18V14H28V22.18C28.66 22.08 29.32 22 30 22C30.68 22 31.34 22.08 32 22.18V12L20 0H4C2.93913 0 1.92172 0.421427 1.17157 1.17157C0.421427 1.92172 0 2.93913 0 4V36C0 38.22 1.78 40 4 40H19.62C18.92 38.78 18.42 37.44 18.18 36ZM28 26V32H22V36H28V42H32V36H38V32H32V26H28Z"
+                                                fill="#336AEA" />
+                                        </svg>
+                                        <label for="inputTag">
+                                            Add Image
+                                            <input id="inputTag" type="file" />
+                                        </label>
+                                    </output>
+                                </div>
+                                <div class="progress-box">
+                                    <div class="d-flex align-items-center justify-content-between"
+                                        style="margin-bottom: 14px;">
+                                        <div class="d-flex align-items-center progress-txt" style="gap: 8px;">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                                viewBox="0 0 24 24" fill="none">
+                                                <path
+                                                    d="M20 8.94C19.9896 8.84813 19.9695 8.75763 19.94 8.67V8.58C19.8919 8.47718 19.8278 8.38267 19.75 8.3L13.75 2.3C13.6673 2.22222 13.5728 2.15808 13.47 2.11H13.38C13.2784 2.05174 13.1662 2.01434 13.05 2H7C6.20435 2 5.44129 2.31607 4.87868 2.87868C4.31607 3.44129 4 4.20435 4 5V19C4 19.7956 4.31607 20.5587 4.87868 21.1213C5.44129 21.6839 6.20435 22 7 22H17C17.7956 22 18.5587 21.6839 19.1213 21.1213C19.6839 20.5587 20 19.7956 20 19V9C20 9 20 9 20 8.94ZM14 5.41L16.59 8H15C14.7348 8 14.4804 7.89464 14.2929 7.70711C14.1054 7.51957 14 7.26522 14 7V5.41ZM18 19C18 19.2652 17.8946 19.5196 17.7071 19.7071C17.5196 19.8946 17.2652 20 17 20H7C6.73478 20 6.48043 19.8946 6.29289 19.7071C6.10536 19.5196 6 19.2652 6 19V5C6 4.73478 6.10536 4.48043 6.29289 4.29289C6.48043 4.10536 6.73478 4 7 4H12V7C12 7.79565 12.3161 8.55871 12.8787 9.12132C13.4413 9.68393 14.2044 10 15 10H18V19Z"
+                                                    fill="#336AEA" />
+                                            </svg>
+                                            <h1>Car.png</h1>
+                                        </div>
+                                        <div class="d-flex align-items-center progress-txt-dummy" style="gap: 8px;">
+                                            <h1>1.5 MB of 3.6 MB</h1>
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                                viewBox="0 0 24 24" fill="none">
+                                                <path
+                                                    d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z"
+                                                    stroke="#BBC3CF" stroke-width="2" stroke-linecap="round"
+                                                    stroke-linejoin="round" />
+                                                <path d="M15 9L9 15" stroke="#BBC3CF" stroke-width="2"
+                                                    stroke-linecap="round" stroke-linejoin="round" />
+                                                <path d="M9 9L15 15" stroke="#BBC3CF" stroke-width="2"
+                                                    stroke-linecap="round" stroke-linejoin="round" />
+                                            </svg>
+                                        </div>
+                                    </div>
+                                    <progress id="file" value="70" max="100"></progress>
+                                </div>
+                                <div class="browse-box">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"
+                                        fill="none">
+                                        <path
+                                            d="M11.6133 10.2805L14.6666 7.21385V20.0005C14.6666 20.3541 14.8071 20.6933 15.0572 20.9433C15.3072 21.1934 15.6463 21.3338 16 21.3338C16.3536 21.3338 16.6927 21.1934 16.9428 20.9433C17.1928 20.6933 17.3333 20.3541 17.3333 20.0005V7.21385L20.3866 10.2805C20.5106 10.4055 20.658 10.5047 20.8205 10.5724C20.983 10.6401 21.1573 10.6749 21.3333 10.6749C21.5093 10.6749 21.6836 10.6401 21.8461 10.5724C22.0085 10.5047 22.156 10.4055 22.28 10.2805C22.4049 10.1566 22.5041 10.0091 22.5718 9.84662C22.6395 9.68414 22.6744 9.50986 22.6744 9.33385C22.6744 9.15783 22.6395 8.98356 22.5718 8.82108C22.5041 8.6586 22.4049 8.51113 22.28 8.38718L16.9466 3.05385C16.8198 2.93246 16.6703 2.83731 16.5066 2.77385C16.182 2.64049 15.8179 2.64049 15.4933 2.77385C15.3296 2.83731 15.1801 2.93246 15.0533 3.05385L9.71996 8.38718C9.59564 8.5115 9.49703 8.65908 9.42975 8.82151C9.36247 8.98394 9.32784 9.15803 9.32784 9.33385C9.32784 9.50966 9.36247 9.68375 9.42975 9.84618C9.49703 10.0086 9.59564 10.1562 9.71996 10.2805C9.84428 10.4048 9.99186 10.5034 10.1543 10.5707C10.3167 10.638 10.4908 10.6726 10.6666 10.6726C10.8424 10.6726 11.0165 10.638 11.179 10.5707C11.3414 10.5034 11.489 10.4048 11.6133 10.2805ZM28 16.0005C27.6463 16.0005 27.3072 16.141 27.0571 16.391C26.8071 16.6411 26.6666 16.9802 26.6666 17.3338V25.3338C26.6666 25.6875 26.5262 26.0266 26.2761 26.2767C26.0261 26.5267 25.6869 26.6672 25.3333 26.6672H6.66663C6.313 26.6672 5.97387 26.5267 5.72382 26.2767C5.47377 26.0266 5.33329 25.6875 5.33329 25.3338V17.3338C5.33329 16.9802 5.19282 16.6411 4.94277 16.391C4.69272 16.141 4.35358 16.0005 3.99996 16.0005C3.64634 16.0005 3.3072 16.141 3.05715 16.391C2.8071 16.6411 2.66663 16.9802 2.66663 17.3338V25.3338C2.66663 26.3947 3.08805 27.4121 3.8382 28.1623C4.58834 28.9124 5.60576 29.3338 6.66663 29.3338H25.3333C26.3942 29.3338 27.4116 28.9124 28.1617 28.1623C28.9119 27.4121 29.3333 26.3947 29.3333 25.3338V17.3338C29.3333 16.9802 29.1928 16.6411 28.9428 16.391C28.6927 16.141 28.3536 16.0005 28 16.0005Z"
+                                            fill="#336AEA" />
+                                    </svg>
+                                    <p class="text-center">Browse and chose the files you want to upload from your
+                                        computer
+                                        <label for="Tag">
+                                            Browse
+                                            <input id="Tag" type="file" />
+                                        </label>
+                                </div>
+
+                                <div class="d-flex align-items-center justify-content-between"
+                                    style="padding-left: 28px; padding-right: 29px;">
+                                    <button class="exit"><a href="listing-pricing.html"
+                                            style="text-decoration: none;">Back</a></button>
+                                    <button type="submit" class="start"><a href="listing-doc.html"
+                                            style="color: white; text-decoration: none;">Continue</a></button>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+
+        </article>
+    </div>
+
+    <!-- SIDEBAR NAV END -->
+
+    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.js"></script>
+
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

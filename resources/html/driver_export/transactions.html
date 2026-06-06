@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Clutch</title>
+
+	<script src="./assets/js/awn.js"></script>
+
+
+	<script>
+		var on_load = [];
+		var notifier = new AWN({})
+	</script>
+
+	<!-- VANDOR BOOSTRAP FILE -->
+	<link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.css">
+	<link rel="stylesheet" href="./assets/css/awn.css">
+	<script src="https://cdn.tailwindcss.com"></script>
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+	<link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+	<link rel="stylesheet" href="https://cdn.datatables.net/1.13.5/css/jquery.dataTables.min.css">
+	<script src="https://code.jquery.com/jquery-3.6.0.js"></script>
+	<script type="text/javascript" src="https://code.jquery.com/jquery-migrate-1.2.1.min.js"></script>
+	<script src="https://code.jquery.com/ui/1.13.2/jquery-ui.js"></script>
+	<script type="text/javascript" src="https://cdn.datatables.net/1.13.5/js/jquery.dataTables.min.js"></script>
+
+
+
+	<link rel="stylesheet" href="./assets/css/slick.css">
+	<link rel="stylesheet" href="./assets/css/slick-theme.css">
+	<script src="./assets/js/slick.min.js"></script>
+
+
+	<link rel="stylesheet" href="./assets/css/dashboard.css">
+	<link rel="stylesheet" href="./assets/css/style.css">
+	<link rel="stylesheet" href="./assets/css/responsiveness.css">
+	<script src="./assets/js/script.js"></script>
+	<script src="./assets/js/main.js"></script>
+
+
+
+</head>
+
+<body>
+	<header id="header">
+		<nav class="navbar navbar-expand-lg bg-body-tertiary">
+			<!-- <div class="container-fluid"> -->
+			<a class="navbar-brand" href="#"><img src="assets/img/logo_02.png" alt="#"> <span>NewCo</span></a>
+			<div class="search web-search-box">
+				<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+					<path
+						d="M15.75 15.75L11.25 11.25M12.75 7.5C12.75 10.3995 10.3995 12.75 7.5 12.75C4.60051 12.75 2.25 10.3995 2.25 7.5C2.25 4.60051 4.60051 2.25 7.5 2.25C10.3995 2.25 12.75 4.60051 12.75 7.5Z"
+						stroke="#A1A1AA" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+				</svg>
+				<input type="text" class="form-control header-search-field" placeholder="Type To Search">
+			</div>
+			<!-- </form> -->
+			<div class="profile d-flex align-items-center">
+				<a href="javascript:void(0)" class="button booking_button book-btn">Book a Car</a>
+				<img src="assets/img/bell-icon.png" class="bell-icon" alt="#" onclick="notifications()">
+				<img src="assets/img/profile_02.png" class="profile-pic" alt="#">
+				<div class="dropdown">
+					<a href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+						John Doe
+					</a>
+					<img src="assets/img/caret-down.png" class="caret" alt="#">
+					<ul class="dropdown-menu">
+						<li><a class="dropdown-item" href="#">Action</a></li>
+						<li><a class="dropdown-item" href="#">Another action</a></li>
+						<li><a class="dropdown-item" href="#">Something else here</a></li>
+					</ul>
+				</div>
+			</div>
+		</nav>
+		<div class="mobile-aside-menu">
+			<div class="hamburger-menu">
+				<input id="menu__toggle" type="checkbox" />
+				<label class="menu__btn" for="menu__toggle">
+					<span></span>
+				</label>
+				<ul class="menu__box">
+					<button type="button" class="btn btn-primary add-btn switch-owner-dashboard">Switch to Owner
+						Dashboard</button>
+					<div class="item mobile-item new-item aside-items">
+						<h3>Dashboard</h3>
+						<ul>
+							<li><a href="listing-start.html"><img src="assets/img/car.png" class="img">
+									<img src="assets/img/car-hover.png" alt="user" class="hover-img">My Reservations</a>
+							</li>
+							<li><a href="rental-request.html"><img src="assets/img/aside-clock.png" class="img"
+										alt="user">
+									<img src="assets/img/aside-clock-hover.png" class="hover-img" alt="#">
+									Driver Dashboard</a></li>
+							<li><a href="listing-table.html"><img src="assets/img/aside-icon.png" class="img"
+										alt="user">
+									<img src="assets/img/transaction-hover.png" class="hover-img" alt="#">
+									Transactions</a>
+							</li>
+							<li><a href="#."><img src="assets/img/wallet.png" class="img" alt="user"> <img
+										src="assets/img/wallet-hover.png" class="hover-img" alt="#"> My Wallet</a></li>
+							<li><a href="#."><img src="assets/img/Group 1000006261.png" class="img" alt="user"> <img
+										src="assets/img/profiles-hover.png" class="hover-img" alt="#"> Refer and
+									Earn</a>
+							</li>
+						</ul>
+					</div>
+					<div class="mobile-item items aside-items">
+						<h3>Setting</h3>
+						<ul>
+							<li><a href="#."><img src="assets/img/fluent_chat-32-regular.png" class="img" alt="user">
+									<img src="assets/img/chat-hover.png" class="hover-img" alt="#"> Message</a>
+							</li>
+							<li><a href="#."><img src="assets/img/iconamoon_settings-light.png" class="img" alt="user">
+									<img src="assets/img/setting-hoevr.png" class="hover-img" alt="#"> Settings</a></li>
+							<li><a href="#."><img src="assets/img/log-out.png" class="img" alt="user"> <img
+										src="assets/img/log-out-hover.png" class="hover-img" alt="#"> logout</a>
+							</li>
+						</ul>
+					</div>
+				</ul>
+			</div>
+			<div class="search mobile-search">
+				<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+					<path
+						d="M15.75 15.75L11.25 11.25M12.75 7.5C12.75 10.3995 10.3995 12.75 7.5 12.75C4.60051 12.75 2.25 10.3995 2.25 7.5C2.25 4.60051 4.60051 2.25 7.5 2.25C10.3995 2.25 12.75 4.60051 12.75 7.5Z"
+						stroke="#A1A1AA" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+				</svg>
+				<input type="text" class="mobile-text-box" placeholder="Type To Search">
+			</div>
+		</div>
+	</header>
+	<!-- <div class="wrapper"> -->
+	<section class="notifications" id="notifications">
+		<div class="overlay" onclick="notifications()"></div>
+		<div class="wrapper">
+			<div class="close_button" onclick="notifications()"><svg width="80" height="84" viewBox="0 0 80 84"
+					fill="none" xmlns="http://www.w3.org/2000/svg">
+					<g filter="url(#filter0_d_1357_6785)">
+						<path fill-rule="evenodd" clip-rule="evenodd"
+							d="M24 38C24 33.2261 25.8964 28.6477 29.2721 25.2721C32.6477 21.8964 37.2261 20 42 20C46.7739 20 51.3523 21.8964 54.7279 25.2721C58.1036 28.6477 60 33.2261 60 38C60 42.7739 58.1036 47.3523 54.7279 50.7279C51.3523 54.1036 46.7739 56 42 56C37.2261 56 32.6477 54.1036 29.2721 50.7279C25.8964 47.3523 24 42.7739 24 38ZM42 22.5819C37.9109 22.5819 33.9892 24.2063 31.0978 27.0978C28.2063 29.9892 26.5819 33.9109 26.5819 38C26.5819 42.0891 28.2063 46.0108 31.0978 48.9022C33.9892 51.7937 37.9109 53.4181 42 53.4181C46.0891 53.4181 50.0108 51.7937 52.9022 48.9022C55.7937 46.0108 57.4181 42.0891 57.4181 38C57.4181 33.9109 55.7937 29.9892 52.9022 27.0978C50.0108 24.2063 46.0891 22.5819 42 22.5819ZM48.3977 31.605C48.6525 31.8598 48.7956 32.2054 48.7956 32.5658C48.7956 32.9261 48.6525 33.2717 48.3977 33.5265L43.9215 38L48.3977 42.4735C48.6529 42.7287 48.7962 43.0747 48.7962 43.4356C48.7962 43.7965 48.6529 44.1425 48.3977 44.3977C48.1425 44.6529 47.7965 44.7962 47.4356 44.7962C47.0747 44.7962 46.7287 44.6529 46.4735 44.3977L42 39.9215L37.5265 44.3977C37.4002 44.524 37.2502 44.6243 37.0851 44.6926C36.92 44.761 36.7431 44.7962 36.5644 44.7962C36.3857 44.7962 36.2088 44.761 36.0437 44.6926C35.8786 44.6243 35.7286 44.524 35.6023 44.3977C35.476 44.2714 35.3757 44.1214 35.3074 43.9563C35.239 43.7912 35.2038 43.6143 35.2038 43.4356C35.2038 43.2569 35.239 43.08 35.3074 42.9149C35.3757 42.7498 35.476 42.5998 35.6023 42.4735L40.0785 38L35.6023 33.5265C35.3471 33.2713 35.2038 32.9253 35.2038 32.5644C35.2038 32.2035 35.3471 31.8575 35.6023 31.6023C35.8575 31.3471 36.2035 31.2038 36.5644 31.2038C36.9253 31.2038 37.2713 31.3471 37.5265 31.6023L42 36.0785L46.4735 31.6023C46.5997 31.4757 46.7497 31.3753 46.9148 31.3068C47.0799 31.2383 47.2569 31.2031 47.4356 31.2031C47.6143 31.2031 47.7913 31.2383 47.9564 31.3068C48.1215 31.3753 48.2715 31.4785 48.3977 31.605Z"
+							fill="#141F2B" />
+					</g>
+					<defs>
+						<filter id="filter0_d_1357_6785" x="0" y="0" width="84" height="84" filterUnits="userSpaceOnUse"
+							color-interpolation-filters="sRGB">
+							<feFlood flood-opacity="0" result="BackgroundImageFix" />
+							<feColorMatrix in="SourceAlpha" type="matrix"
+								values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha" />
+							<feOffset dy="4" />
+							<feGaussianBlur stdDeviation="12" />
+							<feComposite in2="hardAlpha" operator="out" />
+							<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.14 0" />
+							<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1357_6785" />
+							<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1357_6785"
+								result="shape" />
+						</filter>
+					</defs>
+				</svg></div>
+			<div class="main_area">
+				<div class="title">Notifications</div>
+				<div class="not_list">
+
+					<a class="not" href="#">
+						<div class="img" style="background-image:url(./assets/img/dp.png)"></div>
+						<div class="text">
+							<span>Some text</span>
+							<div class="time">never seconds ago</div>
+							<hr>
+						</div>
+					</a>
+
+					<a class="not" href="#">
+						<div class="img" style="background-image:url(./assets/img/dp.png)"></div>
+						<div class="text">
+							<span>Some text</span>
+							<div class="time">never seconds ago</div>
+							<hr>
+						</div>
+					</a>
+
+					<a class="not" href="#">
+						<div class="img" style="background-image:url(./assets/img/dp.png)"></div>
+						<div class="text">
+							<span>Some text</span>
+							<div class="time">never seconds ago</div>
+							<hr>
+						</div>
+					</a>
+
+					<a class="not" href="#">
+						<div class="img" style="background-image:url(./assets/img/dp.png)"></div>
+						<div class="text">
+							<span>Some text</span>
+							<div class="time">never seconds ago</div>
+							<hr>
+						</div>
+					</a>
+					<a class="not" href="#">
+						<div class="img" style="background-image:url(./assets/img/dp.png)"></div>
+						<div class="text">
+							<span>Some text</span>
+							<div class="time">never seconds ago</div>
+							<hr>
+						</div>
+					</a>
+				</div>
+			</div>
+		</div>
+	</section>
+	<script>
+		function notifications() {
+			document.body.classList.toggle('notifications_active');
+		}
+		document.addEventListener("DOMContentLoaded", function () {
+			const mainElement = document.querySelector("#toggle_profile_drop");
+			const dropdownElement = mainElement.querySelector("#toggle_profile_drop .dropdown");
+
+			mainElement.addEventListener("click", function (event) {
+				// Check if the clicked element is within the dropdown
+				if (!dropdownElement.contains(event.target)) {
+					dropdownElement.classList.toggle("active");
+				}
+			});
+		});
+	</script>
+	<aside id="aside" class="big-width-aside">
+		<button type="button" class="btn btn-primary add-btn switch-owner-dashboard">Switch to Owner
+			Dashboard</button>
+		<div class="item new-item aside-items">
+			<h3>Dashboard</h3>
+			<ul>
+				<li><a href="listing-start.html"><img src="assets/img/car.png" class="img">
+						<img src="assets/img/car-hover.png" alt="user" class="hover-img">My Reservations</a></li>
+				<li><a href="rental-request.html"><img src="assets/img/aside-clock.png" class="img" alt="user">
+						<img src="assets/img/aside-clock-hover.png" class="hover-img" alt="#">
+						Driver Dashboard</a></li>
+				<li><a href="listing-table.html"><img src="assets/img/aside-icon.png" class="img" alt="user">
+						<img src="assets/img/transaction-hover.png" class="hover-img" alt="#"> Transactions</a>
+				</li>
+				<li><a href="#."><img src="assets/img/wallet.png" class="img" alt="user"> <img
+							src="assets/img/wallet-hover.png" class="hover-img" alt="#"> My Wallet</a></li>
+				<li><a href="#."><img src="assets/img/Group 1000006261.png" class="img" alt="user"> <img
+							src="assets/img/profiles-hover.png" class="hover-img" alt="#"> Refer and Earn</a>
+				</li>
+			</ul>
+		</div>
+		<div class="items aside-items">
+			<h3>Setting</h3>
+			<ul>
+				<li><a href="#."><img src="assets/img/fluent_chat-32-regular.png" class="img" alt="user"> <img
+							src="assets/img/chat-hover.png" class="hover-img" alt="#"> Message</a></li>
+				<li><a href="#."><img src="assets/img/log-out.png" class="img" alt="user"> <img
+							src="assets/img/log-out-hover.png" class="hover-img" alt="#"> logout</a></li>
+			</ul>
+		</div>
+	</aside>
+	<div class="page transactions dashboard article-container">
+		<div class="left left-top dashboard-left-full">
+
+			<div class="orders">
+				<div class="top_row">
+
+					<div class="title">
+						Transactions
+					</div>
+				</div>
+				<table class="orders_table main_table tm_table" id="tm_datatable">
+					<thead class="table_head">
+						<tr class="thead-tr">
+							<th class="one">Amount</th>
+							<th>Description</th>
+							<th>Owner Name</th>
+							<th>Email Address</th>
+							<th>Date</th>
+							<th>Actions</th>
+						</tr>
+					</thead>
+					<tbody>
+
+						<tr class="no-padding-x">
+							<td data-col_val="7336" class="green">+$7,336</td>
+							<td>Nam reiciendis aut consequatur...</td>
+							<td>Diego Tremblay</td>
+							<td>phettinger@example.net</td>
+							<td>June 05, 2003</td>
+							<td class="actions_column">
+								<a href="#" class="edit">
+									<svg width="20" height="20" viewBox="0 0 20 20" fill="none"
+										xmlns="http://www.w3.org/2000/svg">
+										<g clip-path="url(#clip0_791_6392)">
+											<path
+												d="M14.166 2.49993C14.3849 2.28106 14.6447 2.10744 14.9307 1.98899C15.2167 1.87054 15.5232 1.80957 15.8327 1.80957C16.1422 1.80957 16.4487 1.87054 16.7347 1.98899C17.0206 2.10744 17.2805 2.28106 17.4993 2.49993C17.7182 2.7188 17.8918 2.97863 18.0103 3.2646C18.1287 3.55057 18.1897 3.85706 18.1897 4.16659C18.1897 4.47612 18.1287 4.78262 18.0103 5.06859C17.8918 5.35455 17.7182 5.61439 17.4993 5.83326L6.24935 17.0833L1.66602 18.3333L2.91602 13.7499L14.166 2.49993Z"
+												stroke="#667085" stroke-width="1.66667" stroke-linecap="round"
+												stroke-linejoin="round"></path>
+										</g>
+										<defs>
+											<clipPath id="clip0_791_6392">
+												<rect width="20" height="20" fill="white"></rect>
+											</clipPath>
+										</defs>
+									</svg>
+								</a>
+								<a href="#" class="view">
+									<svg width="20" height="20" viewBox="0 0 20 20" fill="none"
+										xmlns="http://www.w3.org/2000/svg">
+										<g clip-path="url(#clip0_791_6396)">
+											<path
+												d="M0.833984 10.0002C0.833984 10.0002 4.16732 3.3335 10.0007 3.3335C15.834 3.3335 19.1673 10.0002 19.1673 10.0002C19.1673 10.0002 15.834 16.6668 10.0007 16.6668C4.16732 16.6668 0.833984 10.0002 0.833984 10.0002Z"
+												stroke="#667085" stroke-width="2" stroke-linecap="round"
+												stroke-linejoin="round"></path>
+											<path
+												d="M10 12.5C11.3807 12.5 12.5 11.3807 12.5 10C12.5 8.61929 11.3807 7.5 10 7.5C8.61929 7.5 7.5 8.61929 7.5 10C7.5 11.3807 8.61929 12.5 10 12.5Z"
+												stroke="#667085" stroke-width="2" stroke-linecap="round"
+												stroke-linejoin="round"></path>
+										</g>
+										<defs>
+											<clipPath id="clip0_791_6396">
+												<rect width="20" height="20" fill="white"></rect>
+											</clipPath>
+										</defs>
+									</svg>
+								</a>
+								<a href="#" class="delete">
+									<svg width="20" height="20" viewBox="0 0 20 20" fill="none"
+										xmlns="http://www.w3.org/2000/svg">
+										<path
+											d="M2.5 4.99984H4.16667M4.16667 4.99984H17.5M4.16667 4.99984V16.6665C4.16667 17.1085 4.34226 17.5325 4.65482 17.845C4.96738 18.1576 5.39131 18.3332 5.83333 18.3332H14.1667C14.6087 18.3332 15.0326 18.1576 15.3452 17.845C15.6577 17.5325 15.8333 17.1085 15.8333 16.6665V4.99984H4.16667ZM6.66667 4.99984V3.33317C6.66667 2.89114 6.84226 2.
